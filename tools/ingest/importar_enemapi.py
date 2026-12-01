@@ -51,6 +51,9 @@ def norm(w: str) -> str:
 
 # ---------------------------------------------------------------- PDF oficial: vocabulário e página da questão
 
+REGION_TEXT: dict[int, str] = {}  # texto da questão no PDF (palavras normalizadas), do caderno em processamento
+
+
 def regions(full: str) -> dict[int, set[str]]:
     """Palavras do PDF por questão: do cabeçalho "QUESTÃO n" até o próximo (as de língua aparecem duas vezes)."""
     heads = [(m.start(), int(m.group(1))) for m in re.finditer(r"QUEST[ÃA]O\s+(\d{1,3})", full)]
@@ -59,6 +62,7 @@ def regions(full: str) -> dict[int, set[str]]:
         end = heads[k + 1][0] if k + 1 < len(heads) else len(full)
         seg = full[start:end]
         out[n] |= {norm(w) for w in WORD.findall(seg)} | {norm(w) for w in WORD.findall(re.sub(r"-\s*\n\s*", "", seg))}
+        REGION_TEXT[n] = REGION_TEXT.get(n, "") + " " + " ".join(norm(w) for w in WORD.findall(re.sub(r"-\s*\n\s*", "", seg)))
     return out
 
 
@@ -95,7 +99,7 @@ def nearest(tok: str, region: set[str]) -> str | None:
     low = norm(tok)
     if len(low) < 4:
         return None
-    cap = 1 if len(low) < 8 else 2
+    cap = 1 if len(low) < 10 else 2
     best = sorted((lev(low, w), w) for w in region if abs(len(w) - len(low)) <= cap and w[:1].isalpha() and low not in w and w not in low)
     best = [x for x in best if x[0] <= cap]
     if not best or (len(best) > 1 and best[1][0] == best[0][0]):
@@ -145,6 +149,7 @@ def split_known(tok: str, vocab: set[str]) -> list[str] | None:
 
 
 PLAIN: dict[int, dict[str, set[str]]] = {}
+REGION_TEXT_CUR = ""
 
 
 def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], region: set[str] = frozenset()) -> str:
@@ -178,9 +183,22 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
         problems.append(f"palavra fora do PDF: {w}")
         return w
 
+    # palavra partida em duas ("reconheci mento"): junta quando a junção está no PDF e uma das partes não está
+    def join(seg: str) -> str:
+        words = list(WORD.finditer(seg))
+        for x, y in reversed(list(zip(words, words[1:]))):  # pares sobrepostos, do fim para o começo
+            if seg[x.end():y.start()] != " ":
+                continue
+            a, b = x.group(0), y.group(0)
+            pair = f" {norm(a)} {norm(b)} "
+            if len(a) >= 3 and len(b) >= 3 and norm(a + b) in region and pair not in f" {REGION_TEXT_CUR} ":
+                log.append(f"{a} {b} → {a + b}")
+                seg = seg[:x.start()] + a + b + seg[y.end():]
+        return seg
+
     # endereços (figuras e "Disponível em") ficam como estão
     parts = re.split(r"(!\[[^\]]*\]\([^)]+\)|https?://\S+|www\.\S+|\S+@\S+)", text)
-    return "".join(pt if k % 2 else WORD.sub(repl, pt) for k, pt in enumerate(parts))
+    return "".join(pt if k % 2 else WORD.sub(repl, join(pt)) for k, pt in enumerate(parts))
 
 
 # ---------------------------------------------------------------- markdown → blocos do Resolve
@@ -275,7 +293,11 @@ def main() -> int:
     (work / "figs").mkdir(parents=True, exist_ok=True)
     man = json.loads((REPO / "data" / "manifests" / f"enem-{year}.json").read_text())
     pdfs = {(int(f["day_code"][1]), f["booklet"]): f for f in man["files"] if f["kind"] == "prova"}
-    idx = {k: pdf_index(ROOT / "raw" / f"enem-{year}" / f["file"]) for k, f in pdfs.items()}
+    idx, rtext = {}, {}
+    for k, f in pdfs.items():
+        REGION_TEXT.clear()
+        idx[k] = pdf_index(ROOT / "raw" / f"enem-{year}" / f["file"])
+        rtext[k] = dict(REGION_TEXT)
 
     raw = {}
     for d in sorted((base / "questions").iterdir()):
@@ -290,6 +312,8 @@ def main() -> int:
         bk = 1 if day == 1 else 7
         vocab, page_of, size, regs = idx[(day, bk)]
         region = regs.get(pos, set())
+        global REGION_TEXT_CUR
+        REGION_TEXT_CUR = rtext[(day, bk)].get(pos, "")
         problems: list[str] = []
         log: list[str] = []
         key = keys.get((pos, lang))

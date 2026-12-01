@@ -99,6 +99,8 @@ def cmd_provas(zip_path: str, ano: int, chaves_path: str) -> None:
             if tot >= 30 and ok == tot:  # todas as posições do banco batem (anuladas e retidas não estão no banco)
                 found[rs[0]["SG_AREA"]].append((cp, rs[0]["TX_COR"], tot))
         for area, hits in found.items():
+            if len(hits) > 1 and len({frozenset(r["CO_ITEM"] for r in by[h[0]]) for h in hits}) == 1:
+                hits = hits[:1]  # mesmo caderno aplicado de novo (mesmos itens): fica a primeira prova; as outras entram em "regulares"
             if len(hits) != 1:
                 raise SystemExit(f"caderno {key}, {area}: {len(hits)} provas batem ({hits}); conferir antes de seguir")
             cp, cor, tot = hits[0]

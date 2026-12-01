@@ -1,0 +1,401 @@
+{
+ "ano": 2022,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "1065",
+   "batem": 50,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "1055",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "1085",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "1075",
+   "batem": 43,
+   "itens": 45
+  }
+ },
+ "prontas": 147,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: Difundi"
+   ]
+  },
+  {
+   "position": 2,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: parceiro"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: Descanso"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: far",
+    "palavra fora do PDF: favorite",
+    "palavra fora do PDF: perfect"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: crianzas"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: mäo"
+   ]
+  },
+  {
+   "position": 22,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: braile",
+    "palavra fora do PDF: irrestita"
+   ]
+  },
+  {
+   "position": 24,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: gramaticamente"
+   ]
+  },
+  {
+   "position": 33,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: corrêas"
+   ]
+  },
+  {
+   "position": 36,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tomara"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tendências"
+   ]
+  },
+  {
+   "position": 40,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: demostrar"
+   ]
+  },
+  {
+   "position": 50,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: HARDWAN",
+    "palavra fora do PDF: Marmoré",
+    "palavra fora do PDF: fabris"
+   ]
+  },
+  {
+   "position": 51,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: capa",
+    "palavra fora do PDF: funda"
+   ]
+  },
+  {
+   "position": 56,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: contemporárea"
+   ]
+  },
+  {
+   "position": 63,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: campenisnato"
+   ]
+  },
+  {
+   "position": 66,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: confome",
+    "palavra fora do PDF: respectivemerte"
+   ]
+  },
+  {
+   "position": 76,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: taipas"
+   ]
+  },
+  {
+   "position": 79,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Blográfica",
+    "palavra fora do PDF: ful"
+   ]
+  },
+  {
+   "position": 100,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 101,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 102,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: cDNAviral"
+   ]
+  },
+  {
+   "position": 103,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 109,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: temfunçãobiológicaeéacumulado"
+   ]
+  },
+  {
+   "position": 127,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: SADAVA",
+    "palavra fora do PDF: ciência",
+    "palavra fora do PDF: despertar",
+    "palavra fora do PDF: permitindo"
+   ]
+  },
+  {
+   "position": 132,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ompetição"
+   ]
+  },
+  {
+   "position": 135,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Iuz"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 143,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api A, Inep D"
+   ]
+  },
+  {
+   "position": 144,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E",
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 148,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 150,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Dmáx",
+    "palavra fora do PDF: Dmín"
+   ]
+  },
+  {
+   "position": 156,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 157,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 158,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 159,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: Auto",
+    "palavra fora do PDF: Copy",
+    "palavra fora do PDF: Copyfish",
+    "palavra fora do PDF: Detect",
+    "palavra fora do PDF: English",
+    "palavra fora do PDF: Fonteestões",
+    "palavra fora do PDF: OCR",
+    "palavra fora do PDF: Please",
+    "palavra fora do PDF: Recapture",
+    "palavra fora do PDF: Redo",
+    "palavra fora do PDF: Result",
+    "palavra fora do PDF: Translate",
+    "palavra fora do PDF: Translated",
+    "palavra fora do PDF: clipboard",
+    "palavra fora do PDF: estöes",
+    "palavra fora do PDF: grab",
+    "palavra fora do PDF: select",
+    "palavra fora do PDF: successful",
+    "palavra fora do PDF: text"
+   ]
+  },
+  {
+   "position": 166,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [],
+ "correcoes_automaticas": {
+  "1-ingles": [
+   "estadunidenenses → estadunidenses (PDF da questão)"
+  ],
+  "2-espanhol": [
+   "FERNANDEZ → FERNÁNDEZ"
+  ],
+  "2-ingles": [
+   "ofter → often (PDF da questão)"
+  ],
+  "4-espanhol": [
+   "critica → crítica"
+  ],
+  "13": [
+   "vinculo → vínculo",
+   "politicas → políticas"
+  ],
+  "16": [
+   "reconheci mento → reconhecimento"
+  ],
+  "18": [
+   "linguisticos → linguísticos"
+  ],
+  "22": [
+   "cientifica → científica"
+  ],
+  "24": [
+   "legitima → legítima"
+  ],
+  "37": [
+   "sonhando → sonhado (PDF da questão)"
+  ],
+  "41": [
+   "Antíqua → Antiqua (PDF da questão)"
+  ],
+  "50": [
+   "vitimas → vítimas"
+  ],
+  "60": [
+   "politica → política"
+  ],
+  "64": [
+   "contoladas → controladas (PDF da questão)"
+  ],
+  "72": [
+   "Disponivel → Disponível"
+  ],
+  "75": [
+   "Ouço → Ouça (PDF da questão)"
+  ],
+  "87": [
+   "numero → número",
+   "estigmatizarão → estigmatização (PDF da questão)"
+  ],
+  "89": [
+   "Yucután → Yucatán (PDF da questão)"
+  ],
+  "109": [
+   "Oelementoiodo → O elemento iodo"
+  ],
+  "131": [
+   "passadoda → passado da",
+   "químicaorgânica → química orgânica",
+   "compostosditos → compostos ditos"
+  ],
+  "158": [
+   "sugestäo → sugestão (PDF da questão)",
+   "sequndo → segundo (PDF da questão)"
+  ],
+  "159": [
+   "inicio → início"
+  ]
+ }
+}
