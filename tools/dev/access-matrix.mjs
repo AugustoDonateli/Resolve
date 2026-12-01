@@ -781,6 +781,15 @@ let batchId, proposalId;
   check("A", "nota acima de 500 caracteres é recusada", Boolean(bn.error), bn.error?.message ?? "aceitou!");
 }
 
+// ── Importação de questões oficiais (enem-api conferido por código, 01/12/2026) ──
+{
+  const one = [{ day: 1, booklet: 1, position: 199, lang: null, area: "LC", answer: "A", page: 1, page_size: [1, 1], stimulus: [], command: [{ id: "c1", type: "paragraph", text: "x" }], alternatives: {}, figures: [] }];
+  const v = await V.c.rpc("import_official_items", { p_year: 2023, p_note: "teste da matriz de acesso", p_questions: one });
+  check("visitante", "não importa questões", Boolean(v.error), v.error?.message ?? "importou!");
+  const a = await A.c.rpc("import_official_items", { p_year: 2023, p_note: "teste da matriz de acesso", p_questions: one });
+  check("A", "não importa questões", /resolve_not_editor|permission/.test(a.error?.message ?? ""), a.error?.message ?? "importou!");
+}
+
 // ── Arquivos ──
 {
   const bytes = new Blob(["arquivo de teste da matriz de acesso"], { type: "text/plain" });

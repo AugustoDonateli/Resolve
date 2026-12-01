@@ -1,0 +1,407 @@
+{
+ "ano": 2023,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "1201",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "1191",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "1221",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "1211",
+   "batem": 43,
+   "itens": 45
+  }
+ },
+ "prontas": 147,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": "espanhol",
+   "problems": [
+    "figura quebrada no enem-api"
+   ]
+  },
+  {
+   "position": 2,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: CAMPELL"
+   ]
+  },
+  {
+   "position": 3,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: smal",
+    "palavra fora do PDF: soi"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: abiertos",
+    "palavra fora do PDF: deshonestas",
+    "palavra fora do PDF: ocultos"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: Talo",
+    "palavra fora do PDF: históricio"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: LCC"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "ingles",
+   "problems": [
+    "figura quebrada no enem-api"
+   ]
+  },
+  {
+   "position": 8,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: iloglobo"
+   ]
+  },
+  {
+   "position": 12,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Crónica"
+   ]
+  },
+  {
+   "position": 16,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dicador"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: especializa",
+    "palavra fora do PDF: proposital"
+   ]
+  },
+  {
+   "position": 33,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: amarra",
+    "palavra fora do PDF: ideário"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: undo"
+   ]
+  },
+  {
+   "position": 44,
+   "lang": null,
+   "problems": [
+    "figura quebrada no enem-api"
+   ]
+  },
+  {
+   "position": 47,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: meado"
+   ]
+  },
+  {
+   "position": 48,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ÚEG"
+   ]
+  },
+  {
+   "position": 54,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: relativa"
+   ]
+  },
+  {
+   "position": 56,
+   "lang": null,
+   "problems": [
+    "figura quebrada no enem-api"
+   ]
+  },
+  {
+   "position": 65,
+   "lang": null,
+   "problems": [
+    "figura quebrada no enem-api",
+    "palavra fora do PDF: genêro",
+    "palavra fora do PDF: ina"
+   ]
+  },
+  {
+   "position": 66,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cérebro",
+    "palavra fora do PDF: escritonas"
+   ]
+  },
+  {
+   "position": 72,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: materiais",
+    "palavra fora do PDF: titânio"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: seauintes"
+   ]
+  },
+  {
+   "position": 96,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: CaCI"
+   ]
+  },
+  {
+   "position": 98,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: necleicos"
+   ]
+  },
+  {
+   "position": 101,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Premenstrual"
+   ]
+  },
+  {
+   "position": 129,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "figura quebrada no enem-api"
+   ]
+  },
+  {
+   "position": 132,
+   "lang": null,
+   "problems": [
+    "alternativa A vazia",
+    "alternativa B vazia",
+    "alternativa C vazia",
+    "alternativa D vazia",
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 145,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: AQnB"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 158,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 160,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 162,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 164,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 169,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 170,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "34 -",
+  "174 -"
+ ],
+ "correcoes_automaticas": {
+  "2-espanhol": [
+   "caracteristicas → características"
+  ],
+  "3-espanhol": [
+   "ambrosia → ambrosía"
+  ],
+  "3-ingles": [
+   "Disponivel → Disponível"
+  ],
+  "4-espanhol": [
+   "bebes → bebés (PDF da questão)"
+  ],
+  "5-ingles": [
+   "Disponivel → Disponível"
+  ],
+  "12": [
+   "saiam → saíam",
+   "Circulo → Círculo"
+  ],
+  "13": [
+   "pacifica → pacífica"
+  ],
+  "14": [
+   "capitulo → capítulo",
+   "capitulo → capítulo"
+  ],
+  "18": [
+   "noticia → notícia"
+  ],
+  "27": [
+   "Rahushisha → Rakushisha (PDF da questão)",
+   "oposto → aposto (PDF da questão)"
+  ],
+  "32": [
+   "embaiado → embalado (PDF da questão)"
+  ],
+  "36": [
+   "artistico → artístico"
+  ],
+  "38": [
+   "Kunumi → Kunumí",
+   "indigenas → indígenas"
+  ],
+  "40": [
+   "Olimpicos → Olímpicos",
+   "Disponivel → Disponível"
+  ],
+  "42": [
+   "fisicas → físicas"
+  ],
+  "45": [
+   "saude → saúde"
+  ],
+  "47": [
+   "lingua → língua"
+  ],
+  "50": [
+   "Disponivel → Disponível"
+  ],
+  "52": [
+   "Disponivel → Disponível"
+  ],
+  "57": [
+   "medidas → mediadas (PDF da questão)"
+  ],
+  "58": [
+   "Disponivel → Disponível",
+   "presenca → presença"
+  ],
+  "59": [
+   "cala → caía (PDF da questão)",
+   "principio → princípio",
+   "habitos → hábitos"
+  ],
+  "79": [
+   "MARQUEZ → MÁRQUEZ"
+  ],
+  "81": [
+   "Petropolis → Petrópolis",
+   "politico → político"
+  ],
+  "82": [
+   "portuqueses → portugueses (PDF da questão)"
+  ],
+  "83": [
+   "exporta → exposta (PDF da questão)"
+  ],
+  "87": [
+   "indole → índole"
+  ],
+  "98": [
+   "impar → ímpar"
+  ],
+  "106": [
+   "especifica → específica"
+  ],
+  "119": [
+   "competencia → competência"
+  ],
+  "129": [
+   "presenca → presença"
+  ],
+  "158": [
+   "dareceita → da receita"
+  ]
+ }
+}

@@ -39,6 +39,24 @@ RESOLVE_ANTHROPIC_API_KEY=... .venv/bin/python tagging.py raw/proposals/D2_CD7_Q
 - O job aceita também: várias figuras por questão (lista), alternativas que são figuras (`alternative`), quadros achatados reconstruídos como tabela em texto (`tables`, células separadas por " | "; o app desenha a tabela), troca de blocos por id (`block_fixes`, inclusive no comando), substituições literais conferidas no PDF (`replacements`) e a data do registro (`date`).
 - Registro do que foi aplicado no caderno 1 em `data/editorial/2026-11-10-*` e no caderno 7 em `data/editorial/2026-11-11-caderno7-*`; espaços restaurados em 11/11 (`data/editorial/2026-11-11-espacos-*.log`).
 
+## Nova edição pelo enem-api (a partir de 01/12/2026, caminho padrão)
+
+Sem extrair do PDF: o texto vem pronto do repositório público `yunger7/enem-api` (2009 a 2023) e a conferência é por código. Para 2023 levou uma sessão.
+
+```bash
+# fontes oficiais (PDF do caderno azul de cada dia e gabaritos) e cadastro da edição
+SSL_CERT_FILE=/root/.ccr/ca-bundle.crt .venv/bin/python fetch.py enem-<ano>     # sources/enem-<ano>.json; conferir a cor na capa
+.venv/bin/python seed_edicao.py <ano> ../../supabase/migrations/<data>_edicao_<ano>.sql   # aplicar pelo MCP
+# texto pronto, conferência e carga (microdados do ano em /home/user/inep, ver "TRI e microdados")
+.venv/bin/python baixar_enemapi.py <ano>
+.venv/bin/python importar_enemapi.py <ano> ../../data/editorial/enem-<ano>-enemapi-carga.json   # + data/editorial/enem-<ano>-enemapi-relatorio.json
+RESOLVE_EDITOR_ENV=<arquivo> node enviar_figuras.mjs raw/enemapi/<ano>/carga/figs
+RESOLVE_EDITOR_ENV=<arquivo> node carregar_enemapi.mjs ../../data/editorial/enem-<ano>-enemapi-carga.json   # import_official_items, só editor
+# depois, TRI e taxas: chaves a partir da carga, provas, ler, validar, fontes (MCP) e carregar <modelo> <ano> 2024 2025
+```
+
+Conferência em `importar_enemapi.py`: a prova azul de cada área é achada nos microdados pela sequência de gabaritos e cada questão só entra com a letra igual à do Inep; toda palavra precisa existir no PDF do caderno (palavra partida por hífen conta; acento que faltava é posto; erro de uma ou duas letras é trocado pela única palavra parecida da mesma questão no PDF; palavra grudada é separada em palavras da questão); fórmula em LaTeX, figura quebrada ou no meio da frase, alternativa vazia, notação mista (CaCl, A∩B) e o que sobrar retêm a questão, que vai para o relatório. Retidas se corrigem olhando o PDF e entram pela mesma carga. As questões entram com `annotation_status = 'pendentes'`: sem Raio-X nem etiquetas até a anotação.
+
 ## Nova edição (a partir de 11/11/2026)
 
 Fluxo usado para o Enem 2024, com o ano em `ENEM_ANO` (padrão 2025):

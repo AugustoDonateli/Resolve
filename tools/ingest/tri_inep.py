@@ -96,7 +96,7 @@ def cmd_provas(zip_path: str, ano: int, chaves_path: str) -> None:
                 if k in keys and pos in keys[k]:
                     tot += 1
                     ok += keys[k][pos] == r["TX_GABARITO"]
-            if tot >= 40 and ok == tot:  # todas as posições do banco batem (anuladas não estão no banco)
+            if tot >= 30 and ok == tot:  # todas as posições do banco batem (anuladas e retidas não estão no banco)
                 found[rs[0]["SG_AREA"]].append((cp, rs[0]["TX_COR"], tot))
         for area, hits in found.items():
             if len(hits) != 1:
@@ -152,7 +152,9 @@ def cmd_ler(zip_path: str, ano: int, amostra: int) -> None:
     provas = json.loads((DATA / f"enem-{ano}-provas.json").read_text())
     regular = {area: set(cps) for area, cps in provas["regulares"].items()}
     zf = zipfile.ZipFile(zip_path)
-    name = member(zf, f"RESULTADOS_{ano}")
+    # até 2023 o Inep publica um arquivo só (MICRODADOS_ENEM_<ano>), com as mesmas colunas por área
+    has = any(f"RESULTADOS_{ano}" in n.upper() for n in zf.namelist())
+    name = member(zf, f"RESULTADOS_{ano}" if has else f"MICRODADOS_ENEM_{ano}")
     rng = random.Random(ano)
     seen = defaultdict(int)
     sample: dict[str, list] = {a: [] for a in AREAS}
