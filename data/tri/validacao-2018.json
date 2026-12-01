@@ -1,0 +1,139 @@
+{
+ "ano": 2018,
+ "grade": [
+  -4.0,
+  4.0,
+  40
+ ],
+ "priori": {
+  "kind": "normal",
+  "mean": 0,
+  "sd": 1
+ },
+ "areas": {
+  "LC": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 108.0882,
+     "intercepto": 499.9775,
+     "ajuste_n": 3998,
+     "teste": {
+      "erro_medio_abs": 0.025,
+      "erro_p95": 0.048,
+      "erro_max": 0.08,
+      "vies": 0.001,
+      "n": 3999
+     },
+     "em_branco_fora": 3
+    },
+    "D=1.7": {
+     "inclinacao": 134.8795,
+     "intercepto": 474.995,
+     "ajuste_n": 3998,
+     "teste": {
+      "erro_medio_abs": 6.693,
+      "erro_p95": 17.898,
+      "erro_max": 96.499,
+      "vies": -0.538,
+      "n": 3999
+     },
+     "em_branco_fora": 3
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "CH": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 112.3137,
+     "intercepto": 501.4853,
+     "ajuste_n": 3992,
+     "teste": {
+      "erro_medio_abs": 0.025,
+      "erro_p95": 0.048,
+      "erro_max": 0.056,
+      "vies": 0.0,
+      "n": 3992
+     },
+     "em_branco_fora": 16
+    },
+    "D=1.7": {
+     "inclinacao": 120.1856,
+     "intercepto": 488.3114,
+     "ajuste_n": 3992,
+     "teste": {
+      "erro_medio_abs": 8.031,
+      "erro_p95": 22.463,
+      "erro_max": 95.671,
+      "vies": 0.153,
+      "n": 3992
+     },
+     "em_branco_fora": 16
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "CN": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 118.5089,
+     "intercepto": 505.7174,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 10.48,
+      "erro_p95": 27.181,
+      "erro_max": 54.752,
+      "vies": -0.256,
+      "n": 4000
+     },
+     "em_branco_fora": 1
+    },
+    "D=1.7": {
+     "inclinacao": 119.6421,
+     "intercepto": 489.3216,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 17.454,
+      "erro_p95": 44.479,
+      "erro_max": 131.475,
+      "vies": -0.101,
+      "n": 4000
+     },
+     "em_branco_fora": 1
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "MT": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 129.6584,
+     "intercepto": 500.0146,
+     "ajuste_n": 4000,
+     "teste": {
+      "erro_medio_abs": 0.026,
+      "erro_p95": 0.049,
+      "erro_max": 2.199,
+      "vies": 0.001,
+      "n": 4000
+     },
+     "em_branco_fora": 0
+    },
+    "D=1.7": {
+     "inclinacao": 127.7795,
+     "intercepto": 485.642,
+     "ajuste_n": 4000,
+     "teste": {
+      "erro_medio_abs": 16.986,
+      "erro_p95": 39.058,
+      "erro_max": 113.95,
+      "vies": 0.55,
+      "n": 4000
+     },
+     "em_branco_fora": 0
+    }
+   },
+   "escolhida": "D=1"
+  }
+ }
+}

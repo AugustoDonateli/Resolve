@@ -1,0 +1,46 @@
+{
+  "edition": "enem-2015",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2015",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T20:41:31+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2015/CAD_ENEM%202015_DIA%201_01_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "CAD_ENEM%202015_DIA%201_01_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "f22fda050f425eda16c39b69032ce494a70cb4deb7d35382125391457ac7e870",
+      "bytes": 996532,
+      "retrieved_at": "2026-12-01T20:41:29+00:00",
+      "pages": 32,
+      "first_page_excerpt": "A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA. PROVA DE CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS PROVA DE CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS Há uma doce luz no silêncio. LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1. Este CADERNO DE QUESTÕES contém 90 questões numeradas de 1 a 90, dispostas da seguinte maneira: a) as questões de número 1 a 45 são relativas à área d",
+      "color": "Azul",
+      "color_source": "capa do caderno: \"CADERNO 1\" e \"AZUL\""
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2015/CAD_ENEM%202015_DIA%202_07_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "CAD_ENEM%202015_DIA%202_07_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "9dce047bc669cf443a631921e8133333514cbd3350cfc7497192b485b04056ee",
+      "bytes": 955697,
+      "retrieved_at": "2026-12-01T20:41:31+00:00",
+      "pages": 32,
+      "first_page_excerpt": "A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA. PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS O que sou vale mais do que o meu canto. LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1. Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões numeradas de 91 a 180, dispostas da seguinte maneira: a) as quest",
+      "color": "Azul",
+      "color_source": "capa do caderno: \"CADERNO 7\" e \"AZUL\""
+    }
+  ]
+}

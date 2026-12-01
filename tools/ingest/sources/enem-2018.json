@@ -1,0 +1,27 @@
+{
+  "edition": "enem-2018",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2018",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2018/1DIA_01_AZUL_BAIXA.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2018/2DIA_07_AZUL_BAIXA.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true
+    }
+  ]
+}

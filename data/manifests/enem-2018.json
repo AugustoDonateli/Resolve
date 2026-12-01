@@ -1,0 +1,48 @@
+{
+  "edition": "enem-2018",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2018",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T20:41:09+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2018/1DIA_01_AZUL_BAIXA.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "1DIA_01_AZUL_BAIXA.pdf",
+      "status": "baixado",
+      "sha256": "5ee5ee4289901a95d0790d4816632660618ff373748b37c9bd44417ee494e64a",
+      "bytes": 1826209,
+      "retrieved_at": "2026-12-01T20:41:07+00:00",
+      "pages": 32,
+      "first_page_excerpt": "LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1. Este CADERNO DE QUESTÕES contém 90 questões numeradas de 01 a 90 e a Proposta de Redação, dispostas da seguinte maneira: a) questões de número 01 a 45, relativas à área de Linguagens, Códigos e suas Tecnologias; b) Proposta de Redação; c) questões de número 46 a 90, relativas à área de Ciências Humanas e suas Tecnologias. ATENÇÃO: as questões de 01 a 05",
+      "cover_booklet": 1,
+      "color": "Azul",
+      "color_source": "capa do caderno: \"CADERNO 1\" e \"AZUL\""
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2018/2DIA_07_AZUL_BAIXA.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "2DIA_07_AZUL_BAIXA.pdf",
+      "status": "baixado",
+      "sha256": "cfca731b6655487b52e870ede46b227810534d01efc9c8295a03af809e02c7d8",
+      "bytes": 725679,
+      "retrieved_at": "2026-12-01T20:41:09+00:00",
+      "pages": 32,
+      "first_page_excerpt": "LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1. Este CADERNO DE QUESTÕES contém 90 questões numeradas de 91 a 180, dispostas da seguinte maneira: a) questões de número 91 a 135, relativas à área de Ciências da Natureza e suas Tecnologias; b) questões de número 136 a 180, relativas à área de Matemática e suas Tecnologias. 2. &RQ¿UD VH D TXDQWLGDGH H D RUGHP GDV TXHVW}HV GR VHX &$'(512 '( 48(67®(6 HVWm",
+      "cover_booklet": 7,
+      "color": "Azul",
+      "color_source": "capa do caderno: \"CADERNO 7\" e \"AZUL\""
+    }
+  ]
+}

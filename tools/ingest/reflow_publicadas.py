@@ -16,7 +16,13 @@ NOTE = "Texto reorganizado: quebras de linha do PDF juntadas em parágrafo corri
 def main() -> int:
     dry = "--dry" in sys.argv
     api = Api()
-    rows = api.rest("GET", "study_items", query="?annotation_status=eq.pendentes&select=item_version_id,stimulus_blocks,command_blocks,alternatives&limit=2000")
+    rows, off = [], 0
+    while True:  # a API devolve no máximo 1000 linhas por consulta
+        page = api.rest("GET", "study_items", query=f"?annotation_status=eq.pendentes&select=item_version_id,stimulus_blocks,command_blocks,alternatives&order=item_version_id&limit=1000&offset={off}")
+        rows += page
+        if len(page) < 1000:
+            break
+        off += 1000
     changed = 0
     for r in rows:
         stim = r["stimulus_blocks"] or []

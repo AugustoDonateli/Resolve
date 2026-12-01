@@ -1,0 +1,282 @@
+{
+ "ano": 2019,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "511",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "507",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "503",
+   "batem": 42,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "515",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 159,
+ "retidas": [
+  {
+   "position": 2,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: Dispon",
+    "palavra fora do PDF: align",
+    "palavra fora do PDF: iacute",
+    "palavra fora do PDF: right",
+    "palavra fora do PDF: strong",
+    "palavra fora do PDF: style",
+    "palavra fora do PDF: text",
+    "palavra fora do PDF: vel",
+    "texto com marcação ou caractere inválido (fórmula quebrada?)"
+   ]
+  },
+  {
+   "position": 17,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cheios",
+    "palavra fora do PDF: cruzou"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dentes",
+    "palavra fora do PDF: indepen"
+   ]
+  },
+  {
+   "position": 21,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: desgo",
+    "palavra fora do PDF: vernada"
+   ]
+  },
+  {
+   "position": 27,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: construílo",
+    "palavra fora do PDF: dua",
+    "palavra fora do PDF: indivi",
+    "palavra fora do PDF: lizada"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: favorecem",
+    "palavra fora do PDF: nela"
+   ]
+  },
+  {
+   "position": 38,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: DANGELO",
+    "palavra fora do PDF: isuper"
+   ]
+  },
+  {
+   "position": 42,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: impressionais"
+   ]
+  },
+  {
+   "position": 48,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: sulamericana"
+   ]
+  },
+  {
+   "position": 60,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: nização",
+    "palavra fora do PDF: orga"
+   ]
+  },
+  {
+   "position": 61,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Infinito",
+    "palavra fora do PDF: Observar",
+    "palavra fora do PDF: baleias",
+    "palavra fora do PDF: barulho",
+    "palavra fora do PDF: caem",
+    "palavra fora do PDF: folhas",
+    "palavra fora do PDF: golfinho",
+    "palavra fora do PDF: identificadas",
+    "palavra fora do PDF: nadar"
+   ]
+  },
+  {
+   "position": 62,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: terreiros"
+   ]
+  },
+  {
+   "position": 63,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: beneficias",
+    "palavra fora do PDF: benéfica",
+    "palavra fora do PDF: burguesia",
+    "palavra fora do PDF: exclusivistas",
+    "palavra fora do PDF: incipiente",
+    "palavra fora do PDF: operação"
+   ]
+  },
+  {
+   "position": 64,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Falsificação",
+    "palavra fora do PDF: teses"
+   ]
+  },
+  {
+   "position": 71,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: manifestac"
+   ]
+  },
+  {
+   "position": 73,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: orientação"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: expresso"
+   ]
+  },
+  {
+   "position": 106,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: matizado"
+   ]
+  },
+  {
+   "position": 147,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: lustrado"
+   ]
+  },
+  {
+   "position": 150,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 151,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX",
+    "palavra fora do PDF: més"
+   ]
+  },
+  {
+   "position": 163,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "5 ingles",
+  "98 -",
+  "100 -",
+  "128 -"
+ ],
+ "correcoes_automaticas": {
+  "15": [
+   "altíssíma → altíssima (PDF da questão)"
+  ],
+  "19": [
+   "video → vídeo"
+  ],
+  "26": [
+   "violacão → violação (PDF da questão)"
+  ],
+  "27": [
+   "adquirí → adquiri (PDF da questão)"
+  ],
+  "30": [
+   "catálagos → catálogos (PDF da questão)"
+  ],
+  "32": [
+   "possivel → possível"
+  ],
+  "34": [
+   "principio → princípio",
+   "lingua → língua"
+  ],
+  "41": [
+   "deixaresmos → deixaremos (PDF da questão)"
+  ],
+  "45": [
+   "verbos → versos (PDF da questão)"
+  ],
+  "51": [
+   "normais → normas (PDF da questão)"
+  ],
+  "95": [
+   "termoquí micas → termoquímicas"
+  ],
+  "104": [
+   "ocorrância → ocorrência (PDF da questão)"
+  ],
+  "106": [
+   "exata mente → exatamente"
+  ],
+  "137": [
+   "macrophyila → macrophylla (PDF da questão)"
+  ],
+  "140": [
+   "curtaduração → curta duração"
+  ],
+  "142": [
+   "cercado → cercada (PDF da questão)"
+  ],
+  "147": [
+   "patio → pátio"
+  ],
+  "154": [
+   "Disponivel → Disponível"
+  ],
+  "178": [
+   "ultima → última",
+   "ultima → última"
+  ]
+ }
+}

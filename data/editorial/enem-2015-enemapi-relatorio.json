@@ -1,0 +1,236 @@
+{
+ "ano": 2015,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "241",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "231",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "235",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "245",
+   "batem": 44,
+   "itens": 45
+  }
+ },
+ "prontas": 157,
+ "retidas": [
+  {
+   "position": 5,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Subverter"
+   ]
+  },
+  {
+   "position": 6,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: GÂNGAVO"
+   ]
+  },
+  {
+   "position": 10,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tev"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Impulsionou"
+   ]
+  },
+  {
+   "position": 34,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fabulação"
+   ]
+  },
+  {
+   "position": 35,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cultual"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: instalavam"
+   ]
+  },
+  {
+   "position": 41,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: loop"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ilustrando"
+   ]
+  },
+  {
+   "position": 47,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Eutrofização"
+   ]
+  },
+  {
+   "position": 59,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Éter"
+   ]
+  },
+  {
+   "position": 62,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cabeç"
+   ]
+  },
+  {
+   "position": 89,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: intermediários"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: corn"
+   ]
+  },
+  {
+   "position": 92,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: nustre"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: sossiego"
+   ]
+  },
+  {
+   "position": 95,
+   "lang": null,
+   "problems": [
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 110,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Mati"
+   ]
+  },
+  {
+   "position": 112,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Iorque"
+   ]
+  },
+  {
+   "position": 115,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Angelis"
+   ]
+  },
+  {
+   "position": 119,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: translúcidas"
+   ]
+  },
+  {
+   "position": 120,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: citadito"
+   ]
+  },
+  {
+   "position": 125,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: interent"
+   ]
+  },
+  {
+   "position": 126,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: literários"
+   ]
+  },
+  {
+   "position": 130,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: clã"
+   ]
+  },
+  {
+   "position": 144,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: executdas"
+   ]
+  },
+  {
+   "position": 150,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "95 ingles",
+  "145 -"
+ ],
+ "correcoes_automaticas": {
+  "5": [
+   "camponestas → camponesas (OCR da questão; palavra de dicionário)"
+  ],
+  "42": [
+   "púbicos → públicos (OCR da questão; palavra de dicionário)"
+  ],
+  "121": [
+   "estudants → estudantes (OCR da questão; palavra de dicionário)"
+  ],
+  "135": [
+   "eletro magnéticas → eletromagnéticas"
+  ]
+ }
+}

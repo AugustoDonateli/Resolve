@@ -45,8 +45,15 @@ UNSAFE = re.compile(r"(<[a-zA-Z][a-zA-Z0-9-]*([\s/][^<>]*)?>|</[a-zA-Z][^<>]*>|<
 UNSAFE_CI = re.compile(r"(javascript\s*:|vbscript\s*:|data\s*:\s*text/html|\bon[a-z]{3,}\s*=|&#x?0*3c;?|&lt;\s*script)", re.I)
 
 
-def area_of(pos: int) -> str:
+def area_of(pos: int, year: int = 2023) -> str:
+    """Área pela posição. Até 2016 o 1º dia era Humanas e Natureza (1–90) e o 2º, Linguagens e Matemática (91–180)."""
+    if year <= 2016:
+        return "CH" if pos <= 45 else "CN" if pos <= 90 else "LC" if pos <= 135 else "MT"
     return "LC" if pos <= 45 else "CH" if pos <= 90 else "CN" if pos <= 135 else "MT"
+
+
+def language_positions(year: int) -> range:
+    return range(91, 96) if year <= 2016 else range(1, 6)
 
 
 def norm(w: str) -> str:
@@ -311,8 +318,11 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
 
 # ---------------------------------------------------------------- markdown → blocos do Resolve
 
+MD_ESCAPE = re.compile(r"\\([\[\]\-*_()#.!+`|>~{}])")
+
+
 def clean_inline(s: str) -> str:
-    s = s.replace("**", "").replace("\u00a0", " ")
+    s = MD_ESCAPE.sub(r"\1", s.replace("**", "").replace("\u00a0", " "))  # "\[" e "\-" do markdown viram o caractere
     s = re.sub(r"(?<![\w*])_([^_\n]+)_(?!\w)", r"\1", s)
     s = re.sub(r"[ \t]+\n", "\n", s)
     return re.sub(r"[ \t]{2,}", " ", s).strip()
@@ -417,6 +427,8 @@ def reflow_text(text: str) -> tuple[str, str | None]:
 def reflow_blocks(blocks: list[dict]) -> list[dict]:
     out: list[dict] = []
     for b in blocks:
+        if b.get("text") and MD_ESCAPE.search(b["text"]):
+            b = {**b, "text": MD_ESCAPE.sub(r"\1", b["text"])}
         if b.get("type") == "paragraph" and re.search(r"(^|\n)\* ", b.get("text") or ""):
             b = {**b, "text": re.sub(r"(^|\n)\* ", r"\1• ", b["text"])}  # marcador de lista do markdown
         if b.get("type") in ("paragraph", "source") and "\n" in (b.get("text") or ""):
@@ -437,6 +449,8 @@ def inep_keys(year: int, answers: dict[tuple[int, str], str]) -> tuple[dict, dic
     zf = zipfile.ZipFile(INEP / f"microdados_enem_{year}.zip")
     name = next(n for n in zf.namelist() if n.upper().endswith(f"ITENS_PROVA_{year}.CSV"))
     rows = list(csv.DictReader(io.TextIOWrapper(zf.open(name), encoding="latin1"), delimiter=";"))
+    from tri_inep import normalize_positions
+    rows = normalize_positions(rows, year)  # posição dos microdados → posição no caderno
     by = defaultdict(list)
     for r in rows:
         if r["IN_ITEM_ADAPTADO"] != "1":
@@ -509,6 +523,12 @@ def main() -> int:
         stim = to_blocks(fix_text(q["context"] or "", vocab, log, problems, region), "s", figs, problems)
         cmd = to_blocks(fix_text(q["alternativesIntroduction"] or "", vocab, log, problems, region), "c", figs, problems)
         stim, cmd = reflow_blocks(stim), reflow_blocks(cmd)
+        # comando com linha que termina em preposição e frase nova em seguida: falta algo (fórmula não transcrita)
+        cmd_lines = [l.strip() for b in cmd if b.get("type") == "paragraph" for l in (b.get("text") or "").split("\n")]
+        for a, b2 in zip(cmd_lines, cmd_lines[1:]):
+            if re.search(r"\b(para|por|de|do|da|com|em|é|igual a|vale)$", a) and b2[:1].isupper():
+                problems.append(f"comando cortado (falta fórmula?): …{a[-40:]}")
+                break
         if not cmd:
             problems.append("sem comando")
         alts = {}
@@ -543,7 +563,7 @@ def main() -> int:
             f.update(sha=hashlib.sha256(png).hexdigest(), w=im.width, h=im.height)
             (work / "figs" / f"{f['sha']}.png").write_bytes(png)
             del f["url"]
-        rec = {"day": day, "booklet": bk, "position": pos, "lang": None if lang == "-" else lang, "area": area_of(pos),
+        rec = {"day": day, "booklet": bk, "position": pos, "lang": None if lang == "-" else lang, "area": area_of(pos, year),
                "answer": q["correctAlternative"], "co_item": key[1] if key else None, "page": page_of.get(pos, 1),
                "page_size": size, "stimulus": stim, "command": cmd, "alternatives": alts, "figures": figs}
         if log:
@@ -553,7 +573,8 @@ def main() -> int:
         else:
             out.append(rec)
 
-    expected = {(p, "-") for p in range(6, 181)} | {(p, l) for p in range(1, 6) for l in ("ingles", "espanhol")}
+    lp = language_positions(year)
+    expected = {(p, "-") for p in range(1, 181) if p not in lp} | {(p, l) for p in lp for l in ("ingles", "espanhol")}
     missing = sorted(expected - set(raw))
     report = {"ano": year, "fonte": "https://github.com/yunger7/enem-api (public/<ano>)", "provas_inep": chosen,
               "prontas": len(out), "retidas": held, "ausentes_no_enem_api": [f"{p} {l}" for p, l in missing], "correcoes_automaticas": fixes}

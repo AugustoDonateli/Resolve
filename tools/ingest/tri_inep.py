@@ -65,7 +65,32 @@ def open_member(zip_path: str, zf: zipfile.ZipFile, name: str):
 
 def read_items(zf: zipfile.ZipFile, ano: int) -> list[dict]:
     with zf.open(member(zf, f"ITENS_PROVA_{ano}")) as f:
-        return list(csv.DictReader(io.TextIOWrapper(f, encoding="latin1"), delimiter=";"))
+        rows = list(csv.DictReader(io.TextIOWrapper(f, encoding="latin1"), delimiter=";"))
+    return normalize_positions(rows, ano)
+
+
+AREA_START = {"new": {"LC": 1, "CH": 46, "CN": 91, "MT": 136}, "old": {"CH": 1, "CN": 46, "LC": 91, "MT": 136}}
+
+
+def normalize_positions(rows: list[dict], ano: int) -> list[dict]:
+    """Posição dos microdados → posição no caderno. Em algumas edições (2017) cada área vem numerada a partir de 1 e
+    Linguagens de 1 a 50 (inglês 1–5, espanhol 6–10, comuns a partir de 11); no caderno o espanhol ocupa as posições
+    do inglês e cada área começa no seu número (até 2016: Humanas 1, Natureza 46, Linguagens 91, Matemática 136)."""
+    start = AREA_START["old" if ano <= 2016 else "new"]
+    by = defaultdict(list)
+    for r in rows:
+        by[r["CO_PROVA"]].append(r)
+    for rs in by.values():
+        area = rs[0]["SG_AREA"]
+        pos = sorted({int(r["CO_POSICAO"]) for r in rs})
+        first = pos[0]
+        lc50 = area == "LC" and len(pos) == 50
+        for r in rs:
+            p0 = int(r["CO_POSICAO"])
+            if lc50 and p0 >= first + 5:
+                p0 -= 5
+            r["CO_POSICAO"] = str(p0 - first + start[area])
+    return rows
 
 
 def num(v: str) -> float | None:
@@ -99,6 +124,8 @@ def cmd_provas(zip_path: str, ano: int, chaves_path: str) -> None:
             if tot >= 15 and ok == tot:  # todas as posições do banco batem (anuladas e retidas não estão no banco)
                 found[rs[0]["SG_AREA"]].append((cp, rs[0]["TX_COR"], tot))
         for area, hits in found.items():
+            if len(hits) > 1 and sum(1 for h in hits if h[1].upper() == "AZUL") == 1:
+                hits = [h for h in hits if h[1].upper() == "AZUL"]  # o caderno do banco é o azul; a outra cor é versão adaptada
             if len(hits) > 1 and len({frozenset(r["CO_ITEM"] for r in by[h[0]]) for h in hits}) == 1:
                 hits = sorted(hits, key=lambda h: int(h[0]))[:1]  # mesmo caderno aplicado de novo (mesmos itens): fica a primeira prova; as outras entram em "regulares"
             if len(hits) != 1:

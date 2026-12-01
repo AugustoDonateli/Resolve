@@ -1,0 +1,193 @@
+{
+ "edition": "microdados-enem-2015",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2015.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "c550ad31daf8fc5aeb35d1c5c9d63ea0882d4276b8641373862b834584e6fb4c",
+ "bytes": 985586230,
+ "retrieved_at": "2026-12-01T21:30:00+00:00",
+ "files": [
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2015.ods",
+   "bytes": 24620
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2015.xlsx",
+   "bytes": 39634
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2015.R",
+   "bytes": 2849
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2015.R",
+   "bytes": 29143
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2015.sas",
+   "bytes": 3747
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2015.sas",
+   "bytes": 30709
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2015.sps",
+   "bytes": 3632
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2015.sps",
+   "bytes": 22941
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/edital_enem_2015_dou.pdf",
+   "bytes": 585265
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Leia_Me_Enem_2015.pdf",
+   "bytes": 174567
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Matriz_Referencia_Enem.pdf",
+   "bytes": 177800
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Thumbs.db",
+   "bytes": 65536
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno1_Azul_Sab.pdf",
+   "bytes": 996532
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno2_Amarelo_Sab.pdf",
+   "bytes": 1001731
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno3_Branco_Sab.pdf",
+   "bytes": 1016876
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno4_Rosa_Sab.pdf",
+   "bytes": 987843
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno5_Amarelo_Dom.pdf",
+   "bytes": 940994
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno6_Cinza_Dom.pdf",
+   "bytes": 990078
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno7_Azul_Dom.pdf",
+   "bytes": 955697
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Caderno8_Rosa_Dom.pdf",
+   "bytes": 938676
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno1_Azul_Sab.pdf",
+   "bytes": 261439
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno2_Amarelo_Sab.pdf",
+   "bytes": 261934
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno3_Branco_Sab.pdf",
+   "bytes": 262716
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno4_Rosa_Sab.pdf",
+   "bytes": 261815
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno5_Amarelo_Dom.pdf",
+   "bytes": 263843
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno6_Cinza_Dom.pdf",
+   "bytes": 271532
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno7_Azul_Dom.pdf",
+   "bytes": 263901
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Gab_Caderno8_Rosa_Dom.pdf",
+   "bytes": 263775
+  },
+  {
+   "name": "PROVAS e GABARITOS/PRIMEIRA APLICAÇÃO/Thumbs.db",
+   "bytes": 53248
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno1_Azul_Sab_2.pdf.pdf",
+   "bytes": 5008192
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno2_Amarelo_Sab_2.pdf.pdf",
+   "bytes": 5021846
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno3_Branco_Sab_2.pdf.pdf",
+   "bytes": 5069780
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno4_Rosa_Sab_2.pdf.pdf",
+   "bytes": 5023707
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno5_Amarelo_Dom_2.pdf.pdf",
+   "bytes": 5826691
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno6_Cinza_Dom_2.pdf.pdf",
+   "bytes": 5890625
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno7_Azul_Dom_2.pdf.pdf",
+   "bytes": 5825249
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Caderno8_Rosa_Dom_2.pdf.pdf",
+   "bytes": 5825526
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Gab_Dom_2.pdf.pdf",
+   "bytes": 350533
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Gab_Sab_2.pdf.pdf",
+   "bytes": 289436
+  },
+  {
+   "name": "PROVAS e GABARITOS/SEGUNDA APLICAÇÃO/Thumbs.db",
+   "bytes": 29184
+  },
+  {
+   "name": "PROVAS e GABARITOS/Thumbs.db",
+   "bytes": 33792
+  },
+  {
+   "name": "DADOS/ITENS_PROVA_2015.csv",
+   "bytes": 154763
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2015.csv",
+   "bytes": 4057635503
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

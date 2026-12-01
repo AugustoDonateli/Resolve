@@ -1,0 +1,453 @@
+{
+ "ano": 2018,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "455",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "451",
+   "batem": 44,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "447",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "459",
+   "batem": 44,
+   "itens": 45
+  }
+ },
+ "prontas": 129,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: iba"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: estafa"
+   ]
+  },
+  {
+   "position": 12,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: flimes"
+   ]
+  },
+  {
+   "position": 14,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: desflie"
+   ]
+  },
+  {
+   "position": 15,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api C, Inep D"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: iria"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: POLESSO",
+    "palavra fora do PDF: levávamos"
+   ]
+  },
+  {
+   "position": 24,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: camufla"
+   ]
+  },
+  {
+   "position": 29,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fotografa",
+    "palavra fora do PDF: fotossensível"
+   ]
+  },
+  {
+   "position": 30,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: transformei"
+   ]
+  },
+  {
+   "position": 36,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ignorãças"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ungua"
+   ]
+  },
+  {
+   "position": 42,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: vidr"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Encontrando"
+   ]
+  },
+  {
+   "position": 49,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: filósofo",
+    "palavra fora do PDF: fllósofo"
+   ]
+  },
+  {
+   "position": 55,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: esgueirando",
+    "palavra fora do PDF: fresta"
+   ]
+  },
+  {
+   "position": 56,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Lidei"
+   ]
+  },
+  {
+   "position": 68,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: TODOROV"
+   ]
+  },
+  {
+   "position": 69,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Henfíi"
+   ]
+  },
+  {
+   "position": 82,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ambientalistas",
+    "palavra fora do PDF: atmosféricas",
+    "palavra fora do PDF: convectivas"
+   ]
+  },
+  {
+   "position": 83,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: existiu"
+   ]
+  },
+  {
+   "position": 84,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: flccional"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: EIsevier",
+    "palavra fora do PDF: Kelsen"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: baseados",
+    "palavra fora do PDF: encurtamento"
+   ]
+  },
+  {
+   "position": 92,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: itros"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: Kõnlg"
+   ]
+  },
+  {
+   "position": 95,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 106,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: diferenciam"
+   ]
+  },
+  {
+   "position": 107,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Anonáceas",
+    "palavra fora do PDF: fruta"
+   ]
+  },
+  {
+   "position": 109,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 116,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: corantes"
+   ]
+  },
+  {
+   "position": 117,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: morfológicas"
+   ]
+  },
+  {
+   "position": 118,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 121,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 125,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: flime"
+   ]
+  },
+  {
+   "position": 126,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: SEOUD",
+    "palavra fora do PDF: hidrofóbica",
+    "palavra fora do PDF: melo"
+   ]
+  },
+  {
+   "position": 127,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: progênie",
+    "palavra fora do PDF: prováveis"
+   ]
+  },
+  {
+   "position": 128,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: montagem"
+   ]
+  },
+  {
+   "position": 136,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: aij"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 138,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: forneceria"
+   ]
+  },
+  {
+   "position": 139,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 142,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 146,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 148,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 151,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 154,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 155,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 159,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Minecraft"
+   ]
+  },
+  {
+   "position": 163,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 168,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: mamíferos"
+   ]
+  },
+  {
+   "position": 173,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: içada",
+    "palavra fora do PDF: içar"
+   ]
+  },
+  {
+   "position": 174,
+   "lang": null,
+   "problems": [
+    "comando cortado (falta fórmula?): …Considere 0,30 como aproximação para"
+   ]
+  },
+  {
+   "position": 175,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: confecciona"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "62 -"
+ ],
+ "correcoes_automaticas": {
+  "69": [
+   "Fiiho → Filho (OCR da questão; palavra de dicionário)"
+  ],
+  "83": [
+   "Cuitural → Cultural (OCR da questão; palavra de dicionário)"
+  ],
+  "89": [
+   "científlca → científica (OCR da questão; palavra de dicionário)"
+  ],
+  "108": [
+   "gráico → gráfico (OCR da questão; palavra de dicionário)"
+  ],
+  "126": [
+   "cadela → cadeia (OCR da questão; palavra de dicionário)",
+   "cadela → cadeia (OCR da questão; palavra de dicionário)"
+  ]
+ }
+}

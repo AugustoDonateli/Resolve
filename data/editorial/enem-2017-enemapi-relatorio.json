@@ -1,0 +1,356 @@
+{
+ "ano": 2017,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "399",
+   "batem": 50,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "395",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "391",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "403",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 144,
+ "retidas": [
+  {
+   "position": 2,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: Recrutará",
+    "palavra fora do PDF: staff"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: incredulidad"
+   ]
+  },
+  {
+   "position": 6,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: acta",
+    "palavra fora do PDF: filósofo"
+   ]
+  },
+  {
+   "position": 9,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ATISTA"
+   ]
+  },
+  {
+   "position": 10,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: gabas"
+   ]
+  },
+  {
+   "position": 12,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ouilombo",
+    "palavra fora do PDF: tupinaformação"
+   ]
+  },
+  {
+   "position": 14,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: BOBBIP"
+   ]
+  },
+  {
+   "position": 17,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Dis"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: safra"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fale",
+    "palavra fora do PDF: omplicado"
+   ]
+  },
+  {
+   "position": 23,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: CHICOBUARQUE"
+   ]
+  },
+  {
+   "position": 25,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Acessado",
+    "palavra fora do PDF: finalíssima",
+    "palavra fora do PDF: legria"
+   ]
+  },
+  {
+   "position": 30,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Leminsky"
+   ]
+  },
+  {
+   "position": 33,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: finalização"
+   ]
+  },
+  {
+   "position": 38,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: esguia"
+   ]
+  },
+  {
+   "position": 39,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: pésmuito"
+   ]
+  },
+  {
+   "position": 44,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: internados",
+    "palavra fora do PDF: interrogativas",
+    "palavra fora do PDF: saíram"
+   ]
+  },
+  {
+   "position": 45,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dialogando",
+    "palavra fora do PDF: valorizando"
+   ]
+  },
+  {
+   "position": 46,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: marfim"
+   ]
+  },
+  {
+   "position": 48,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dafilosofia"
+   ]
+  },
+  {
+   "position": 51,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: expressara"
+   ]
+  },
+  {
+   "position": 66,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: imfuência"
+   ]
+  },
+  {
+   "position": 69,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Caramond"
+   ]
+  },
+  {
+   "position": 70,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: DUBYG"
+   ]
+  },
+  {
+   "position": 74,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: combatem"
+   ]
+  },
+  {
+   "position": 78,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: PANDOLFI"
+   ]
+  },
+  {
+   "position": 82,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: alferes"
+   ]
+  },
+  {
+   "position": 85,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fazê"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Descaracterização"
+   ]
+  },
+  {
+   "position": 96,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: excedente"
+   ]
+  },
+  {
+   "position": 108,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: hmin",
+    "palavra fora do PDF: hmáx"
+   ]
+  },
+  {
+   "position": 109,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: interferem"
+   ]
+  },
+  {
+   "position": 112,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: trombone"
+   ]
+  },
+  {
+   "position": 119,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: NaCI",
+    "notação fora do PDF: pKa",
+    "palavra fora do PDF: HCI"
+   ]
+  },
+  {
+   "position": 121,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: duráveis"
+   ]
+  },
+  {
+   "position": 126,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: interferem"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 141,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 156,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: transferidor"
+   ]
+  },
+  {
+   "position": 162,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fisiologista"
+   ]
+  },
+  {
+   "position": 163,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [],
+ "correcoes_automaticas": {
+  "12": [
+   "Ouanto → Quanto (OCR da questão; palavra de dicionário)"
+  ],
+  "25": [
+   "contes → cortes (OCR da questão; palavra de dicionário)"
+  ],
+  "49": [
+   "lluminismo → Iluminismo (OCR da questão; palavra de dicionário)",
+   "lluminismo → Iluminismo (OCR da questão; palavra de dicionário)"
+  ],
+  "64": [
+   "conduto → conduta (OCR da questão; palavra de dicionário)"
+  ],
+  "88": [
+   "Pauto → Paulo (OCR da questão; palavra de dicionário)"
+  ],
+  "112": [
+   "gradativa mente → gradativamente"
+  ],
+  "122": [
+   "flnal → final (OCR da questão; palavra de dicionário)"
+  ],
+  "162": [
+   "hipérbola → hipérbole (OCR da questão; palavra de dicionário)"
+  ]
+ }
+}

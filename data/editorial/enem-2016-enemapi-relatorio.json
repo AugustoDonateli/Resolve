@@ -1,0 +1,291 @@
+{
+ "ano": 2016,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "299",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "295",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "291",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "303",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 151,
+ "retidas": [
+  {
+   "position": 2,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: hiperinflação"
+   ]
+  },
+  {
+   "position": 3,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: refugiar"
+   ]
+  },
+  {
+   "position": 6,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: obriguam"
+   ]
+  },
+  {
+   "position": 9,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: meios"
+   ]
+  },
+  {
+   "position": 15,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: civilizatória",
+    "palavra fora do PDF: espirituais",
+    "palavra fora do PDF: religião"
+   ]
+  },
+  {
+   "position": 41,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Sunidade"
+   ]
+  },
+  {
+   "position": 42,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: recep"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: séc"
+   ]
+  },
+  {
+   "position": 44,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: BARCINSKI",
+    "palavra fora do PDF: Renato"
+   ]
+  },
+  {
+   "position": 47,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E"
+   ]
+  },
+  {
+   "position": 51,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: TUBINO",
+    "palavra fora do PDF: insolúveis",
+    "palavra fora do PDF: radiológicos"
+   ]
+  },
+  {
+   "position": 52,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: estereoisomeria"
+   ]
+  },
+  {
+   "position": 59,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: RAB",
+    "palavra fora do PDF: RBC"
+   ]
+  },
+  {
+   "position": 61,
+   "lang": null,
+   "problems": [
+    "sem comando"
+   ]
+  },
+  {
+   "position": 67,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: sofridas"
+   ]
+  },
+  {
+   "position": 73,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cnpgc"
+   ]
+  },
+  {
+   "position": 79,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: constituidas"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: nature",
+    "palavra fora do PDF: step"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Italy",
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: traiçoeiras"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: ryone"
+   ]
+  },
+  {
+   "position": 95,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: noun"
+   ]
+  },
+  {
+   "position": 99,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: molest"
+   ]
+  },
+  {
+   "position": 100,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cangústia",
+    "palavra fora do PDF: ontemplação"
+   ]
+  },
+  {
+   "position": 107,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: obediência"
+   ]
+  },
+  {
+   "position": 108,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: FGVRAE"
+   ]
+  },
+  {
+   "position": 112,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: afetivamente"
+   ]
+  },
+  {
+   "position": 114,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: observador"
+   ]
+  },
+  {
+   "position": 117,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Surpreender",
+    "palavra fora do PDF: leitora"
+   ]
+  },
+  {
+   "position": 119,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Prain",
+    "palavra fora do PDF: camafeu",
+    "palavra fora do PDF: estiveste",
+    "palavra fora do PDF: filligranado"
+   ]
+  },
+  {
+   "position": 121,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: saltofora"
+   ]
+  },
+  {
+   "position": 129,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Book"
+   ]
+  },
+  {
+   "position": 134,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ataulfo"
+   ]
+  },
+  {
+   "position": 140,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: enfrentariam"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "93 ingles"
+ ],
+ "correcoes_automaticas": {
+  "43": [
+   "Illustração → Ilustração (OCR da questão; palavra de dicionário)"
+  ],
+  "91-espanhol": [
+   "piei → piel (OCR da questão; palavra de dicionário)"
+  ]
+ }
+}
