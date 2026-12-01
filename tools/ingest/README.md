@@ -55,6 +55,8 @@ RESOLVE_EDITOR_ENV=<arquivo> node carregar_enemapi.mjs ../../data/editorial/enem
 # depois, TRI e taxas: chaves a partir da carga, provas, ler, validar, fontes (MCP) e carregar <modelo> <ano> 2024 2025
 ```
 
+Particularidades já tratadas: PDF sem texto legível vai para o OCR (tesseract por+eng+spa: `apt-get install -y tesseract-ocr tesseract-ocr-por tesseract-ocr-spa`); página de duas colunas é lida coluna por coluna; ligaduras fi/fl/ff com espaço são emendadas; capa sem cor em texto, a cor sai do gabarito oficial; cadastro da edição no formato compacto de `20261201180000_edicao_2021.sql` quando a capa não tem a frase de duração em texto (conferir na imagem). `tri_inep.py` lê o arquivo único de microdados (até 2023), a resposta de Linguagens com 50 posições (até 2021) e o mesmo caderno aplicado em duas provas (fica a de menor código). `reflow_publicadas.py` aplica o reflow do texto a questões já publicadas.
+
 Conferência em `importar_enemapi.py`: a prova azul de cada área é achada nos microdados pela sequência de gabaritos e cada questão só entra com a letra igual à do Inep; toda palavra precisa existir no PDF do caderno (palavra partida por hífen conta; acento que faltava é posto; erro de uma ou duas letras é trocado pela única palavra parecida da mesma questão no PDF; palavra grudada é separada em palavras da questão); fórmula em LaTeX, figura quebrada ou no meio da frase, alternativa vazia, notação mista (CaCl, A∩B) e o que sobrar retêm a questão, que vai para o relatório. Retidas se corrigem olhando o PDF e entram pela mesma carga. As questões entram com `annotation_status = 'pendentes'`: sem Raio-X nem etiquetas até a anotação.
 
 ## Nova edição (a partir de 11/11/2026)

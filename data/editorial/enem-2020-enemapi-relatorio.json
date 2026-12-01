@@ -1,0 +1,407 @@
+{
+ "ano": 2020,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "577",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "567",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "597",
+   "batem": 44,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "587",
+   "batem": 41,
+   "itens": 45
+  }
+ },
+ "prontas": 148,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": "espanhol",
+   "problems": [
+    "notação fora do PDF: DisponíveI"
+   ]
+  },
+  {
+   "position": 2,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: mento",
+    "palavra fora do PDF: posiciona"
+   ]
+  },
+  {
+   "position": 3,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: páis"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: keys"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": null,
+   "problems": [
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: both",
+    "palavra fora do PDF: checked",
+    "palavra fora do PDF: cupboard",
+    "palavra fora do PDF: haughty",
+    "palavra fora do PDF: make",
+    "palavra fora do PDF: packets",
+    "palavra fora do PDF: problem",
+    "palavra fora do PDF: reached",
+    "palavra fora do PDF: same",
+    "palavra fora do PDF: shrug",
+    "palavra fora do PDF: shrugged",
+    "palavra fora do PDF: sure",
+    "palavra fora do PDF: taste",
+    "palavra fora do PDF: they",
+    "palavra fora do PDF: though",
+    "palavra fora do PDF: were"
+   ]
+  },
+  {
+   "position": 9,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: nhenhe"
+   ]
+  },
+  {
+   "position": 23,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: SANTANNA"
+   ]
+  },
+  {
+   "position": 36,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fisicamente",
+    "palavra fora do PDF: regidas"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: figura"
+   ]
+  },
+  {
+   "position": 53,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: acho"
+   ]
+  },
+  {
+   "position": 55,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: objetivos"
+   ]
+  },
+  {
+   "position": 60,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: IIitch"
+   ]
+  },
+  {
+   "position": 62,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: consolido"
+   ]
+  },
+  {
+   "position": 73,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: oct"
+   ]
+  },
+  {
+   "position": 76,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tabela"
+   ]
+  },
+  {
+   "position": 83,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: patriarcado"
+   ]
+  },
+  {
+   "position": 103,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: maté",
+    "palavra fora do PDF: ria"
+   ]
+  },
+  {
+   "position": 106,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "palavra fora do PDF: ficasse"
+   ]
+  },
+  {
+   "position": 107,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Mmodelo",
+    "palavra fora do PDF: Mtorre",
+    "palavra fora do PDF: Pmodelo",
+    "palavra fora do PDF: Ptorre"
+   ]
+  },
+  {
+   "position": 119,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: mgL"
+   ]
+  },
+  {
+   "position": 124,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: conta",
+    "palavra fora do PDF: minando"
+   ]
+  },
+  {
+   "position": 135,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: image"
+   ]
+  },
+  {
+   "position": 145,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fixadas"
+   ]
+  },
+  {
+   "position": 146,
+   "lang": null,
+   "problems": [
+    "texto com marcação ou caractere inválido (fórmula quebrada?)"
+   ]
+  },
+  {
+   "position": 150,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 155,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fez",
+    "palavra fora do PDF: holandês"
+   ]
+  },
+  {
+   "position": 157,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 165,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fixar",
+    "palavra fora do PDF: fixará"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: filho"
+   ]
+  },
+  {
+   "position": 172,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: figuras",
+    "palavra fora do PDF: fique",
+    "palavra fora do PDF: fixado"
+   ]
+  },
+  {
+   "position": 173,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fila",
+    "palavra fora do PDF: fizerem"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "5 espanhol",
+  "144 -",
+  "168 -",
+  "179 -"
+ ],
+ "correcoes_automaticas": {
+  "1-ingles": [
+   "reursos → recursos (PDF da questão)"
+  ],
+  "2-espanhol": [
+   "tambiéncomprendieron → también comprendieron",
+   "Aliende → Allende (PDF da questão)",
+   "atrevena → atreven a",
+   "espiritu → espíritu",
+   "Iibertad → Libertad (PDF da questão)"
+  ],
+  "2-ingles": [
+   "Esteriotipar → Estereotipar (PDF da questão)"
+  ],
+  "3-espanhol": [
+   "brilhante → brillante (PDF da questão)",
+   "retrataria → retratarla (PDF da questão)"
+  ],
+  "3-ingles": [
+   "Yorrk → York (PDF da questão)"
+  ],
+  "4-ingles": [
+   "waiting → wanting (PDF da questão)"
+  ],
+  "5": [
+   "habla → había (PDF da questão)",
+   "ruínas → ruinas (PDF da questão)",
+   "tio → tío",
+   "habia → había",
+   "familia → família"
+  ],
+  "5-ingles": [
+   "Archor → Anchor (PDF da questão)"
+  ],
+  "15": [
+   "torneiros → torneios (PDF da questão)",
+   "mobilidade → modalidade (PDF da questão)",
+   "feministas → femininas (PDF da questão)"
+  ],
+  "16": [
+   "caíbros → caibros (PDF da questão)"
+  ],
+  "21": [
+   "Vetas → Velas (PDF da questão)"
+  ],
+  "27": [
+   "contanto → contando (PDF da questão)"
+  ],
+  "28": [
+   "Sebantian → Sebastian (PDF da questão)"
+  ],
+  "29": [
+   "muher → mulher (PDF da questão)"
+  ],
+  "40": [
+   "Salta → Falta (PDF da questão)"
+  ],
+  "42": [
+   "exorgames → exergames (PDF da questão)"
+  ],
+  "45": [
+   "cachorroquente → cachorro-quente",
+   "Destituido → Destituído"
+  ],
+  "49": [
+   "agriculturáveis → agricultáveis (PDF da questão)"
+  ],
+  "60": [
+   "llitch → Ilitch (PDF da questão)",
+   "encaminhá → encaminha (PDF da questão)"
+  ],
+  "61": [
+   "Latica → Latina (PDF da questão)"
+  ],
+  "62": [
+   "guera → guerra (PDF da questão)"
+  ],
+  "65": [
+   "PENHA → PENNA (PDF da questão)"
+  ],
+  "70": [
+   "governaram → governavam (PDF da questão)"
+  ],
+  "75": [
+   "Hlstória → História (PDF da questão)"
+  ],
+  "76": [
+   "angloamericanos → anglo-americanos",
+   "propicio → propício"
+  ],
+  "80": [
+   "ALMEIRA → ALMEIDA (PDF da questão)"
+  ],
+  "82": [
+   "Popocatepéti → Popocatepétl (PDF da questão)"
+  ],
+  "86": [
+   "fundados → fundadas (PDF da questão)"
+  ],
+  "119": [
+   "abaste cimento → abastecimento"
+  ],
+  "174": [
+   "subdividese → subdivide-se"
+  ]
+ }
+}

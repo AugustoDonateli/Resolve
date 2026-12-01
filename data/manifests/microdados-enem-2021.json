@@ -1,0 +1,449 @@
+{
+ "edition": "microdados-enem-2021",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2021.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "0f5718493ed252569285a8a7f35be3c305f9bde15739a4eef3d0553fbee751ce",
+ "bytes": 498188358,
+ "retrieved_at": "2026-12-01T19:58:00+00:00",
+ "files": [
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2021.R",
+   "bytes": 2849
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2021.R",
+   "bytes": 21533
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2021.sas",
+   "bytes": 3747
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2021.sas",
+   "bytes": 24791
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2021.sps",
+   "bytes": 3630
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2021.sps",
+   "bytes": 17394
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_Enem_2021_Digital.pdf",
+   "bytes": 195426
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_Enem_2021_Impresso.pdf",
+   "bytes": 299883
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante (2).pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Leia_Me_Enem_2021.pdf",
+   "bytes": 202406
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/manual_de_redacao_do_enem_2020.pdf",
+   "bytes": 2695244
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/matriz_referencia_enem.pdf",
+   "bytes": 177800
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_01_DIA_1_AZUL_ESPANHOL.pdf",
+   "bytes": 4187630
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_01_DIA_1_AZUL_INGLES.pdf",
+   "bytes": 4225644
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_02_DIA_1_AMARELO_ESPANHOL.pdf",
+   "bytes": 4186904
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_02_DIA_1_AMARELO_INGLES.pdf",
+   "bytes": 4225085
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_03_DIA_1_BRANCO_ESPANHOL.pdf",
+   "bytes": 4187507
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_03_DIA_1_BRANCO_INGLES.pdf",
+   "bytes": 4225433
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_04_DIA_1_ROSA_ESPANHOL.pdf",
+   "bytes": 4187048
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_04_DIA_1_ROSA_INGLES.pdf",
+   "bytes": 4225008
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_05_DIA_2_AMARELO.pdf",
+   "bytes": 7471378
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_06_DIA_2_CINZA.pdf",
+   "bytes": 7470844
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_07_DIA_2_AZUL.pdf",
+   "bytes": 7471470
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_CAD_08_DIA_2_ROSA.pdf",
+   "bytes": 7530115
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_01_DIA_1_AZUL_ESPANHOL.pdf",
+   "bytes": 703734
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_01_DIA_1_AZUL_INGLES.pdf",
+   "bytes": 703859
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_02_DIA_1_AMARELO_ESPANHOL.pdf",
+   "bytes": 704741
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_02_DIA_1_AMARELO_INGLES.pdf",
+   "bytes": 704754
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_03_DIA_1_BRANCO_ESPANHOL.pdf",
+   "bytes": 704624
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_03_DIA_1_BRANCO_INGLES.pdf",
+   "bytes": 704632
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_04_DIA_1_ROSA_ESPANHOL.pdf",
+   "bytes": 704344
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_04_DIA_1_ROSA_INGLES.pdf",
+   "bytes": 704436
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_05_DIA_2_AMARELO.pdf",
+   "bytes": 704800
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_06_DIA_2_CINZA.pdf",
+   "bytes": 704862
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_07_DIA_2_AZUL.pdf",
+   "bytes": 704139
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_DIGITAL_GAB_08_DIA_2_ROSA.pdf",
+   "bytes": 704757
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_01_DIA_1_AZUL.pdf",
+   "bytes": 2254970
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_02_DIA_1_AMARELO.pdf",
+   "bytes": 1446995
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_02_DIA_1_AMARELO_AMPLIADA.pdf",
+   "bytes": 3501083
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_02_DIA_1_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 3499630
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_03_DIA_1_BRANCO.pdf",
+   "bytes": 1550518
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_04_DIA_1_ROSA.pdf",
+   "bytes": 1474308
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_05_DIA_2_AMARELO.pdf",
+   "bytes": 1320710
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_05_DIA_2_AMARELO_AMPLIADA.pdf",
+   "bytes": 2463071
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_05_DIA_2_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 2688344
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_06_DIA_2_CINZA.pdf",
+   "bytes": 1304398
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_07_DIA_2_AZUL.pdf",
+   "bytes": 1354632
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_08_DIA_2_ROSA.pdf",
+   "bytes": 1319681
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_09_DIA_1_LARANJA_LEDOR.pdf",
+   "bytes": 1702547
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_10_DIA_1_VERDE_LIBRAS.pdf",
+   "bytes": 1668039
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_10_DIA_1_VERDE_LIBRAS_AMPLIADA.pdf",
+   "bytes": 4027461
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_10_DIA_1_VERDE_LIBRAS_SUPERAMPLIADA.pdf",
+   "bytes": 3490886
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_11_DIA_2_LARANJA_LEDOR.pdf",
+   "bytes": 1372385
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_12_DIA_2_VERDE_LIBRAS.pdf",
+   "bytes": 1481381
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_12_DIA_2_VERDE_LIBRAS_AMPLIADA.pdf",
+   "bytes": 3131222
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_CAD_12_DIA_2_VERDE_LIBRAS_SUPERAMPLIADA.pdf",
+   "bytes": 3367331
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_01_DIA_1_AZUL.pdf",
+   "bytes": 224151
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_02_DIA_1_AMARELO.pdf",
+   "bytes": 224945
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_02_DIA_1_AMARELO_AMPLIADA.pdf",
+   "bytes": 224945
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_02_DIA_1_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 224945
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_03_DIA_1_BRANCO.pdf",
+   "bytes": 225126
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_04_DIA_1_ROSA.pdf",
+   "bytes": 225040
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_05_DIA_2_AMARELO.pdf",
+   "bytes": 225008
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_05_DIA_2_AMARELO_AMPLIADA.pdf",
+   "bytes": 225008
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_05_DIA_2_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 225008
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_06_DIA_2_CINZA.pdf",
+   "bytes": 224908
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_07_DIA_2_AZUL.pdf",
+   "bytes": 224392
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_08_DIA_2_ROSA.pdf",
+   "bytes": 224957
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_09_DIA_1_LARANJA_LEDOR.pdf",
+   "bytes": 224966
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_10_DIA_1_VERDE_LIBRAS.pdf",
+   "bytes": 224635
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_10_DIA_1_VERDE_LIBRAS_AMPLIADA.pdf",
+   "bytes": 224635
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_10_DIA_1_VERDE_LIBRAS_SUPERAMPLIADA.pdf",
+   "bytes": 224635
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_11_DIA_2_LARANJA_LEDOR.pdf",
+   "bytes": 224595
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_12_DIA_2_VERDE_LIBRAS.pdf",
+   "bytes": 224524
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_12_DIA_2_VERDE_LIBRAS_AMPLIADA.pdf",
+   "bytes": 224524
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P1_GAB_12_DIA_2_VERDE_LIBRAS_SUPERAMPLIADA.pdf",
+   "bytes": 224524
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_01_DIA_1_AZUL.pdf",
+   "bytes": 1031255
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_02_DIA_1_AMARELO.pdf",
+   "bytes": 1003550
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_02_DIA_1_AMARELO_AMPLIADA.pdf",
+   "bytes": 5910376
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_02_DIA_1_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 5520719
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_03_DIA_1_BRANCO.pdf",
+   "bytes": 1108279
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_04_DIA_1_ROSA.pdf",
+   "bytes": 1036308
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_05_DIA_2_AMARELO.pdf",
+   "bytes": 926138
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_05_DIA_2_AMARELO_AMPLIADA.pdf",
+   "bytes": 1497668
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_05_DIA_2_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 1707201
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_06_DIA_2_CINZA.pdf",
+   "bytes": 919486
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_07_DIA_2_AZUL.pdf",
+   "bytes": 897753
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_08_DIA_2_ROSA.pdf",
+   "bytes": 935667
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_09_DIA_1_LARANJA_LEDOR.pdf",
+   "bytes": 1131433
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_CAD_11_DIA_2_LARANJA_LEDOR.pdf",
+   "bytes": 1069038
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_01_DIA_1_AZUL.pdf",
+   "bytes": 209087
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_02_DIA_1_AMARELO.pdf",
+   "bytes": 209609
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_02_DIA_1_AMARELO_AMPLIADA.pdf",
+   "bytes": 209609
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_02_DIA_1_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 209609
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_03_DIA_1_BRANCO.pdf",
+   "bytes": 209927
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_04_DIA_1_ROSA.pdf",
+   "bytes": 209738
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_05_DIA_2_AMARELO.pdf",
+   "bytes": 208544
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_05_DIA_2_AMARELO_AMPLIADA.pdf",
+   "bytes": 208544
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_05_DIA_2_AMARELO_SUPERAMPLIADA.pdf",
+   "bytes": 208544
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_06_DIA_2_CINZA.pdf",
+   "bytes": 208398
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_07_DIA_2_AZUL.pdf",
+   "bytes": 207850
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_08_DIA_2_ROSA.pdf",
+   "bytes": 208423
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_09_DIA_1_LARANJA_LEDOR.pdf",
+   "bytes": 209744
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2021_P2_GAB_11_DIA_2_LARANJA_LEDOR.pdf",
+   "bytes": 208142
+  },
+  {
+   "name": "DADOS/ITENS_PROVA_2021.csv",
+   "bytes": 311039
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2021.csv",
+   "bytes": 1507939871
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2021.ods",
+   "bytes": 21958
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2021.xlsx",
+   "bytes": 34534
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

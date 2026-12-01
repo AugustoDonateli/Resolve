@@ -1,0 +1,735 @@
+{
+ "ano": 2021,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "889",
+   "batem": 47,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "879",
+   "batem": 44,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "909",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "899",
+   "batem": 41,
+   "itens": 45
+  }
+ },
+ "prontas": 96,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: Celeebrities",
+    "palavra fora do PDF: cebebridade",
+    "palavra fora do PDF: evrything",
+    "palavra fora do PDF: mérios"
+   ]
+  },
+  {
+   "position": 2,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: huérfanas"
+   ]
+  },
+  {
+   "position": 2,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: Afghans",
+    "palavra fora do PDF: Angle",
+    "palavra fora do PDF: Normam",
+    "palavra fora do PDF: approximateky",
+    "palavra fora do PDF: justicee",
+    "palavra fora do PDF: quality",
+    "palavra fora do PDF: ulity"
+   ]
+  },
+  {
+   "position": 3,
+   "lang": "ingles",
+   "problems": [
+    "palavra fora do PDF: dex",
+    "palavra fora do PDF: fit"
+   ]
+  },
+  {
+   "position": 7,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: necrológico"
+   ]
+  },
+  {
+   "position": 8,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Associations"
+   ]
+  },
+  {
+   "position": 9,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: enfeitado"
+   ]
+  },
+  {
+   "position": 10,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Rohring",
+    "palavra fora do PDF: Soul"
+   ]
+  },
+  {
+   "position": 14,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: icam",
+    "palavra fora do PDF: tomem"
+   ]
+  },
+  {
+   "position": 15,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api E, Inep D",
+    "palavra fora do PDF: escorriam"
+   ]
+  },
+  {
+   "position": 16,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Afobados",
+    "palavra fora do PDF: desfrutar",
+    "palavra fora do PDF: perfeição"
+   ]
+  },
+  {
+   "position": 17,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: defendidas"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: MEIRRELES"
+   ]
+  },
+  {
+   "position": 19,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: OLIVIA",
+    "palavra fora do PDF: predemonia"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: maios"
+   ]
+  },
+  {
+   "position": 23,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: hit"
+   ]
+  },
+  {
+   "position": 24,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: inferno"
+   ]
+  },
+  {
+   "position": 25,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api E, Inep B"
+   ]
+  },
+  {
+   "position": 26,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: refrão"
+   ]
+  },
+  {
+   "position": 28,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: FicaaDica",
+    "palavra fora do PDF: entraram"
+   ]
+  },
+  {
+   "position": 29,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: falado"
+   ]
+  },
+  {
+   "position": 31,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: LAURD"
+   ]
+  },
+  {
+   "position": 32,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: direcionamemento",
+    "palavra fora do PDF: ultrassonografia"
+   ]
+  },
+  {
+   "position": 33,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: LEMONS"
+   ]
+  },
+  {
+   "position": 34,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: mpoveis",
+    "palavra fora do PDF: prejudicados"
+   ]
+  },
+  {
+   "position": 36,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: FARTHINGS",
+    "palavra fora do PDF: antropomórficas",
+    "palavra fora do PDF: refugode"
+   ]
+  },
+  {
+   "position": 37,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: insere"
+   ]
+  },
+  {
+   "position": 38,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api A, Inep C",
+    "palavra fora do PDF: Júbilio"
+   ]
+  },
+  {
+   "position": 39,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Sagento"
+   ]
+  },
+  {
+   "position": 40,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Cerecada",
+    "palavra fora do PDF: gritaram",
+    "palavra fora do PDF: janelecos",
+    "palavra fora do PDF: refugiou"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: alijados"
+   ]
+  },
+  {
+   "position": 45,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Aberl",
+    "palavra fora do PDF: saz"
+   ]
+  },
+  {
+   "position": 46,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: WhatsApp"
+   ]
+  },
+  {
+   "position": 49,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Brides"
+   ]
+  },
+  {
+   "position": 53,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api A, Inep B",
+    "palavra fora do PDF: Argumentações"
+   ]
+  },
+  {
+   "position": 55,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: refugiado"
+   ]
+  },
+  {
+   "position": 63,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: mineradores",
+    "palavra fora do PDF: reproduzi"
+   ]
+  },
+  {
+   "position": 64,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: platô"
+   ]
+  },
+  {
+   "position": 67,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Italicum"
+   ]
+  },
+  {
+   "position": 68,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: hashtag"
+   ]
+  },
+  {
+   "position": 69,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Levantar"
+   ]
+  },
+  {
+   "position": 71,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: geomorfológico"
+   ]
+  },
+  {
+   "position": 76,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: profana"
+   ]
+  },
+  {
+   "position": 77,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: historiados",
+    "palavra fora do PDF: panfletos"
+   ]
+  },
+  {
+   "position": 79,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: degradas"
+   ]
+  },
+  {
+   "position": 80,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: trações"
+   ]
+  },
+  {
+   "position": 83,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: cotidianos"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: EIGENHEER",
+    "palavra fora do PDF: KARACH",
+    "palavra fora do PDF: excremento"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: alface"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Sobrevivem"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 99,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: absorvidas"
+   ]
+  },
+  {
+   "position": 100,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: afirmava"
+   ]
+  },
+  {
+   "position": 104,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Fransciscana"
+   ]
+  },
+  {
+   "position": 105,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E",
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 109,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Survivers",
+    "palavra fora do PDF: atomice",
+    "palavra fora do PDF: sacle"
+   ]
+  },
+  {
+   "position": 110,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: heterótrofos"
+   ]
+  },
+  {
+   "position": 111,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Filmar"
+   ]
+  },
+  {
+   "position": 112,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: SCHILF"
+   ]
+  },
+  {
+   "position": 115,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 116,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: determinando"
+   ]
+  },
+  {
+   "position": 118,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: curcumina",
+    "palavra fora do PDF: digestório",
+    "palavra fora do PDF: transmissor"
+   ]
+  },
+  {
+   "position": 119,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: anatômicas"
+   ]
+  },
+  {
+   "position": 120,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dominar"
+   ]
+  },
+  {
+   "position": 121,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: subtropical"
+   ]
+  },
+  {
+   "position": 122,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: reutilização"
+   ]
+  },
+  {
+   "position": 124,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Losalamos"
+   ]
+  },
+  {
+   "position": 126,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: satisfaz"
+   ]
+  },
+  {
+   "position": 127,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Jardineiro"
+   ]
+  },
+  {
+   "position": 128,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: kWh"
+   ]
+  },
+  {
+   "position": 129,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: oosfera"
+   ]
+  },
+  {
+   "position": 131,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: advindo"
+   ]
+  },
+  {
+   "position": 136,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: apresentad"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Atomiuim",
+    "palavra fora do PDF: passand"
+   ]
+  },
+  {
+   "position": 138,
+   "lang": null,
+   "problems": [
+    "anulada pelo Inep"
+   ]
+  },
+  {
+   "position": 139,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api A, Inep E"
+   ]
+  },
+  {
+   "position": 145,
+   "lang": null,
+   "problems": [
+    "gabarito diverge: enem-api A, Inep C"
+   ]
+  },
+  {
+   "position": 147,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Cifra",
+    "palavra fora do PDF: fornecido"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase",
+    "gabarito diverge: enem-api D, Inep E"
+   ]
+  },
+  {
+   "position": 156,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 157,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 161,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 170,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: circunferências"
+   ]
+  },
+  {
+   "position": 173,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 175,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E"
+   ]
+  },
+  {
+   "position": 176,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: MCDLXIX"
+   ]
+  },
+  {
+   "position": 177,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: binárias"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [],
+ "correcoes_automaticas": {
+  "1-ingles": [
+   "Valoriar → Valorizar (OCR da questão; palavra de dicionário)"
+  ],
+  "2-ingles": [
+   "theis → their (OCR da questão; palavra de dicionário)",
+   "impactto → impacto (OCR da questão; palavra de dicionário)"
+  ],
+  "6": [
+   "dobre → dobro (OCR da questão; palavra de dicionário)"
+  ],
+  "8": [
+   "Luyiz → Luiz (OCR da questão; palavra de dicionário)"
+  ],
+  "34": [
+   "subtituição → substituição (OCR da questão; palavra de dicionário)"
+  ],
+  "36": [
+   "máscarqas → máscaras (OCR da questão; palavra de dicionário)",
+   "recepientes → recipientes (OCR da questão; palavra de dicionário)"
+  ],
+  "55": [
+   "reflexes → reflexões (OCR da questão; palavra de dicionário)"
+  ],
+  "61": [
+   "competividade → competitividade (OCR da questão; palavra de dicionário)"
+  ],
+  "64": [
+   "DELEUXE → DELEUZE (OCR da questão; palavra de dicionário)"
+  ],
+  "68": [
+   "Essse → Esse (OCR da questão; palavra de dicionário)"
+  ],
+  "103": [
+   "celulosa → celulose (OCR da questão; palavra de dicionário)"
+  ],
+  "163": [
+   "meto → metro (OCR da questão; palavra de dicionário)"
+  ],
+  "170": [
+   "milimitro → mililitro (OCR da questão; palavra de dicionário)"
+  ]
+ }
+}

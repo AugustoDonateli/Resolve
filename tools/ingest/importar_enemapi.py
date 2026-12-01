@@ -41,6 +41,10 @@ IMG = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 WORD = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+")
 
 
+UNSAFE = re.compile(r"(<[a-zA-Z][a-zA-Z0-9-]*([\s/][^<>]*)?>|</[a-zA-Z][^<>]*>|<[!?])|[\u202a-\u202e\u2066-\u2069\u200e\u200f\x01-\x08\x0b\x0c\x0e-\x1f\x7f]")
+UNSAFE_CI = re.compile(r"(javascript\s*:|vbscript\s*:|data\s*:\s*text/html|\bon[a-z]{3,}\s*=|&#x?0*3c;?|&lt;\s*script)", re.I)
+
+
 def area_of(pos: int) -> str:
     return "LC" if pos <= 45 else "CH" if pos <= 90 else "CN" if pos <= 135 else "MT"
 
@@ -51,18 +55,93 @@ def norm(w: str) -> str:
 
 # ---------------------------------------------------------------- PDF oficial: vocabulário e página da questão
 
+HEAD = re.compile(r"(?:QUEST[ÃA]O|Quest[ãa]o)\s+(\d{1,3})\b")
+
+
+_DICT: set[str] | None = None
+
+
+def dictionary() -> set[str]:
+    """Palavras de todas as provas com texto legível em raw/enem-*/ (cache em raw/dicionario.json)."""
+    global _DICT
+    if _DICT is None:
+        cache = ROOT / "raw" / "dicionario.json"
+        if cache.exists():
+            _DICT = set(json.loads(cache.read_text()))
+        else:
+            words: set[str] = set()
+            for pdf_path in sorted((ROOT / "raw").glob("enem-*/*_PV_*.pdf")):
+                with pdfplumber.open(pdf_path) as pdf:
+                    for pg in pdf.pages:
+                        t = pg.extract_text() or ""
+                        if t.count("(cid:") <= 20:
+                            words |= {norm(x) for x in WORD.findall(re.sub(r"-\s*\n\s*", "", t))} | {norm(x) for x in WORD.findall(t)}
+            cache.write_text(json.dumps(sorted(words), ensure_ascii=False))
+            _DICT = words
+    return _DICT
+
+
+OCR_DIR = ROOT / "raw" / "ocr"
+OCR_USED: list[str] = []  # páginas lidas por OCR no caderno em processamento
+OCR_MODE = False  # caderno com OCR: o PDF confere, mas não corrige o texto
+
+
+def ocr_crop(p, box, key: str) -> str:
+    """OCR (tesseract, por+eng+spa) de um recorte da página, com cache em raw/ocr. Usado quando o PDF não tem texto legível."""
+    import subprocess
+    OCR_DIR.mkdir(parents=True, exist_ok=True)
+    out = OCR_DIR / f"{key}.txt"
+    if out.exists():
+        return out.read_text()
+    img = OCR_DIR / f"{key}.png"
+    p.crop(box).to_image(resolution=220).save(str(img))
+    txt = subprocess.run(["tesseract", str(img), "-", "-l", "por+eng+spa", "--psm", "4"], capture_output=True, text=True).stdout
+    img.unlink()
+    out.write_text(txt)
+    return txt
+
+
+LIG = re.compile(r"(?<=[A-Za-záéíóúâêôãõç])(ff[il]|f[fil]) (?=[a-záéíóúâêôãõç])")
+
+
+def page_text(p) -> str:
+    return LIG.sub(r"\1", _page_text(p))  # ligadura fi/fl lida com espaço ("biografi a") volta a ser uma palavra
+
+
+def _page_text(p) -> str:
+    """Texto da página; em página de duas colunas (nenhuma palavra cruza o meio), lê a coluna da esquerda e depois a da direita.
+    Página cujo texto sai em códigos (fonte sem tabela de caracteres, como no Enem 2021) vai para o OCR, coluna por coluna."""
+    raw = p.extract_text() or ""
+    if raw.count("(cid:") > 20:
+        w, h = float(p.width), float(p.height)
+        key = f"{Path(p.pdf.stream.name).stem}-p{p.page_number}"
+        OCR_USED.append(key)
+        return ocr_crop(p, (0, 0, w / 2, h), key + "-e") + "\n" + ocr_crop(p, (w / 2, 0, w, h), key + "-d")
+    w = float(p.width)
+    words = p.extract_words()
+    mid = w / 2
+    crossing = sum(1 for x in words if x["x0"] < mid - 2 and x["x1"] > mid + 2)
+    if words and crossing <= max(2, 0.01 * len(words)):
+        left = p.crop((0, 0, mid, float(p.height))).extract_text() or ""
+        right = p.crop((mid, 0, w, float(p.height))).extract_text() or ""
+        return left + "\n" + right
+    return p.extract_text() or ""
+
+
+REGION_RAW: dict[int, str] = {}  # texto da questão no PDF, com pontuação (para saber se a separação é por espaço ou hífen)
 REGION_TEXT: dict[int, str] = {}  # texto da questão no PDF (palavras normalizadas), do caderno em processamento
 
 
 def regions(full: str) -> dict[int, set[str]]:
     """Palavras do PDF por questão: do cabeçalho "QUESTÃO n" até o próximo (as de língua aparecem duas vezes)."""
-    heads = [(m.start(), int(m.group(1))) for m in re.finditer(r"QUEST[ÃA]O\s+(\d{1,3})", full)]
+    heads = [(m.start(), int(m.group(1))) for m in re.finditer(HEAD, full)]
     out: dict[int, set[str]] = defaultdict(set)
     for k, (start, n) in enumerate(heads):
         end = heads[k + 1][0] if k + 1 < len(heads) else len(full)
         seg = full[start:end]
         out[n] |= {norm(w) for w in WORD.findall(seg)} | {norm(w) for w in WORD.findall(re.sub(r"-\s*\n\s*", "", seg))}
         REGION_TEXT[n] = REGION_TEXT.get(n, "") + " " + " ".join(norm(w) for w in WORD.findall(re.sub(r"-\s*\n\s*", "", seg)))
+        REGION_RAW[n] = REGION_RAW.get(n, "") + " " + re.sub(r"\s+", " ", norm(re.sub(r"-\s*\n\s*", "-", seg)))
     return out
 
 
@@ -73,10 +152,10 @@ def pdf_index(path: Path) -> tuple[set[str], dict[int, int], tuple[float, float]
     with pdfplumber.open(path) as pdf:
         size = (float(pdf.pages[1].width), float(pdf.pages[1].height))
         for i, p in enumerate(pdf.pages, start=1):
-            t = p.extract_text(keep_blank_chars=False) or ""
+            t = page_text(p)
             words |= {norm(w) for w in WORD.findall(t)}
             words |= {norm(w) for w in WORD.findall(re.sub(r"-\s*\n\s*", "", t))}  # palavra partida no fim da linha
-            for m in re.finditer(r"QUEST[ÃA]O\s+(\d{1,3})", t):
+            for m in re.finditer(HEAD, t):
                 page_of.setdefault(int(m.group(1)), i)
             texts.append(t)
     return words, page_of, size, regions("\n".join(texts))
@@ -105,6 +184,8 @@ def nearest(tok: str, region: set[str]) -> str | None:
     if not best or (len(best) > 1 and best[1][0] == best[0][0]):
         return None
     f = best[0][1]
+    if tok[0] == "l" and f[0] == "i" and tok[1:2] == f[1:2]:
+        return f.capitalize()  # "I" maiúsculo lido como "l" ("llitch" → "Ilitch")
     return f.upper() if tok.isupper() else f.capitalize() if tok[0].isupper() else f
 
 
@@ -150,6 +231,7 @@ def split_known(tok: str, vocab: set[str]) -> list[str] | None:
 
 PLAIN: dict[int, dict[str, set[str]]] = {}
 REGION_TEXT_CUR = ""
+REGION_RAW_CUR = ""
 
 
 def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], region: set[str] = frozenset()) -> str:
@@ -168,18 +250,43 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
         if any(c.isupper() for c in w[1:]) and any(c.islower() for c in w):
             problems.append(f"notação fora do PDF: {w}")  # fórmula ou sigla mista (CaCl, AQnB): conferir à mão
             return w
+        if OCR_MODE:
+            d = dictionary()
+            if strip_accents(w) in plain or norm(w) in d or re.fullmatch(r"[IVXLC]+", w):
+                return w  # presente (o OCR perde acentos) ou palavra que existe em outra prova: erro do OCR, fica a do texto
+            near = nearest(w, region)
+            if near and norm(near) in d:
+                seg = m.string
+                prev, nxt = WORD.findall(seg[:m.start()])[-1:], WORD.findall(seg[m.end():])[:1]
+                rt = f" {REGION_TEXT_CUR} "
+                if (prev and f" {norm(prev[0])} {norm(near)} " in rt) or (nxt and f" {norm(near)} {norm(nxt[0])} " in rt):
+                    log.append(f"{w} → {near} (OCR da questão; palavra de dicionário)")
+                    return near
+            problems.append(f"palavra fora do PDF: {w}")
+            return w
         acc = accent_fix(w, plain)
         if acc and acc != w:
             log.append(f"{w} → {acc}")
             return acc
         near = nearest(w, region)
         if near and norm(near) != norm(w):
+            # só troca no mesmo ponto do texto: a palavra parecida aparece no PDF ao lado da mesma vizinha
+            seg = m.string
+            prev = WORD.findall(seg[:m.start()])[-1:]
+            nxt = WORD.findall(seg[m.end():])[:1]
+            rt = f" {REGION_TEXT_CUR} "
+            if not ((prev and f" {norm(prev[0])} {norm(near)} " in rt) or (nxt and f" {norm(near)} {norm(nxt[0])} " in rt)):
+                near = None
+        if near and norm(near) != norm(w):
             log.append(f"{w} → {near} (PDF da questão)")
             return near
-        parts = split_known(w, region or vocab) if len(w) >= 6 else None
+        parts = split_known(w, region or vocab) if len(w) >= 6 and not OCR_MODE else None
         if parts:
-            log.append(f"{w} → {' '.join(parts)}")
-            return " ".join(parts)
+            low = [norm(x) for x in parts]
+            for sep in (" ", "-"):
+                if sep.join(low) in REGION_RAW_CUR:
+                    log.append(f"{w} → {sep.join(parts)}")
+                    return sep.join(parts)
         problems.append(f"palavra fora do PDF: {w}")
         return w
 
@@ -191,7 +298,8 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
                 continue
             a, b = x.group(0), y.group(0)
             pair = f" {norm(a)} {norm(b)} "
-            if len(a) >= 3 and len(b) >= 3 and norm(a + b) in region and pair not in f" {REGION_TEXT_CUR} ":
+            if len(a) >= 3 and len(b) >= 3 and norm(a + b) in region and pair not in f" {REGION_TEXT_CUR} " \
+                    and (not OCR_MODE or norm(a + b) in dictionary()):  # o OCR gruda palavras: só junta palavra que existe
                 log.append(f"{a} {b} → {a + b}")
                 seg = seg[:x.start()] + a + b + seg[y.end():]
         return seg
@@ -204,7 +312,7 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
 # ---------------------------------------------------------------- markdown → blocos do Resolve
 
 def clean_inline(s: str) -> str:
-    s = s.replace("**", "")
+    s = s.replace("**", "").replace("\u00a0", " ")
     s = re.sub(r"(?<![\w*])_([^_\n]+)_(?!\w)", r"\1", s)
     s = re.sub(r"[ \t]+\n", "\n", s)
     return re.sub(r"[ \t]{2,}", " ", s).strip()
@@ -255,6 +363,73 @@ def to_blocks(md: str | None, prefix: str, figs: list[dict], problems: list[str]
     return blocks
 
 
+# ---------------------------------------------------------------- reflow: quebra de linha do PDF × verso
+
+CITE = re.compile(r"^(Disponível em|Acesso em|Fonte:|[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ'’ -]{1,40}, [A-ZÁÉÍÓÚ][^\n]{0,200}$)")
+
+
+ITEM = re.compile(r"^([*•–-]\s|[a-zA-Z]\)\s|[IVX]+[.)–-]\s|\d+[.)]\s)")
+
+
+def _is_prose(lines: list[str]) -> bool:
+    """Linhas cortadas pela largura da coluna (prosa) têm comprimento parecido; verso varia e costuma ser curto."""
+    body = [l for l in lines[:-1] if l.strip()]
+    if len(body) == 1:
+        return len(body[0]) >= 40 and not re.search(r"[.!?:;]$", body[0].strip())
+    if len(body) < 2:
+        return False
+    lens = sorted(len(l) for l in body)
+    med = lens[len(lens) // 2]
+    punct = sum(1 for l in body if re.search(r"[.,;:!?»”\"]$", l.strip()))
+    return med >= 30 and sum(1 for n in lens if n >= 0.7 * lens[-1]) >= 0.6 * len(lens) and punct < 0.5 * len(body)
+
+
+def reflow_text(text: str) -> tuple[str, str | None]:
+    """(texto, fonte): junta as linhas de prosa em parágrafo corrido e separa a referência do fim ("SOBRENOME, X. ...")."""
+    lines = text.split("\n")
+    src = None
+    for k, l in enumerate(lines):
+        if k > 0 and CITE.match(l.strip()):
+            src = " ".join(x.strip() for x in lines[k:])
+            lines = lines[:k]
+            break
+    if len(lines) > 1 and _is_prose(lines):
+        full = max(len(l) for l in lines[:-1])
+        out = lines[0].strip()
+        for prev, l in zip(lines, lines[1:]):
+            l = l.strip()
+            if ITEM.match(l) or (prev.strip().isupper() and len(prev.strip()) < 40):
+                out += "\n" + l  # item de lista ou título: a quebra é do texto
+            elif re.search(r"[.!?:”\"]$", prev.strip()) and len(prev) < 0.75 * full:
+                out += "\n" + l  # fim de parágrafo: linha curta terminada em fim de frase
+            elif out.endswith("-") and l[:1].islower():
+                joined = re.findall(r"[A-Za-zÀ-ÿ]+-$", out)
+                w = (joined[-1][:-1] if joined else "") + (WORD.findall(l)[:1] or [""])[0]
+                out = out[:-1] + l if norm(w) in dictionary() else out + l
+            else:
+                out += " " + l
+        text = out
+    else:
+        text = "\n".join(lines)
+    return text, src
+
+
+def reflow_blocks(blocks: list[dict]) -> list[dict]:
+    out: list[dict] = []
+    for b in blocks:
+        if b.get("type") == "paragraph" and re.search(r"(^|\n)\* ", b.get("text") or ""):
+            b = {**b, "text": re.sub(r"(^|\n)\* ", r"\1• ", b["text"])}  # marcador de lista do markdown
+        if b.get("type") in ("paragraph", "source") and "\n" in (b.get("text") or ""):
+            t, src = reflow_text(b["text"])
+            if t.strip():
+                out.append({**b, "text": t})
+            if src:
+                out.append({"id": (b["id"] + "f")[:24], "type": "source", "text": src})
+        else:
+            out.append(b)
+    return out
+
+
 # ---------------------------------------------------------------- microdados: prova azul e gabarito
 
 def inep_keys(year: int, answers: dict[tuple[int, str], str]) -> tuple[dict, dict]:
@@ -293,11 +468,15 @@ def main() -> int:
     (work / "figs").mkdir(parents=True, exist_ok=True)
     man = json.loads((REPO / "data" / "manifests" / f"enem-{year}.json").read_text())
     pdfs = {(int(f["day_code"][1]), f["booklet"]): f for f in man["files"] if f["kind"] == "prova"}
-    idx, rtext = {}, {}
+    idx, rtext, rraw, ocr = {}, {}, {}, {}
     for k, f in pdfs.items():
         REGION_TEXT.clear()
+        REGION_RAW.clear()
+        OCR_USED.clear()
         idx[k] = pdf_index(ROOT / "raw" / f"enem-{year}" / f["file"])
         rtext[k] = dict(REGION_TEXT)
+        rraw[k] = dict(REGION_RAW)
+        ocr[k] = {int(re.search(r"-p(\d+)$", x).group(1)) for x in OCR_USED}  # páginas lidas por OCR
 
     raw = {}
     for d in sorted((base / "questions").iterdir()):
@@ -312,8 +491,11 @@ def main() -> int:
         bk = 1 if day == 1 else 7
         vocab, page_of, size, regs = idx[(day, bk)]
         region = regs.get(pos, set())
-        global REGION_TEXT_CUR
+        global REGION_TEXT_CUR, REGION_RAW_CUR, OCR_MODE
         REGION_TEXT_CUR = rtext[(day, bk)].get(pos, "")
+        REGION_RAW_CUR = rraw[(day, bk)].get(pos, "")
+        # página da questão lida por OCR; sem cabeçalho achado, vale o caderno quando ele foi quase todo por OCR
+        OCR_MODE = page_of.get(pos, 0) in ocr[(day, bk)] or (pos not in page_of and len(ocr[(day, bk)]) > 10)
         problems: list[str] = []
         log: list[str] = []
         key = keys.get((pos, lang))
@@ -326,6 +508,7 @@ def main() -> int:
         figs: list[dict] = []
         stim = to_blocks(fix_text(q["context"] or "", vocab, log, problems, region), "s", figs, problems)
         cmd = to_blocks(fix_text(q["alternativesIntroduction"] or "", vocab, log, problems, region), "c", figs, problems)
+        stim, cmd = reflow_blocks(stim), reflow_blocks(cmd)
         if not cmd:
             problems.append("sem comando")
         alts = {}
@@ -336,9 +519,15 @@ def main() -> int:
             md = fix_text(a["text"] or "", vocab, log, problems, region)
             if a.get("file"):
                 md = (md + "\n\n" if md else "") + f"![]({a['file']})"
-            alts[a["letter"]] = to_blocks(md, f"{a['letter'].lower()}", figs, problems)
+            alts[a["letter"]] = reflow_blocks(to_blocks(md, f"{a['letter'].lower()}", figs, problems))
             if not alts[a["letter"]]:
                 problems.append(f"alternativa {a['letter']} vazia")
+        # a mesma regra do banco (private.text_is_safe): marcação, endereço perigoso ou caractere de controle retém a questão
+        for b in stim + cmd + [x for v in alts.values() for x in v]:
+            t = b.get("text") or ""
+            if UNSAFE.search(t) or UNSAFE_CI.search(t):
+                problems.append("texto com marcação ou caractere inválido (fórmula quebrada?)")
+                break
         # figuras: PNG local, sha256 do PNG
         for f in figs:
             rel = f["url"].split("enem.dev/", 1)[-1]

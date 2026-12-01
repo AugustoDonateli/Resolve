@@ -96,11 +96,11 @@ def cmd_provas(zip_path: str, ano: int, chaves_path: str) -> None:
                 if k in keys and pos in keys[k]:
                     tot += 1
                     ok += keys[k][pos] == r["TX_GABARITO"]
-            if tot >= 30 and ok == tot:  # todas as posições do banco batem (anuladas e retidas não estão no banco)
+            if tot >= 15 and ok == tot:  # todas as posições do banco batem (anuladas e retidas não estão no banco)
                 found[rs[0]["SG_AREA"]].append((cp, rs[0]["TX_COR"], tot))
         for area, hits in found.items():
             if len(hits) > 1 and len({frozenset(r["CO_ITEM"] for r in by[h[0]]) for h in hits}) == 1:
-                hits = hits[:1]  # mesmo caderno aplicado de novo (mesmos itens): fica a primeira prova; as outras entram em "regulares"
+                hits = sorted(hits, key=lambda h: int(h[0]))[:1]  # mesmo caderno aplicado de novo (mesmos itens): fica a primeira prova; as outras entram em "regulares"
             if len(hits) != 1:
                 raise SystemExit(f"caderno {key}, {area}: {len(hits)} provas batem ({hits}); conferir antes de seguir")
             cp, cor, tot = hits[0]
@@ -177,6 +177,9 @@ def cmd_ler(zip_path: str, ano: int, amostra: int) -> None:
                 lingua = row[il] if area == "LC" else ""
                 eff = effective(area, lingua, row[igb])
                 resp = row[irs]
+                if area == "LC" and eff is not None and len(resp) == 50 and len(eff[0]) == 45:
+                    # até 2021 a resposta de Linguagens traz as duas línguas (a não escolhida em branco): fica a escolhida
+                    resp = resp[:5] + resp[10:] if lingua == "0" else resp[5:10] + resp[10:]
                 if eff is None or len(resp) != len(eff[0]):
                     continue
                 key = f"{cp}|{lingua}"

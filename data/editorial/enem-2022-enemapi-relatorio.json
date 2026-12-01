@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 147,
+ "prontas": 157,
  "retidas": [
   {
    "position": 1,
@@ -37,13 +37,6 @@
    "lang": "ingles",
    "problems": [
     "palavra fora do PDF: parceiro"
-   ]
-  },
-  {
-   "position": 4,
-   "lang": "espanhol",
-   "problems": [
-    "palavra fora do PDF: Descanso"
    ]
   },
   {
@@ -70,32 +63,10 @@
    ]
   },
   {
-   "position": 22,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: braile",
-    "palavra fora do PDF: irrestita"
-   ]
-  },
-  {
-   "position": 24,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: gramaticamente"
-   ]
-  },
-  {
    "position": 33,
    "lang": null,
    "problems": [
     "palavra fora do PDF: corrêas"
-   ]
-  },
-  {
-   "position": 36,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: tomara"
    ]
   },
   {
@@ -106,49 +77,11 @@
    ]
   },
   {
-   "position": 40,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: demostrar"
-   ]
-  },
-  {
-   "position": 50,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: HARDWAN",
-    "palavra fora do PDF: Marmoré",
-    "palavra fora do PDF: fabris"
-   ]
-  },
-  {
    "position": 51,
    "lang": null,
    "problems": [
     "palavra fora do PDF: capa",
     "palavra fora do PDF: funda"
-   ]
-  },
-  {
-   "position": 56,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: contemporárea"
-   ]
-  },
-  {
-   "position": 63,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: campenisnato"
-   ]
-  },
-  {
-   "position": 66,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: confome",
-    "palavra fora do PDF: respectivemerte"
    ]
   },
   {
@@ -162,7 +95,6 @@
    "position": 79,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: Blográfica",
     "palavra fora do PDF: ful"
    ]
   },
@@ -199,16 +131,6 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: temfunçãobiológicaeéacumulado"
-   ]
-  },
-  {
-   "position": 127,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: SADAVA",
-    "palavra fora do PDF: ciência",
-    "palavra fora do PDF: despertar",
-    "palavra fora do PDF: permitindo"
    ]
   },
   {
@@ -336,7 +258,8 @@
    "ofter → often (PDF da questão)"
   ],
   "4-espanhol": [
-   "critica → crítica"
+   "critica → crítica",
+   "Descanso → Descaso (PDF da questão)"
   ],
   "13": [
    "vinculo → vínculo",
@@ -349,31 +272,56 @@
    "linguisticos → linguísticos"
   ],
   "22": [
+   "braile → braille (PDF da questão)",
+   "irrestita → irrestrita (PDF da questão)",
    "cientifica → científica"
   ],
   "24": [
-   "legitima → legítima"
+   "legitima → legítima",
+   "gramaticamente → gramaticalmente (PDF da questão)"
+  ],
+  "36": [
+   "tomara → tomada (PDF da questão)"
   ],
   "37": [
    "sonhando → sonhado (PDF da questão)"
+  ],
+  "40": [
+   "demostrar → demonstrar (PDF da questão)"
   ],
   "41": [
    "Antíqua → Antiqua (PDF da questão)"
   ],
   "50": [
-   "vitimas → vítimas"
+   "Marmoré → Mamoré (PDF da questão)",
+   "fabris → febris (PDF da questão)",
+   "vitimas → vítimas",
+   "HARDWAN → HARDMAN (PDF da questão)"
+  ],
+  "56": [
+   "contemporárea → contemporânea (PDF da questão)"
   ],
   "60": [
    "politica → política"
   ],
+  "63": [
+   "campenisnato → campesinato (PDF da questão)"
+  ],
   "64": [
    "contoladas → controladas (PDF da questão)"
+  ],
+  "66": [
+   "confome → conforme (PDF da questão)",
+   "respectivemerte → respectivamente (PDF da questão)"
   ],
   "72": [
    "Disponivel → Disponível"
   ],
   "75": [
    "Ouço → Ouça (PDF da questão)"
+  ],
+  "79": [
+   "Blográfica → Biográfica (PDF da questão)"
   ],
   "87": [
    "numero → número",

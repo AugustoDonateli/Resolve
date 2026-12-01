@@ -23,20 +23,13 @@
    "itens": 45
   }
  },
- "prontas": 147,
+ "prontas": 153,
  "retidas": [
   {
    "position": 1,
    "lang": "espanhol",
    "problems": [
     "figura quebrada no enem-api"
-   ]
-  },
-  {
-   "position": 2,
-   "lang": "espanhol",
-   "problems": [
-    "palavra fora do PDF: CAMPELL"
    ]
   },
   {
@@ -54,14 +47,6 @@
     "palavra fora do PDF: abiertos",
     "palavra fora do PDF: deshonestas",
     "palavra fora do PDF: ocultos"
-   ]
-  },
-  {
-   "position": 4,
-   "lang": "ingles",
-   "problems": [
-    "palavra fora do PDF: Talo",
-    "palavra fora do PDF: históricio"
    ]
   },
   {
@@ -86,13 +71,6 @@
    ]
   },
   {
-   "position": 12,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: Crónica"
-   ]
-  },
-  {
    "position": 16,
    "lang": null,
    "problems": [
@@ -103,8 +81,7 @@
    "position": 20,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: especializa",
-    "palavra fora do PDF: proposital"
+    "palavra fora do PDF: especializa"
    ]
   },
   {
@@ -167,14 +144,6 @@
    ]
   },
   {
-   "position": 66,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: cérebro",
-    "palavra fora do PDF: escritonas"
-   ]
-  },
-  {
    "position": 72,
    "lang": null,
    "problems": [
@@ -183,24 +152,10 @@
    ]
   },
   {
-   "position": 94,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: seauintes"
-   ]
-  },
-  {
    "position": 96,
    "lang": null,
    "problems": [
     "notação fora do PDF: CaCI"
-   ]
-  },
-  {
-   "position": 98,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: necleicos"
    ]
   },
   {
@@ -299,6 +254,7 @@
  ],
  "correcoes_automaticas": {
   "2-espanhol": [
+   "CAMPELL → CAMPBELL (PDF da questão)",
    "caracteristicas → características"
   ],
   "3-espanhol": [
@@ -310,11 +266,16 @@
   "4-espanhol": [
    "bebes → bebés (PDF da questão)"
   ],
+  "4-ingles": [
+   "Talo → Tato (PDF da questão)",
+   "históricio → histórico (PDF da questão)"
+  ],
   "5-ingles": [
    "Disponivel → Disponível"
   ],
   "12": [
    "saiam → saíam",
+   "Crónica → Crônica (PDF da questão)",
    "Circulo → Círculo"
   ],
   "13": [
@@ -326,6 +287,9 @@
   ],
   "18": [
    "noticia → notícia"
+  ],
+  "20": [
+   "proposital mente → propositalmente"
   ],
   "27": [
    "Rahushisha → Rakushisha (PDF da questão)",
@@ -372,6 +336,10 @@
    "principio → princípio",
    "habitos → hábitos"
   ],
+  "66": [
+   "cérebro → cerebro (PDF da questão)",
+   "escritonas → escrito nas"
+  ],
   "79": [
    "MARQUEZ → MÁRQUEZ"
   ],
@@ -388,8 +356,12 @@
   "87": [
    "indole → índole"
   ],
+  "94": [
+   "seauintes → seguintes (PDF da questão)"
+  ],
   "98": [
-   "impar → ímpar"
+   "impar → ímpar",
+   "necleicos → nucleicos (PDF da questão)"
   ],
   "106": [
    "especifica → específica"
