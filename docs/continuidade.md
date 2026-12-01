@@ -127,6 +127,13 @@ Defeito corrigido no caminho: com uma única revisão vencida (3 min), o plano d
 
 ## Retomar por aqui
 
+**Novo caminho para importar provas (decidido com Guto em 01/12/2026): parar de extrair dos PDFs.** Extrair do PDF levava várias sessões por prova e muitos tokens. Fonte pronta encontrada: o repositório público `yunger7/enem-api` (o mesmo do site enem.dev), com o Enem de **2009 a 2023** em JSON e as figuras no próprio repositório. Acessível daqui por `https://raw.githubusercontent.com/yunger7/enem-api/main/public/` (`api.enem.dev`, `enem.dev` e Hugging Face são bloqueados pelo proxy).
+- Formato: `public/<ano>/details.json` lista as questões; `public/<ano>/questions/<n>[-ingles|-espanhol]/details.json` traz `context` (markdown, com as imagens), `alternativesIntroduction` (o comando), `alternatives` (letra, texto, arquivo, `isCorrect`) e `correctAlternative`. As figuras estão em `public/<ano>/questions/<n>/<arquivo>` (os links apontam para enem.dev, que fica bloqueado: trocar pelo endereço raw).
+- Defeitos vistos em 2023, que a importação precisa tratar por código, sem leitura por IA: algumas imagens viram `broken-image.svg`; há letras de outro alfabeto em títulos ("ТЕХТО II" em cirílico); a área (`discipline`) às vezes vem errada (deduzir pela posição); faltam 2 das 185 entradas.
+- Conferência automática, que substitui a leitura do PDF: (1) a sequência de gabaritos casa com o caderno certo nos microdados do Inep (`tools/ingest/tri_inep.py`), o que identifica o caderno e confere cada gabarito; (2) parâmetros da TRI e taxa de acerto saem dos mesmos microdados; (3) checagens de texto (5 alternativas, nada vazio, sem caracteres de outro alfabeto, imagem presente). Só a questão que falhar vai para correção manual pelo PDF, não a prova inteira.
+- Fica para depois, sem travar a publicação: o Raio-X (explicação) e as etiquetas de conteúdo das provas novas, porque dependem de IA (a chave do produto) ou de sessão.
+- Ordem: 2023 primeiro, com o importador; depois as outras edições em sequência, várias por sessão.
+
 **Sessão 3 (Fable 5.2) feita em 16/11: conferência relâmpago e tutorial.** Publicada por autorização permanente de Guto.
 
 - **Conferência das anotações** (`/editor/anotacoes`, atalho em Mais e na Revisão editorial; só editor):
