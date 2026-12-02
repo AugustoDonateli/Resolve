@@ -1,0 +1,472 @@
+{
+ "ano": 2013,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "177",
+   "batem": 50,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "167",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "171",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "181",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 129,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 25,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 33,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem",
+    "palavra fora do PDF: Foto"
+   ]
+  },
+  {
+   "position": 42,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ciclo"
+   ]
+  },
+  {
+   "position": 48,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 54,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 57,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 64,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E",
+    "notação fora do PDF: pKa"
+   ]
+  },
+  {
+   "position": 66,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 68,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 71,
+   "lang": null,
+   "problems": [
+    "sem comando"
+   ]
+  },
+  {
+   "position": 72,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 82,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 83,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 85,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 86,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 96,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Foto",
+    "palavra fora do PDF: Reprodução"
+   ]
+  },
+  {
+   "position": 98,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fetichi",
+    "palavra fora do PDF: zam"
+   ]
+  },
+  {
+   "position": 102,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: exclusiva"
+   ]
+  },
+  {
+   "position": 109,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Foto",
+    "palavra fora do PDF: Reprodução"
+   ]
+  },
+  {
+   "position": 110,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Foto",
+    "palavra fora do PDF: Reprodução"
+   ]
+  },
+  {
+   "position": 114,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 116,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: aIma"
+   ]
+  },
+  {
+   "position": 133,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 135,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 136,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 138,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 139,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 140,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 141,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 142,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 143,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 144,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 145,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 146,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 147,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 149,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 157,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 158,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 160,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 161,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 162,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 164,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 165,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 166,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 168,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 171,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 172,
+   "lang": null,
+   "problems": [
+    "figura no meio da frase"
+   ]
+  },
+  {
+   "position": 175,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 177,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "notação fora do PDF: lBD"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 180,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [],
+ "correcoes_automaticas": {
+  "6": [
+   "frustada → frustrada (PDF da questão)"
+  ],
+  "27": [
+   "ARISTOTELES → ARISTÓTELES",
+   "Aristoteles → Aristóteles"
+  ],
+  "35": [
+   "Puertal → Puerta (alinhado ao PDF)",
+   "Rodriguez → Rodríguez",
+   "descontamento → descontentamento (alinhado ao PDF)"
+  ],
+  "40": [
+   "Ipotasi → Ipotesi (PDF da questão)"
+  ],
+  "45": [
+   "tormarem → tornarem (PDF da questão)"
+  ],
+  "92-espanhol": [
+   "popula → popular (alinhado ao PDF)"
+  ],
+  "92-ingles": [
+   "ther → other (alinhado ao PDF)"
+  ],
+  "93-espanhol": [
+   "Días → Díaz (PDF da questão)",
+   "demonstrando → demostrando (PDF da questão)"
+  ],
+  "95-espanhol": [
+   "pueblos → pueblo (alinhado ao PDF)"
+  ],
+  "99": [
+   "íoruba → ioruba (PDF da questão)",
+   "compreenda → compreendo (PDF da questão)"
+  ],
+  "107": [
+   "Paranaquá → Paranaguá (PDF da questão)"
+  ],
+  "116": [
+   "espirito → espírito",
+   "Brasilia → Brasília"
+  ]
+ }
+}

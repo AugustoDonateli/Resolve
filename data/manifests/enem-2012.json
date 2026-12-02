@@ -1,0 +1,48 @@
+{
+  "edition": "enem-2012",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2012",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:16:41+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2012/caderno_enem2012_sab_azul.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "caderno_enem2012_sab_azul.pdf",
+      "status": "baixado",
+      "sha256": "4ec3b666f399b3b20ed05d25b764f5dd97f11559fe62a92b324707b8ea415f7b",
+      "bytes": 1922670,
+      "retrieved_at": "2026-12-01T22:16:37+00:00",
+      "pages": 32,
+      "first_page_excerpt": "LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES EXAME NACIONAL DO ENSINO MÉDIO A COR DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA 1 Este CADERNO DE QUESTÕES contém 90 questões numeradas de 1 a 90, dispostas da seguinte maneira: a. as questões de número 1 a 45 são relativas à área de Ciências Humanas e suas Tecnologias; b. as questões de número 46 a 90 são relativas à área de Ciência",
+      "cover_booklet": 1,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2012/caderno_enem2012_dom_azul.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "caderno_enem2012_dom_azul.pdf",
+      "status": "baixado",
+      "sha256": "3c7822668a69ec3d5adb3067a5ca4ef92a246df4a0efde43f0ce1db17113c400",
+      "bytes": 2784958,
+      "retrieved_at": "2026-12-01T22:16:41+00:00",
+      "pages": 32,
+      "first_page_excerpt": "*AZUL25DOM0* LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS EXAME NACIONAL DO ENSINO MÉDIO A COR DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA 2º DIA CADERNO 7 AZUL 1 Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões numeradas de 91 a 180, dispostas da seguinte manei",
+      "cover_booklet": 7,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

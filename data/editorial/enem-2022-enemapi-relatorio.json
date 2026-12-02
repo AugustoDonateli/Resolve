@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 157,
+ "prontas": 158,
  "retidas": [
   {
    "position": 1,
@@ -49,31 +49,31 @@
    ]
   },
   {
-   "position": 5,
-   "lang": "espanhol",
+   "position": 9,
+   "lang": null,
    "problems": [
-    "palavra fora do PDF: crianzas"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
-   "position": 18,
+   "position": 15,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: mäo"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
-   "position": 33,
+   "position": 27,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: corrêas"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
-   "position": 37,
+   "position": 49,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: tendências"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -85,17 +85,17 @@
    ]
   },
   {
-   "position": 76,
+   "position": 65,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: taipas"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
-   "position": 79,
+   "position": 82,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: ful"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -141,24 +141,10 @@
    ]
   },
   {
-   "position": 135,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: Iuz"
-   ]
-  },
-  {
    "position": 137,
    "lang": null,
    "problems": [
     "figura no meio da frase"
-   ]
-  },
-  {
-   "position": 143,
-   "lang": null,
-   "problems": [
-    "gabarito diverge: enem-api A, Inep D"
    ]
   },
   {
@@ -244,6 +230,13 @@
    "problems": [
     "alternativas fora de A–E"
    ]
+  },
+  {
+   "position": 176,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
   }
  ],
  "ausentes_no_enem_api": [],
@@ -261,6 +254,9 @@
    "critica → crítica",
    "Descanso → Descaso (PDF da questão)"
   ],
+  "5-espanhol": [
+   "crianzas → crianza (alinhado ao PDF)"
+  ],
   "13": [
    "vinculo → vínculo",
    "politicas → políticas"
@@ -269,6 +265,7 @@
    "reconheci mento → reconhecimento"
   ],
   "18": [
+   "mäo → mão (alinhado ao PDF)",
    "linguisticos → linguísticos"
   ],
   "22": [
@@ -280,10 +277,14 @@
    "legitima → legítima",
    "gramaticamente → gramaticalmente (PDF da questão)"
   ],
+  "33": [
+   "corrêas → correias (alinhado ao PDF)"
+  ],
   "36": [
    "tomara → tomada (PDF da questão)"
   ],
   "37": [
+   "tendências → tendência (alinhado ao PDF)",
    "sonhando → sonhado (PDF da questão)"
   ],
   "40": [
@@ -320,7 +321,11 @@
   "75": [
    "Ouço → Ouça (PDF da questão)"
   ],
+  "76": [
+   "taipas → taipa (alinhado ao PDF)"
+  ],
   "79": [
+   "ful → fui (alinhado ao PDF)",
    "Blográfica → Biográfica (PDF da questão)"
   ],
   "87": [
@@ -337,6 +342,12 @@
    "passadoda → passado da",
    "químicaorgânica → química orgânica",
    "compostosditos → compostos ditos"
+  ],
+  "135": [
+   "Iuz → Luz (alinhado ao PDF)"
+  ],
+  "143": [
+   "gabarito do enem-api A trocado pelo oficial do Inep D"
   ],
   "158": [
    "sugestäo → sugestão (PDF da questão)",

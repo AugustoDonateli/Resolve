@@ -1,0 +1,137 @@
+{
+ "edition": "microdados-enem-2012",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2012.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "88d943922a66013d20c51fe40b72b9bd391b60ad264312fd169f8a19a4926e67",
+ "bytes": 689971711,
+ "retrieved_at": "2026-12-01T22:20:00+00:00",
+ "files": [
+  {
+   "name": "DADOS/ITENS_PROVA_2012.csv",
+   "bytes": 57378
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2012.csv",
+   "bytes": 2977613294
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2012.ods",
+   "bytes": 21446
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2012.xlsx",
+   "bytes": 36018
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2012.R",
+   "bytes": 2737
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2012.R",
+   "bytes": 21446
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2012.sas",
+   "bytes": 3545
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2012.sas",
+   "bytes": 28057
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2012.sps",
+   "bytes": 3526
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2012.sps",
+   "bytes": 20418
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_Enem_2012.pdf",
+   "bytes": 278362
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Leia_Me_Enem_2012.pdf",
+   "bytes": 303013
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Matriz_Referencia_Enem.pdf",
+   "bytes": 177800
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_dom_amarelo.pdf",
+   "bytes": 2774524
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_dom_azul.pdf",
+   "bytes": 2784958
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_dom_cinza.pdf",
+   "bytes": 2774853
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_dom_rosa.pdf",
+   "bytes": 2792629
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_sab_amarelo.pdf",
+   "bytes": 1951943
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_sab_azul.pdf",
+   "bytes": 1922670
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_sab_branco.pdf",
+   "bytes": 1941019
+  },
+  {
+   "name": "PROVAS E GABARITOS/caderno_enem2012_sab_rosa.pdf",
+   "bytes": 1962248
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia1_amarelo.pdf",
+   "bytes": 111149
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia1_azul.pdf",
+   "bytes": 111264
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia1_branco.pdf",
+   "bytes": 111150
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia1_rosa.pdf",
+   "bytes": 111117
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia2_amarelo.pdf",
+   "bytes": 93138
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia2_azul.pdf",
+   "bytes": 106300
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia2_cinza.pdf",
+   "bytes": 103989
+  },
+  {
+   "name": "PROVAS E GABARITOS/gabarito_dia2_rosa.pdf",
+   "bytes": 103808
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

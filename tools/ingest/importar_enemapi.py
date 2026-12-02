@@ -47,12 +47,16 @@ UNSAFE_CI = re.compile(r"(javascript\s*:|vbscript\s*:|data\s*:\s*text/html|\bon[
 
 def area_of(pos: int, year: int = 2023) -> str:
     """Área pela posição. Até 2016 o 1º dia era Humanas e Natureza (1–90) e o 2º, Linguagens e Matemática (91–180)."""
+    if year <= 2009:
+        return "CN" if pos <= 45 else "CH" if pos <= 90 else "LC" if pos <= 135 else "MT"  # 2009: Natureza antes de Humanas
     if year <= 2016:
         return "CH" if pos <= 45 else "CN" if pos <= 90 else "LC" if pos <= 135 else "MT"
     return "LC" if pos <= 45 else "CH" if pos <= 90 else "CN" if pos <= 135 else "MT"
 
 
 def language_positions(year: int) -> range:
+    if year <= 2009:
+        return range(0)  # a língua estrangeira entrou no Enem em 2010
     return range(91, 96) if year <= 2016 else range(1, 6)
 
 
@@ -88,6 +92,25 @@ def dictionary() -> set[str]:
     return _DICT
 
 
+def figure_words(figs: list[dict]) -> int:
+    """Palavras que o OCR acha nas figuras da questão (cache em raw/ocr_figs): o enem-api às vezes traz o texto como imagem."""
+    import subprocess
+    out = ROOT / "raw" / "ocr_figs"
+    out.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for f in figs:
+        if "sha" not in f:
+            continue
+        txt = out / f"{f['sha']}.txt"
+        if not txt.exists():
+            png = next((ROOT / "raw" / "enemapi").glob(f"*/carga/figs/{f['sha']}.png"), None)
+            if png is None:
+                continue
+            txt.write_text(subprocess.run(["tesseract", str(png), "-", "-l", "por+eng+spa", "--psm", "3"], capture_output=True, text=True).stdout)
+        n += len([w for w in WORD.findall(txt.read_text()) if len(w) > 2])
+    return n
+
+
 OCR_DIR = ROOT / "raw" / "ocr"
 OCR_USED: list[str] = []  # páginas lidas por OCR no caderno em processamento
 OCR_MODE = False  # caderno com OCR: o PDF confere, mas não corrige o texto
@@ -108,18 +131,19 @@ def ocr_crop(p, box, key: str) -> str:
     return txt
 
 
-LIG = re.compile(r"(?<=[A-Za-záéíóúâêôãõç])(ff[il]|f[fil]) (?=[a-záéíóúâêôãõç])")
+LIG = re.compile(r"((?<=[A-Za-záéíóúâêôãõç])|(?<![A-Za-záéíóúâêôãõç]))(ff[il]|f[fil]) (?=[a-záéíóúâêôãõç])")
 
 
 def page_text(p) -> str:
-    return LIG.sub(r"\1", _page_text(p))  # ligadura fi/fl lida com espaço ("biografi a") volta a ser uma palavra
+    return LIG.sub(r"\2", _page_text(p))  # ligadura fi/fl lida com espaço ("biografi a") volta a ser uma palavra
 
 
 def _page_text(p) -> str:
     """Texto da página; em página de duas colunas (nenhuma palavra cruza o meio), lê a coluna da esquerda e depois a da direita.
     Página cujo texto sai em códigos (fonte sem tabela de caracteres, como no Enem 2021) vai para o OCR, coluna por coluna."""
     raw = p.extract_text() or ""
-    if raw.count("(cid:") > 20:
+    garbled = len(re.findall(r"[!\"#$%&'()*+,\-./:;<=>?@\[\]^_`{|}~]{6,}", raw))  # linha em fonte sem tabela, sem "(cid:" (2011)
+    if raw.count("(cid:") > 20 or garbled >= 3:
         w, h = float(p.width), float(p.height)
         key = f"{Path(p.pdf.stream.name).stem}-p{p.page_number}"
         OCR_USED.append(key)
@@ -239,10 +263,11 @@ def split_known(tok: str, vocab: set[str]) -> list[str] | None:
 PLAIN: dict[int, dict[str, set[str]]] = {}
 REGION_TEXT_CUR = ""
 REGION_RAW_CUR = ""
+CUR_LANG = None
 
 
 def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], region: set[str] = frozenset()) -> str:
-    text = text.translate(CYR)
+    text = unicodedata.normalize("NFC", text).translate(CYR)  # acento como caractere combinante ("a" + "^") vira uma letra
     plain = PLAIN.get(id(vocab))
     if plain is None:
         plain = defaultdict(set)
@@ -269,6 +294,10 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
                 if (prev and f" {norm(prev[0])} {norm(near)} " in rt) or (nxt and f" {norm(near)} {norm(nxt[0])} " in rt):
                     log.append(f"{w} → {near} (OCR da questão; palavra de dicionário)")
                     return near
+            al = align_fix(m)
+            if al:
+                log.append(f"{w} → {al} (alinhado ao OCR; palavra de dicionário)")
+                return al
             problems.append(f"palavra fora do PDF: {w}")
             return w
         acc = accent_fix(w, plain)
@@ -294,8 +323,37 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
                 if sep.join(low) in REGION_RAW_CUR:
                     log.append(f"{w} → {sep.join(parts)}")
                     return sep.join(parts)
+        al = align_fix(m)
+        if al:
+            log.append(f"{w} → {al} (alinhado ao PDF)")
+            return al
         problems.append(f"palavra fora do PDF: {w}")
         return w
+
+    def align_fix(m: re.Match) -> str | None:
+        """O que o PDF tem entre as mesmas duas palavras de antes e de depois (uma ou duas palavras), se for único."""
+        seg = m.string
+        prev = [norm(x) for x in WORD.findall(seg[:m.start()])[-2:]]
+        nxt = [norm(x) for x in WORD.findall(seg[m.end():])[:2]]
+        if len(prev) < 2 or len(nxt) < 2:
+            return None
+        rt = REGION_TEXT_CUR.split()
+        found = set()
+        for k in range(len(rt) - 4):
+            if rt[k:k + 2] != prev:
+                continue
+            if rt[k + 3:k + 5] == nxt:
+                found.add(rt[k + 2])
+        if len(found) != 1:
+            return None
+        x = found.pop()
+        w0 = norm(m.group(0))
+        if len(x) < 3 or not x.isalpha() or lev(w0, x, 6) > max(2, len(w0) // 3):
+            return None  # só troca por palavra parecida: o alinhamento acha o ponto, a semelhança confirma
+        if OCR_MODE and (CUR_LANG or not all(t in dictionary() for t in x.split())):
+            return None  # língua estrangeira por OCR: sem dicionário para desempatar ("corn" lido como "com")
+        w = m.group(0)
+        return x.upper() if w.isupper() and len(w) > 1 else x[:1].upper() + x[1:] if w[:1].isupper() else x
 
     # palavra partida em duas ("reconheci mento"): junta quando a junção está no PDF e uma das partes não está
     def join(seg: str) -> str:
@@ -505,7 +563,8 @@ def main() -> int:
         bk = 1 if day == 1 else 7
         vocab, page_of, size, regs = idx[(day, bk)]
         region = regs.get(pos, set())
-        global REGION_TEXT_CUR, REGION_RAW_CUR, OCR_MODE
+        global REGION_TEXT_CUR, REGION_RAW_CUR, OCR_MODE, CUR_LANG
+        CUR_LANG = None if lang == "-" else lang
         REGION_TEXT_CUR = rtext[(day, bk)].get(pos, "")
         REGION_RAW_CUR = rraw[(day, bk)].get(pos, "")
         # página da questão lida por OCR; sem cabeçalho achado, vale o caderno quando ele foi quase todo por OCR
@@ -563,11 +622,24 @@ def main() -> int:
             f.update(sha=hashlib.sha256(png).hexdigest(), w=im.width, h=im.height)
             (work / "figs" / f"{f['sha']}.png").write_bytes(png)
             del f["url"]
+        # enunciado faltando: o enem-api não tem texto (vazio ou só imagem) e o PDF tem bem mais palavras que o texto e o OCR das figuras
+        if lang == "-":
+            stim_words = len(WORD.findall(" ".join(b.get("text") or "" for b in stim if b["type"] in ("paragraph", "heading", "table"))))
+            api_words = len(WORD.findall(" ".join(b.get("text") or "" for b in stim + cmd + [x for v in alts.values() for x in v])))
+            gap = len(REGION_TEXT_CUR.split()) - api_words
+            if stim_words < 15 and gap > 40 and figure_words(figs) < 0.5 * gap:
+                problems.append("enunciado faltando no enem-api (o PDF tem o texto)")
         rec = {"day": day, "booklet": bk, "position": pos, "lang": None if lang == "-" else lang, "area": area_of(pos, year),
                "answer": q["correctAlternative"], "co_item": key[1] if key else None, "page": page_of.get(pos, 1),
                "page_size": size, "stimulus": stim, "command": cmd, "alternatives": alts, "figures": figs}
         if log:
             fixes[f"{pos}{'-' + lang if lang != '-' else ''}"] = log
+        # só o gabarito do enem-api diverge e o texto bate com o PDF naquela posição: vale o gabarito oficial do Inep
+        if problems and all(x.startswith("gabarito diverge") for x in problems) and key and key[0] in LETTERS:
+            log.append(f"gabarito do enem-api {q['correctAlternative']} trocado pelo oficial do Inep {key[0]}")
+            fixes[f"{pos}{'-' + lang if lang != '-' else ''}"] = log
+            rec["answer"] = key[0]
+            problems = []
         if problems:
             held.append({"position": pos, "lang": rec["lang"], "problems": sorted(set(problems))})
         else:

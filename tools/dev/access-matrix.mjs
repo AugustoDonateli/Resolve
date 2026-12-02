@@ -788,6 +788,11 @@ let batchId, proposalId;
   check("visitante", "não importa questões", Boolean(v.error), v.error?.message ?? "importou!");
   const a = await A.c.rpc("import_official_items", { p_year: 2023, p_note: "teste da matriz de acesso", p_questions: one });
   check("A", "não importa questões", /resolve_not_editor|permission/.test(a.error?.message ?? ""), a.error?.message ?? "importou!");
+  const blocks = [{ id: "r1", type: "paragraph", text: "teste" }];
+  const vr = await V.c.rpc("republish_with_stimulus", { p_item_version: "00000000-0000-0000-0000-000000000000", p_text_blocks: blocks, p_note: "teste da matriz de acesso" });
+  check("visitante", "não republica questão", Boolean(vr.error), vr.error?.message ?? "republicou!");
+  const ar = await A.c.rpc("republish_with_stimulus", { p_item_version: "00000000-0000-0000-0000-000000000000", p_text_blocks: blocks, p_note: "teste da matriz de acesso" });
+  check("A", "não republica questão", /resolve_not_editor|permission/.test(ar.error?.message ?? ""), ar.error?.message ?? "republicou!");
 }
 
 // ── Arquivos ──

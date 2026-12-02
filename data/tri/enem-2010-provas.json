@@ -1,0 +1,55 @@
+{
+ "ano": 2010,
+ "cadernos": {
+  "1": {
+   "CH": {
+    "co_prova": "85",
+    "cor": "Azul",
+    "conferidas": 27
+   },
+   "CN": {
+    "co_prova": "89",
+    "cor": "Azul",
+    "conferidas": 32
+   }
+  },
+  "7": {
+   "LC": {
+    "co_prova": "95",
+    "cor": "Azul",
+    "conferidas": 35
+   },
+   "MT": {
+    "co_prova": "99",
+    "cor": "Azul",
+    "conferidas": 41
+   }
+  }
+ },
+ "regulares": {
+  "CH": [
+   "85",
+   "86",
+   "87",
+   "88"
+  ],
+  "CN": [
+   "89",
+   "90",
+   "91",
+   "92"
+  ],
+  "LC": [
+   "93",
+   "94",
+   "95",
+   "96"
+  ],
+  "MT": [
+   "100",
+   "97",
+   "98",
+   "99"
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "edition": "microdados-enem-2014",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2014.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "0425f31681bac8d4c7ad57127a0da0a787c846930af31fa1fef9b2b0a8c9fee7",
+ "bytes": 1048837079,
+ "retrieved_at": "2026-12-01T22:20:00+00:00",
+ "files": [
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2014.ods",
+   "bytes": 24407
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2014.xlsx",
+   "bytes": 40008
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2014.R",
+   "bytes": 2881
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2014.R",
+   "bytes": 23792
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2014.sas",
+   "bytes": 3737
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2014.sas",
+   "bytes": 32111
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2014.sps",
+   "bytes": 3623
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2014.sps",
+   "bytes": 23611
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Leia_Me_Enem_2014.pdf",
+   "bytes": 149135
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Matriz_Referencia_Enem.pdf",
+   "bytes": 177800
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Nota_Explicativa Enem_Por_Escola_2014.pdf",
+   "bytes": 550313
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Portaria_Inep_ENEM_por_Escola_2014.pdf",
+   "bytes": 47577
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/Thumbs.db",
+   "bytes": 117760
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/~$GE  Comitê de Estatísticas Sociais  base de dados  metadados  Inep  exame nacional do ensino médio - ENEM.docx",
+   "bytes": 162
+  },
+  {
+   "name": "LEIA-ME e DOCUMENTOS TÉCNICOS/~$ia_Me_Enem.docx",
+   "bytes": 162
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno1_Azul_Sab.pdf",
+   "bytes": 1805357
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno2_Amarelo_Sab.pdf",
+   "bytes": 1829393
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno3_Branco_Sab.pdf",
+   "bytes": 1910820
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno4_Rosa_Sab.pdf",
+   "bytes": 1824445
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno5_Amarelo_Dom.pdf",
+   "bytes": 1433541
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno6_Cinza_Dom.pdf",
+   "bytes": 1342134
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno7_Azul_Dom.pdf",
+   "bytes": 1594097
+  },
+  {
+   "name": "PROVAS e GABARITOS/Caderno8_Rosa_Dom.pdf",
+   "bytes": 1334088
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno1_Azul_Sab.pdf",
+   "bytes": 122598
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno2_Amarelo_Sab.pdf",
+   "bytes": 122692
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno3_Branco_Sab.pdf",
+   "bytes": 122628
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno4_Rosa_Sab.pdf",
+   "bytes": 122670
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno5_Amarelo_Dom.pdf",
+   "bytes": 123752
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno6_Cinza_Dom.pdf",
+   "bytes": 123898
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno7_Azul_Dom.pdf",
+   "bytes": 123853
+  },
+  {
+   "name": "PROVAS e GABARITOS/Gab_Caderno8_Rosa_Dom.pdf",
+   "bytes": 123749
+  },
+  {
+   "name": "DADOS/ITENS_PROVA_2014.csv",
+   "bytes": 95423
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2014.csv",
+   "bytes": 5140089532
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

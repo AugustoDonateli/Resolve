@@ -1,0 +1,46 @@
+{
+  "edition": "enem-2011",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2011",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:16:49+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/01_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "01_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "c49078d8a6d1ccdb79042504ca1b827c6857f283e134355e7d428d0849c7d779",
+      "bytes": 1747891,
+      "retrieved_at": "2026-12-01T22:16:44+00:00",
+      "pages": 32,
+      "first_page_excerpt": "1 AZUL EXAME NACIONAL DO ENSINO MÉDIO 1º DIA CADERNO 2011 A COR DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA PROVA DE CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS PROVA DE CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES 1 Este CADERNO DE QUESTÕES contém 90 questões numeradas de 1 a 90, dispostas da seguinte maneira: a. as questões de número 1 a 45 são ",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/07_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "07_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "d1b954a96812081403d9e036469ca52dd780e19457f2228bfefbdd9b6f000334",
+      "bytes": 2077939,
+      "retrieved_at": "2026-12-01T22:16:49+00:00",
+      "pages": 33,
+      "first_page_excerpt": "7 AZUL EXAME NACIONAL DO ENSINO MÉDIO 2º DIA CADERNO 2011 A COR DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS 1 Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões numeradas de 91 a 180, dispostas da seguinte maneira: a. as questões de número 91 a 135 são relativ",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

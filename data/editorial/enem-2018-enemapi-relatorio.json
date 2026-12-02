@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 129,
+ "prontas": 126,
  "retidas": [
   {
    "position": 1,
@@ -40,24 +40,10 @@
    ]
   },
   {
-   "position": 12,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: flimes"
-   ]
-  },
-  {
    "position": 14,
    "lang": null,
    "problems": [
     "palavra fora do PDF: desflie"
-   ]
-  },
-  {
-   "position": 15,
-   "lang": null,
-   "problems": [
-    "gabarito diverge: enem-api C, Inep D"
    ]
   },
   {
@@ -86,7 +72,6 @@
    "position": 29,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: fotografa",
     "palavra fora do PDF: fotossensível"
    ]
   },
@@ -95,6 +80,13 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: transformei"
+   ]
+  },
+  {
+   "position": 32,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -109,6 +101,13 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: Ungua"
+   ]
+  },
+  {
+   "position": 41,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -149,6 +148,13 @@
    ]
   },
   {
+   "position": 67,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 68,
    "lang": null,
    "problems": [
@@ -160,6 +166,13 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: Henfíi"
+   ]
+  },
+  {
+   "position": 79,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -183,6 +196,13 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: flccional"
+   ]
+  },
+  {
+   "position": 87,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -433,6 +453,15 @@
   "62 -"
  ],
  "correcoes_automaticas": {
+  "12": [
+   "flimes → filmes (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "15": [
+   "gabarito do enem-api C trocado pelo oficial do Inep D"
+  ],
+  "29": [
+   "fotografa → fotografia (alinhado ao OCR; palavra de dicionário)"
+  ],
   "69": [
    "Fiiho → Filho (OCR da questão; palavra de dicionário)"
   ],

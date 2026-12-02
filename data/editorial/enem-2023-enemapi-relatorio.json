@@ -23,13 +23,16 @@
    "itens": 45
   }
  },
- "prontas": 153,
+ "prontas": 151,
  "retidas": [
   {
    "position": 1,
    "lang": "espanhol",
    "problems": [
-    "figura quebrada no enem-api"
+    "figura quebrada no enem-api",
+    "palavra fora do PDF: APRENDER",
+    "palavra fora do PDF: CONSIGO",
+    "palavra fora do PDF: DEMÁS"
    ]
   },
   {
@@ -64,13 +67,6 @@
    ]
   },
   {
-   "position": 8,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: iloglobo"
-   ]
-  },
-  {
    "position": 16,
    "lang": null,
    "problems": [
@@ -93,13 +89,6 @@
    ]
   },
   {
-   "position": 43,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: undo"
-   ]
-  },
-  {
    "position": 44,
    "lang": null,
    "problems": [
@@ -107,17 +96,10 @@
    ]
   },
   {
-   "position": 47,
+   "position": 45,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: meado"
-   ]
-  },
-  {
-   "position": 48,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: ÚEG"
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -149,6 +131,20 @@
    "problems": [
     "palavra fora do PDF: materiais",
     "palavra fora do PDF: titânio"
+   ]
+  },
+  {
+   "position": 89,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -185,10 +181,31 @@
    ]
   },
   {
+   "position": 141,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 142,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 145,
    "lang": null,
    "problems": [
     "notação fora do PDF: AQnB"
+   ]
+  },
+  {
+   "position": 146,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -273,6 +290,9 @@
   "5-ingles": [
    "Disponivel → Disponível"
   ],
+  "8": [
+   "iloglobo → oglobo (alinhado ao PDF)"
+  ],
   "12": [
    "saiam → saíam",
    "Crónica → Crônica (PDF da questão)",
@@ -312,11 +332,18 @@
   "42": [
    "fisicas → físicas"
   ],
+  "43": [
+   "undo → mundo (alinhado ao PDF)"
+  ],
   "45": [
    "saude → saúde"
   ],
   "47": [
+   "meado → meados (alinhado ao PDF)",
    "lingua → língua"
+  ],
+  "48": [
+   "ÚEG → UEG (alinhado ao PDF)"
   ],
   "50": [
    "Disponivel → Disponível"

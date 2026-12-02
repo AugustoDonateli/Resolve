@@ -1,0 +1,48 @@
+{
+  "edition": "enem-2013",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2013",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:16:33+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/caderno_enem2013_sab_azul.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "caderno_enem2013_sab_azul.pdf",
+      "status": "baixado",
+      "sha256": "085dde9fa2190c3175be0a18688410db29fbb6b56a0dc22c91580a58f06cf77f",
+      "bytes": 3110239,
+      "retrieved_at": "2026-12-01T22:16:27+00:00",
+      "pages": 32,
+      "first_page_excerpt": "LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES EXAME NACIONAL DO ENSINO MÉDIO A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA 2013 1º DIA CADERNO 1 AZUL PROVA DE CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS PROVA DE CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS *AZUL75SAB1* O essencial faz a vida valer a pena. 1 Este CADERNO DE QUESTÕES contém 90 questões numeradas de 1 a 90, dispostas",
+      "cover_booklet": 1,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/caderno_enem2013_dom_azul.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "caderno_enem2013_dom_azul.pdf",
+      "status": "baixado",
+      "sha256": "113f23141c72e31216d2bedeacdfcd95cf9f848cc260472a1ddf9b94baf2302a",
+      "bytes": 4132747,
+      "retrieved_at": "2026-12-01T22:16:33+00:00",
+      "pages": 32,
+      "first_page_excerpt": "2013 *AZUL25DOM1* LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS EXAME NACIONAL DO ENSINO MÉDIO A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA Eu sou do tamanho daquilo que sinto. 2º DIA CADERNO 7 AZUL 1 Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões ",
+      "cover_booklet": 7,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

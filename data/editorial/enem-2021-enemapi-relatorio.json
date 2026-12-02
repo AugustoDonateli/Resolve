@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 96,
+ "prontas": 100,
  "retidas": [
   {
    "position": 1,
@@ -93,10 +93,16 @@
    ]
   },
   {
+   "position": 13,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 14,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: icam",
     "palavra fora do PDF: tomem"
    ]
   },
@@ -135,8 +141,7 @@
    "position": 19,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: OLIVIA",
-    "palavra fora do PDF: predemonia"
+    "palavra fora do PDF: OLIVIA"
    ]
   },
   {
@@ -161,13 +166,6 @@
    ]
   },
   {
-   "position": 25,
-   "lang": null,
-   "problems": [
-    "gabarito diverge: enem-api E, Inep B"
-   ]
-  },
-  {
    "position": 26,
    "lang": null,
    "problems": [
@@ -178,8 +176,7 @@
    "position": 28,
    "lang": null,
    "problems": [
-    "notação fora do PDF: FicaaDica",
-    "palavra fora do PDF: entraram"
+    "notação fora do PDF: FicaaDica"
    ]
   },
   {
@@ -208,6 +205,7 @@
    "position": 33,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: LEMONS"
    ]
   },
@@ -215,7 +213,7 @@
    "position": 34,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: mpoveis",
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: prejudicados"
    ]
   },
@@ -223,7 +221,6 @@
    "position": 36,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: FARTHINGS",
     "palavra fora do PDF: antropomórficas",
     "palavra fora do PDF: refugode"
    ]
@@ -271,8 +268,7 @@
    "position": 45,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: Aberl",
-    "palavra fora do PDF: saz"
+    "palavra fora do PDF: Aberl"
    ]
   },
   {
@@ -367,20 +363,6 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: degradas"
-   ]
-  },
-  {
-   "position": 80,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: trações"
-   ]
-  },
-  {
-   "position": 83,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: cotidianos"
    ]
   },
   {
@@ -576,8 +558,7 @@
    "position": 137,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: Atomiuim",
-    "palavra fora do PDF: passand"
+    "palavra fora do PDF: Atomiuim"
    ]
   },
   {
@@ -585,20 +566,6 @@
    "lang": null,
    "problems": [
     "anulada pelo Inep"
-   ]
-  },
-  {
-   "position": 139,
-   "lang": null,
-   "problems": [
-    "gabarito diverge: enem-api A, Inep E"
-   ]
-  },
-  {
-   "position": 145,
-   "lang": null,
-   "problems": [
-    "gabarito diverge: enem-api A, Inep C"
    ]
   },
   {
@@ -703,12 +670,29 @@
   "8": [
    "Luyiz → Luiz (OCR da questão; palavra de dicionário)"
   ],
+  "14": [
+   "icam → ficam (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "19": [
+   "predemonia → predomina (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "25": [
+   "gabarito do enem-api E trocado pelo oficial do Inep B"
+  ],
+  "28": [
+   "entraram → entram (alinhado ao OCR; palavra de dicionário)"
+  ],
   "34": [
-   "subtituição → substituição (OCR da questão; palavra de dicionário)"
+   "subtituição → substituição (OCR da questão; palavra de dicionário)",
+   "mpoveis → móveis (alinhado ao OCR; palavra de dicionário)"
   ],
   "36": [
    "máscarqas → máscaras (OCR da questão; palavra de dicionário)",
-   "recepientes → recipientes (OCR da questão; palavra de dicionário)"
+   "recepientes → recipientes (OCR da questão; palavra de dicionário)",
+   "FARTHINGS → FARTHING (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "45": [
+   "saz → sax (alinhado ao OCR; palavra de dicionário)"
   ],
   "55": [
    "reflexes → reflexões (OCR da questão; palavra de dicionário)"
@@ -722,8 +706,23 @@
   "68": [
    "Essse → Esse (OCR da questão; palavra de dicionário)"
   ],
+  "80": [
+   "trações → traços (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "83": [
+   "cotidianos → cotidiano (alinhado ao OCR; palavra de dicionário)"
+  ],
   "103": [
    "celulosa → celulose (OCR da questão; palavra de dicionário)"
+  ],
+  "137": [
+   "passand → passando (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "139": [
+   "gabarito do enem-api A trocado pelo oficial do Inep E"
+  ],
+  "145": [
+   "gabarito do enem-api A trocado pelo oficial do Inep C"
   ],
   "163": [
    "meto → metro (OCR da questão; palavra de dicionário)"

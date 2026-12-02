@@ -59,6 +59,8 @@ Particularidades já tratadas: PDF sem texto legível vai para o OCR (tesseract 
 
 Para 2015 a 2019: `sources/enem-<ano>.json` com os endereços antigos, `edicao_compacta.py <ano> <saída> <min dia 1> <min dia 2>` para o cadastro (regras explícitas, estrutura antiga até 2016), `OMP_THREAD_LIMIT=1 python ocr_paginas.py <anos>` antes do importador, e `bash publicar_edicao.sh <ano> <data> <migração da fonte>` para figuras, carga e TRI até a fonte. Depois de `carregar`, rodar `validar` e tirar da estimativa as áreas que não reproduzem as notas oficiais.
 
+Enunciado faltando no enem-api (só comando ou só imagem): o importador retém; `python republicar_enunciados.py <lista.json>` recupera o texto do PDF com `recuperar_enunciado.py` e republica pela função `republish_with_stimulus` as questões já retiradas. Figuras do enem-api passam por OCR (`raw/ocr_figs`) só para medir quanto texto elas contêm.
+
 Conferência em `importar_enemapi.py`: a prova azul de cada área é achada nos microdados pela sequência de gabaritos e cada questão só entra com a letra igual à do Inep; toda palavra precisa existir no PDF do caderno (palavra partida por hífen conta; acento que faltava é posto; erro de uma ou duas letras é trocado pela única palavra parecida da mesma questão no PDF; palavra grudada é separada em palavras da questão); fórmula em LaTeX, figura quebrada ou no meio da frase, alternativa vazia, notação mista (CaCl, A∩B) e o que sobrar retêm a questão, que vai para o relatório. Retidas se corrigem olhando o PDF e entram pela mesma carga. As questões entram com `annotation_status = 'pendentes'`: sem Raio-X nem etiquetas até a anotação.
 
 ## Nova edição (a partir de 11/11/2026)

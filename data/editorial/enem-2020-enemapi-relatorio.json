@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 148,
+ "prontas": 161,
  "retidas": [
   {
    "position": 1,
@@ -38,20 +38,6 @@
    "problems": [
     "palavra fora do PDF: mento",
     "palavra fora do PDF: posiciona"
-   ]
-  },
-  {
-   "position": 3,
-   "lang": "ingles",
-   "problems": [
-    "palavra fora do PDF: páis"
-   ]
-  },
-  {
-   "position": 4,
-   "lang": "ingles",
-   "problems": [
-    "palavra fora do PDF: keys"
    ]
   },
   {
@@ -98,46 +84,10 @@
    ]
   },
   {
-   "position": 36,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: fisicamente",
-    "palavra fora do PDF: regidas"
-   ]
-  },
-  {
-   "position": 37,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: figura"
-   ]
-  },
-  {
-   "position": 53,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: acho"
-   ]
-  },
-  {
-   "position": 55,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: objetivos"
-   ]
-  },
-  {
    "position": 60,
    "lang": null,
    "problems": [
     "notação fora do PDF: IIitch"
-   ]
-  },
-  {
-   "position": 62,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: consolido"
    ]
   },
   {
@@ -155,13 +105,6 @@
    ]
   },
   {
-   "position": 83,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: patriarcado"
-   ]
-  },
-  {
    "position": 103,
    "lang": null,
    "problems": [
@@ -173,8 +116,7 @@
    "position": 106,
    "lang": null,
    "problems": [
-    "figura no meio da frase",
-    "palavra fora do PDF: ficasse"
+    "figura no meio da frase"
    ]
   },
   {
@@ -217,13 +159,6 @@
    ]
   },
   {
-   "position": 145,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: fixadas"
-   ]
-  },
-  {
    "position": 146,
    "lang": null,
    "problems": [
@@ -258,38 +193,6 @@
    "problems": [
     "anulada pelo Inep"
    ]
-  },
-  {
-   "position": 165,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: fixar",
-    "palavra fora do PDF: fixará"
-   ]
-  },
-  {
-   "position": 167,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: filho"
-   ]
-  },
-  {
-   "position": 172,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: figuras",
-    "palavra fora do PDF: fique",
-    "palavra fora do PDF: fixado"
-   ]
-  },
-  {
-   "position": 173,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: fila",
-    "palavra fora do PDF: fizerem"
-   ]
   }
  ],
  "ausentes_no_enem_api": [
@@ -317,9 +220,11 @@
    "retrataria → retratarla (PDF da questão)"
   ],
   "3-ingles": [
-   "Yorrk → York (PDF da questão)"
+   "Yorrk → York (PDF da questão)",
+   "páis → país (alinhado ao PDF)"
   ],
   "4-ingles": [
+   "keys → key (alinhado ao PDF)",
    "waiting → wanting (PDF da questão)"
   ],
   "5": [
@@ -352,6 +257,9 @@
   "29": [
    "muher → mulher (PDF da questão)"
   ],
+  "36": [
+   "regidas → regida (alinhado ao PDF)"
+  ],
   "40": [
    "Salta → Falta (PDF da questão)"
   ],
@@ -365,6 +273,12 @@
   "49": [
    "agriculturáveis → agricultáveis (PDF da questão)"
   ],
+  "53": [
+   "acho → achou (alinhado ao PDF)"
+  ],
+  "55": [
+   "objetivos → objetos (alinhado ao PDF)"
+  ],
   "60": [
    "llitch → Ilitch (PDF da questão)",
    "encaminhá → encaminha (PDF da questão)"
@@ -373,6 +287,7 @@
    "Latica → Latina (PDF da questão)"
   ],
   "62": [
+   "consolido → consolidou (alinhado ao PDF)",
    "guera → guerra (PDF da questão)"
   ],
   "65": [
@@ -393,6 +308,9 @@
   ],
   "82": [
    "Popocatepéti → Popocatepétl (PDF da questão)"
+  ],
+  "83": [
+   "patriarcado → patriciado (alinhado ao PDF)"
   ],
   "86": [
    "fundados → fundadas (PDF da questão)"

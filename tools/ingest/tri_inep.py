@@ -69,16 +69,20 @@ def read_items(zf: zipfile.ZipFile, ano: int) -> list[dict]:
     return normalize_positions(rows, ano)
 
 
-AREA_START = {"new": {"LC": 1, "CH": 46, "CN": 91, "MT": 136}, "old": {"CH": 1, "CN": 46, "LC": 91, "MT": 136}}
+AREA_START = {"new": {"LC": 1, "CH": 46, "CN": 91, "MT": 136}, "old": {"CH": 1, "CN": 46, "LC": 91, "MT": 136},
+              "2009": {"CN": 1, "CH": 46, "LC": 91, "MT": 136}}
 
 
 def normalize_positions(rows: list[dict], ano: int) -> list[dict]:
     """Posição dos microdados → posição no caderno. Em algumas edições (2017) cada área vem numerada a partir de 1 e
     Linguagens de 1 a 50 (inglês 1–5, espanhol 6–10, comuns a partir de 11); no caderno o espanhol ocupa as posições
     do inglês e cada área começa no seu número (até 2016: Humanas 1, Natureza 46, Linguagens 91, Matemática 136)."""
-    start = AREA_START["old" if ano <= 2016 else "new"]
+    start = AREA_START["2009" if ano <= 2009 else "old" if ano <= 2016 else "new"]
     by = defaultdict(list)
     for r in rows:
+        r.setdefault("IN_ITEM_ADAPTADO", "0")  # colunas que não existem nos arquivos mais antigos
+        r.setdefault("TP_LINGUA", "")
+        r["IN_ITEM_ADAPTADO"] = r["IN_ITEM_ADAPTADO"] or "0"
         by[r["CO_PROVA"]].append(r)
     for rs in by.values():
         area = rs[0]["SG_AREA"]
@@ -158,6 +162,8 @@ def effective(area: str, lingua: str, gab: str) -> tuple[str, str | None] | None
     5 de espanhol, 40 comuns) e a resposta tem 45 (as 5 da língua escolhida e as 40 comuns)."""
     if area != "LC":
         return gab, None
+    if lingua == "" and len(gab) == 45:
+        return gab, None  # 2009: Linguagens sem língua estrangeira (45 itens comuns)
     if lingua == "0":
         return gab[:5] + gab[10:], "0"
     if lingua == "1":
@@ -194,14 +200,14 @@ def cmd_ler(zip_path: str, ano: int, amostra: int) -> None:
         head = next(reader)
         col = {h: i for i, h in enumerate(head)}
         ix = {a: tuple(col[f"{k}_{a}"] for k in ("CO_PROVA", "TP_PRESENCA", "TX_RESPOSTAS", "TX_GABARITO", "NU_NOTA")) for a in AREAS}
-        il = col["TP_LINGUA"]
+        il = col.get("TP_LINGUA")  # não existe em 2009
         for n, row in enumerate(reader):
             for area in AREAS:
                 icp, ipr, irs, igb, int_ = ix[area]
                 cp = row[icp]
                 if cp not in regular[area] or row[ipr] != "1" or not row[int_]:
                     continue
-                lingua = row[il] if area == "LC" else ""
+                lingua = row[il] if area == "LC" and il is not None else ""
                 eff = effective(area, lingua, row[igb])
                 resp = row[irs]
                 if area == "LC" and eff is not None and len(resp) == 50 and len(eff[0]) == 45:
@@ -386,7 +392,7 @@ def item_rows(ano: int):
     for bn, areas in provas["cadernos"].items():
         for area, info in areas.items():
             rs = table[info["co_prova"]]
-            langs = ("0", "1") if area == "LC" else ("",)
+            langs = ("0", "1") if area == "LC" and ano >= 2010 else ("",)
             for lingua in langs:
                 order = order_for(rs, area, lingua or None)
                 counts = lido["contagens"].get(f"{info['co_prova']}|{lingua}")
@@ -396,7 +402,7 @@ def item_rows(ano: int):
                     if area == "LC" and lingua == "1" and r["TP_LINGUA"] == "":
                         continue  # itens comuns entram uma vez (na passada da língua inglesa, somando as duas línguas)
                     c = {k: 0 for k in "ABCDE"} | {".": 0, "*": 0}
-                    if area == "LC" and r["TP_LINGUA"] == "":
+                    if area == "LC" and ano >= 2010 and r["TP_LINGUA"] == "":
                         # itens comuns: soma das duas línguas (posições 6–45 vêm depois das 5 da língua)
                         for lg in ("0", "1"):
                             cc = lido["contagens"].get(f"{info['co_prova']}|{lg}")
@@ -431,7 +437,7 @@ def item_totals(ano: int) -> dict[str, dict]:
     tot: dict[str, dict] = {}
     for area, cps in provas["regulares"].items():
         for cp in cps:
-            for lingua in (("0", "1") if area == "LC" else ("",)):
+            for lingua in (("0", "1") if area == "LC" and ano >= 2010 else ("",)):
                 counts = lido["contagens"].get(f"{cp}|{lingua}")
                 if not counts:
                     continue
@@ -507,7 +513,16 @@ def cmd_carregar(model: dict, anos: list[int]) -> None:
         missing = set(where.values()) - {(x["booklet_item_id"], x["item_id"]) for x in linked}
         if missing:
             raise SystemExit(f"{ano}: {len(missing)} posições publicadas sem item do Inep")
-        n_codes = api.rpc("set_official_item_codes", {"p_codes": code_of})
+        # o mesmo código do Inep pode reaparecer em outra edição: se já está em outra questão do banco, fica sem código aqui
+        taken = {}
+        codes = sorted(set(code_of.values()))
+        for i in range(0, len(codes), 100):
+            for it in api.rest("GET", "items", query=f"?official_item_code=in.({','.join(codes[i:i + 100])})&select=id,official_item_code"):
+                taken[it["official_item_code"]] = it["id"]
+        clash = {iid: co for iid, co in code_of.items() if co in taken and taken[co] != iid}
+        if clash:
+            print(ano, "códigos já usados em outra questão (ficam sem código nesta):", sorted(clash.values()))
+        n_codes = api.rpc("set_official_item_codes", {"p_codes": {k: v for k, v in code_of.items() if k not in clash}})
         print(ano, "itens ligados:", len(code_of), "códigos gravados agora:", n_codes)
         areas = {a["code"]: a["id"] for a in api.rest("GET", "areas", query="?select=id,code")}
         for area in AREAS:

@@ -1,0 +1,237 @@
+{
+ "ano": 2012,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "147",
+   "batem": 49,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "137",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "141",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "151",
+   "batem": 44,
+   "itens": 45
+  }
+ },
+ "prontas": 158,
+ "retidas": [
+  {
+   "position": 1,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem"
+   ]
+  },
+  {
+   "position": 8,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Dilemma",
+    "palavra fora do PDF: Lord",
+    "palavra fora do PDF: Willingdon"
+   ]
+  },
+  {
+   "position": 16,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem"
+   ]
+  },
+  {
+   "position": 32,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: ntrodução"
+   ]
+  },
+  {
+   "position": 59,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: sub",
+    "texto com marcação ou caractere inválido (fórmula quebrada?)"
+   ]
+  },
+  {
+   "position": 60,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 67,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 69,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 73,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 74,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 78,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fat"
+   ]
+  },
+  {
+   "position": 82,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 138,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 140,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 141,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 143,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 147,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 148,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 151,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 154,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 155,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 156,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 159,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 160,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 169,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 172,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "94 espanhol"
+ ],
+ "correcoes_automaticas": {
+  "93-espanhol": [
+   "troféus → trofeos (alinhado ao PDF)"
+  ],
+  "95-espanhol": [
+   "princípios → principios (PDF da questão)",
+   "transitória → transitoria (PDF da questão)"
+  ],
+  "165": [
+   "gabarito do enem-api E trocado pelo oficial do Inep C"
+  ]
+ }
+}

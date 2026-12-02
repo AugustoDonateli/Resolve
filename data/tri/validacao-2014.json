@@ -1,0 +1,139 @@
+{
+ "ano": 2014,
+ "grade": [
+  -4.0,
+  4.0,
+  40
+ ],
+ "priori": {
+  "kind": "normal",
+  "mean": 0,
+  "sd": 1
+ },
+ "areas": {
+  "LC": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 108.0903,
+     "intercepto": 499.9763,
+     "ajuste_n": 3998,
+     "teste": {
+      "erro_medio_abs": 0.025,
+      "erro_p95": 0.048,
+      "erro_max": 0.1,
+      "vies": -0.0,
+      "n": 3999
+     },
+     "em_branco_fora": 3
+    },
+    "D=1.7": {
+     "inclinacao": 120.2891,
+     "intercepto": 495.8494,
+     "ajuste_n": 3998,
+     "teste": {
+      "erro_medio_abs": 6.038,
+      "erro_p95": 16.424,
+      "erro_max": 71.526,
+      "vies": 0.129,
+      "n": 3999
+     },
+     "em_branco_fora": 3
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "CH": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 112.3123,
+     "intercepto": 501.4867,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 0.025,
+      "erro_p95": 0.048,
+      "erro_max": 0.073,
+      "vies": -0.001,
+      "n": 3999
+     },
+     "em_branco_fora": 2
+    },
+    "D=1.7": {
+     "inclinacao": 124.066,
+     "intercepto": 488.2428,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 7.737,
+      "erro_p95": 22.501,
+      "erro_max": 64.727,
+      "vies": 0.271,
+      "n": 3999
+     },
+     "em_branco_fora": 2
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "CN": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 113.1111,
+     "intercepto": 501.1411,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 0.025,
+      "erro_p95": 0.049,
+      "erro_max": 0.07,
+      "vies": -0.0,
+      "n": 4000
+     },
+     "em_branco_fora": 1
+    },
+    "D=1.7": {
+     "inclinacao": 118.0235,
+     "intercepto": 481.5128,
+     "ajuste_n": 3999,
+     "teste": {
+      "erro_medio_abs": 11.09,
+      "erro_p95": 26.135,
+      "erro_max": 81.389,
+      "vies": 0.046,
+      "n": 4000
+     },
+     "em_branco_fora": 1
+    }
+   },
+   "escolhida": "D=1"
+  },
+  "MT": {
+   "configs": {
+    "D=1": {
+     "inclinacao": 129.6649,
+     "intercepto": 500.0177,
+     "ajuste_n": 3993,
+     "teste": {
+      "erro_medio_abs": 0.027,
+      "erro_p95": 0.054,
+      "erro_max": 1.821,
+      "vies": 0.001,
+      "n": 3993
+     },
+     "em_branco_fora": 14
+    },
+    "D=1.7": {
+     "inclinacao": 125.7761,
+     "intercepto": 492.1783,
+     "ajuste_n": 3993,
+     "teste": {
+      "erro_medio_abs": 15.83,
+      "erro_p95": 40.964,
+      "erro_max": 160.391,
+      "vies": -0.219,
+      "n": 3993
+     },
+     "em_branco_fora": 14
+    }
+   },
+   "escolhida": "D=1"
+  }
+ }
+}

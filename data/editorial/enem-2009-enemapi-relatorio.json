@@ -1,0 +1,186 @@
+{
+ "ano": 2009,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "59",
+   "batem": 43,
+   "itens": 45
+  },
+  "CH": {
+   "co_prova": "53",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "49",
+   "batem": 45,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "63",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 160,
+ "retidas": [
+  {
+   "position": 14,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 15,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 18,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 27,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 29,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 32,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 35,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 38,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 84,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Foto"
+   ]
+  },
+  {
+   "position": 105,
+   "lang": null,
+   "problems": [
+    "texto com marcação ou caractere inválido (fórmula quebrada?)"
+   ]
+  },
+  {
+   "position": 146,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 151,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 155,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 160,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 174,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tag"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ndia"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "101 -"
+ ],
+ "correcoes_automaticas": {
+  "64": [
+   "histórico formativos → históricoformativos"
+  ],
+  "88": [
+   "sub úmidas → subúmidas"
+  ],
+  "120": [
+   "gabarito do enem-api D trocado pelo oficial do Inep C"
+  ],
+  "141": [
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "diesel → dísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)",
+   "biodiesel → biodísel (alinhado ao PDF)"
+  ]
+ }
+}

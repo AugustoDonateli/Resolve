@@ -1,0 +1,46 @@
+{
+  "edition": "enem-2009",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2009",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:17:03+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "dia1_caderno1_azul.pdf",
+      "status": "baixado",
+      "sha256": "0fe000974a0b5b30a543860695fc1fc9f8639705069de0e344574c6146ec3921",
+      "bytes": 3180916,
+      "retrieved_at": "2026-12-01T22:16:58+00:00",
+      "pages": 32,
+      "first_page_excerpt": "EXAME NACIONAL DO ENSINO MÉDIO 2009 Caderno 1º dia Prova de Ciências da Natureza e suas Tecnologias Prova de Ciências Humanas e suas Tecnologias LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES Ministério da Educação 1 AZUL 1 Este CADERNO DE QUESTÕES contém 90 questões, numeradas de 1 a 90 e dispostas da seguinte maneira: a. as questões de número 1 a 45 são relativas à área de Ciências da Natureza e suas ",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "dia2_caderno7_azul.pdf",
+      "status": "baixado",
+      "sha256": "1006d00bbd419de56cfdea13adc1a696ed227b05e8a654ac8951244ea13494de",
+      "bytes": 3583555,
+      "retrieved_at": "2026-12-01T22:17:03+00:00",
+      "pages": 32,
+      "first_page_excerpt": "EXAME NACIONAL DO ENSINO MÉDIO 2009 Caderno 2º dia AZUL Prova de Redação e de Linguagens, Códigos e suas Tecnologias Prova de Matemática e suas Tecnologias LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES Ministério da Educação 1 Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões numeradas de 91 a 180, dispostas da seguinte maneira: a. as questões de número 91 a 135 são relativas à área d",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

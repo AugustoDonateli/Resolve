@@ -1,0 +1,105 @@
+{
+ "edition": "microdados-enem-2010",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "d5ec17a0dcd4adc15a8cfcd34d32fb13c9f1282a5d633e3682da86d3a6f1c957",
+ "bytes": 524230395,
+ "retrieved_at": "2026-12-01T22:20:00+00:00",
+ "files": [
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2010.ods",
+   "bytes": 22031
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2010.xlsx",
+   "bytes": 35690
+  },
+  {
+   "name": "DICIONÁRIO/~$Dicionário_Microdados_Enem_2010.xlsx",
+   "bytes": 165
+  },
+  {
+   "name": "INPUTS/.Rhistory",
+   "bytes": 0
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2010.R",
+   "bytes": 2590
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2010.R",
+   "bytes": 17329
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2010.sas",
+   "bytes": 3521
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2010.sas",
+   "bytes": 25796
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2010.sps",
+   "bytes": 3500
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2010.sps",
+   "bytes": 21391
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_ENEM_2010.pdf",
+   "bytes": 48651
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Leia-me_ENEM_2010.pdf",
+   "bytes": 296916
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Matriz_referencia_enem.pdf",
+   "bytes": 177800
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/QUESTIONÁRIO SOCIOECONÔMICO ENEM 2010.pdf",
+   "bytes": 181092
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Relatorio_pedagogico_enem_2010.pdf",
+   "bytes": 12429744
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2010_PROVA_GAB_DIA_1_AZUL_1(2_Aplicação).pdf",
+   "bytes": 1106557
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2010_PROVA_GAB_DIA_1_AZUL_1.pdf",
+   "bytes": 742403
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2010_PROVA_GAB_DIA_2_AZUL_7(2_Aplicação).pdf",
+   "bytes": 1406843
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2010_PROVA_GAB_DIA_2_AZUL_7.pdf",
+   "bytes": 1892452
+  },
+  {
+   "name": "DADOS/ITENS_PROVA_2010.csv",
+   "bytes": 84874
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2010.csv",
+   "bytes": 2499328791
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "ano": 2011,
+ "fonte": "https://github.com/yunger7/enem-api (public/<ano>)",
+ "provas_inep": {
+  "LC": {
+   "co_prova": "127",
+   "batem": 44,
+   "itens": 50
+  },
+  "CH": {
+   "co_prova": "117",
+   "batem": 45,
+   "itens": 45
+  },
+  "CN": {
+   "co_prova": "121",
+   "batem": 44,
+   "itens": 45
+  },
+  "MT": {
+   "co_prova": "131",
+   "batem": 45,
+   "itens": 45
+  }
+ },
+ "prontas": 107,
+ "retidas": [
+  {
+   "position": 2,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Barreto",
+    "palavra fora do PDF: Lima",
+    "palavra fora do PDF: corrompida",
+    "palavra fora do PDF: fictícia"
+   ]
+  },
+  {
+   "position": 3,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem",
+    "palavra fora do PDF: Tornou",
+    "palavra fora do PDF: influenciou",
+    "palavra fora do PDF: porta",
+    "palavra fora do PDF: voz"
+   ]
+  },
+  {
+   "position": 4,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Manaus",
+    "palavra fora do PDF: seringueiras"
+   ]
+  },
+  {
+   "position": 5,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: monta",
+    "palavra fora do PDF: receptivo"
+   ]
+  },
+  {
+   "position": 6,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
+    "palavra fora do PDF: profundidades"
+   ]
+  },
+  {
+   "position": 8,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: aração"
+   ]
+  },
+  {
+   "position": 14,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: desfez"
+   ]
+  },
+  {
+   "position": 17,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: benfeitor"
+   ]
+  },
+  {
+   "position": 20,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: tipificando"
+   ]
+  },
+  {
+   "position": 21,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: etal"
+   ]
+  },
+  {
+   "position": 29,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem"
+   ]
+  },
+  {
+   "position": 31,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: curiosidade"
+   ]
+  },
+  {
+   "position": 36,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem"
+   ]
+  },
+  {
+   "position": 39,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: BRANCOLI"
+   ]
+  },
+  {
+   "position": 43,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Enem"
+   ]
+  },
+  {
+   "position": 44,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: geométricas"
+   ]
+  },
+  {
+   "position": 46,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 48,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: plasmaferese"
+   ]
+  },
+  {
+   "position": 50,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 52,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: afim"
+   ]
+  },
+  {
+   "position": 54,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: funde"
+   ]
+  },
+  {
+   "position": 58,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 62,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 63,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 67,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 70,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 72,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 73,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 75,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 76,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Ithomiinae"
+   ]
+  },
+  {
+   "position": 77,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 78,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 81,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
+    "gabarito diverge: enem-api B, Inep D"
+   ]
+  },
+  {
+   "position": 82,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Inquilinismo"
+   ]
+  },
+  {
+   "position": 84,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
+    "palavra fora do PDF: desfiladero"
+   ]
+  },
+  {
+   "position": 86,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Clorofluorcarbono",
+    "palavra fora do PDF: Enem",
+    "palavra fora do PDF: carne"
+   ]
+  },
+  {
+   "position": 91,
+   "lang": null,
+   "problems": [
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 92,
+   "lang": null,
+   "problems": [
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 92,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: pacientesy"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: effect",
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 93,
+   "lang": "espanhol",
+   "problems": [
+    "palavra fora do PDF: ICCROM",
+    "palavra fora do PDF: poria"
+   ]
+  },
+  {
+   "position": 94,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: africanos",
+    "palavra fora do PDF: angolanos",
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 95,
+   "lang": null,
+   "problems": [
+    "posição ausente nos microdados"
+   ]
+  },
+  {
+   "position": 96,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: alongamentos",
+    "palavra fora do PDF: modelado"
+   ]
+  },
+  {
+   "position": 97,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 103,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: veiculador"
+   ]
+  },
+  {
+   "position": 106,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: organizam"
+   ]
+  },
+  {
+   "position": 108,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: enfrentamentos"
+   ]
+  },
+  {
+   "position": 114,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fragmentados",
+    "palavra fora do PDF: ideográfico"
+   ]
+  },
+  {
+   "position": 116,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: funestas"
+   ]
+  },
+  {
+   "position": 117,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fadinho",
+    "palavra fora do PDF: fera",
+    "palavra fora do PDF: fustigasse"
+   ]
+  },
+  {
+   "position": 126,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: esfarrapadas",
+    "palavra fora do PDF: participariam"
+   ]
+  },
+  {
+   "position": 130,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: maniveira"
+   ]
+  },
+  {
+   "position": 132,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: Star",
+    "palavra fora do PDF: aiú",
+    "palavra fora do PDF: indows"
+   ]
+  },
+  {
+   "position": 133,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: proporcionado"
+   ]
+  },
+  {
+   "position": 135,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: significativos",
+    "palavra fora do PDF: tweet"
+   ]
+  },
+  {
+   "position": 138,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 140,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 142,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 149,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 150,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 151,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 153,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: farofa"
+   ]
+  },
+  {
+   "position": 154,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 159,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 161,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: dua"
+   ]
+  },
+  {
+   "position": 163,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 165,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "palavra fora do PDF: fermentar"
+   ]
+  },
+  {
+   "position": 170,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 171,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 175,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 176,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 180,
+   "lang": null,
+   "problems": [
+    "alternativas fora de A–E"
+   ]
+  }
+ ],
+ "ausentes_no_enem_api": [
+  "91 ingles",
+  "92 ingles",
+  "93 ingles",
+  "94 ingles",
+  "95 espanhol",
+  "95 ingles"
+ ],
+ "correcoes_automaticas": {
+  "60": [
+   "correte → correta (OCR da questão; palavra de dicionário)"
+  ],
+  "74": [
+   "sedimento → sedimentos (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "83": [
+   "microorganismos → microrganismos (OCR da questão; palavra de dicionário)"
+  ],
+  "116": [
+   "teias → telas (OCR da questão; palavra de dicionário)"
+  ],
+  "166": [
+   "Supondo → Suponha (alinhado ao OCR; palavra de dicionário)"
+  ],
+  "167": [
+   "atrais → atrair (OCR da questão; palavra de dicionário)"
+  ]
+ }
+}

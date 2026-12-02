@@ -1,0 +1,48 @@
+{
+  "edition": "enem-2014",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2014",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:16:23+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2014/CAD_ENEM_2014_DIA_1_01_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "CAD_ENEM_2014_DIA_1_01_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "71c6b394df556c55f0ee8408623b78e46eca423a4c21cf0d04b8d8c49228a35c",
+      "bytes": 1805357,
+      "retrieved_at": "2026-12-01T22:16:18+00:00",
+      "pages": 32,
+      "first_page_excerpt": "EXAME NACIONAL DO ENSINO MÉDIO 1º DIA CADERNO 1 AZUL PROVA DE CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS PROVA DE CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS *AZUL75SAB1* A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA. 2014 Vamos ouvir o ruído cantado. LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1 9HUL¿TXH\u000f QR &$57­2\u00105(63267$\u000f VH RV VHXV GDGRV HVWmR UHJLVWUDGRV FRUUHWDPHQWH\u0011 &",
+      "cover_booklet": 1,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2014/CAD_ENEM_2014_DIA_2_07_AZUL.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "CAD_ENEM_2014_DIA_2_07_AZUL.pdf",
+      "status": "baixado",
+      "sha256": "33bb668dd4d06c0835bbb70f90e128955bf81e2e87cbfbc28bc2e147b90c9961",
+      "bytes": 1594097,
+      "retrieved_at": "2026-12-01T22:16:23+00:00",
+      "pages": 32,
+      "first_page_excerpt": "EXAME NACIONAL DO ENSINO MÉDIO 2014 *AZUL25dom1* A COR DA CAPA DO SEU CADERNO DE QUESTÕES É AZUL. MARQUE-A EM SEU CARTÃO-RESPOSTA. PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS 2º DIA CADERNO 7 AZUL Quando vira nó, já deixou de ser laço. LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES: 1 9HUL¿TXH\u000fQR&$57­2\u00105(63267$HQD)2/+$'(5('$d­2\u000f TXH VH HQFRQWUD QR ",
+      "cover_booklet": 7,
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 144,
+ "prontas": 135,
  "retidas": [
   {
    "position": 2,
@@ -49,17 +49,17 @@
    ]
   },
   {
-   "position": 9,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: ATISTA"
-   ]
-  },
-  {
    "position": 10,
    "lang": null,
    "problems": [
     "palavra fora do PDF: gabas"
+   ]
+  },
+  {
+   "position": 11,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -95,7 +95,6 @@
    "position": 20,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: fale",
     "palavra fora do PDF: omplicado"
    ]
   },
@@ -178,7 +177,15 @@
    "position": 51,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: expressara"
+   ]
+  },
+  {
+   "position": 59,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -234,6 +241,7 @@
    "position": 90,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: Descaracterização"
    ]
   },
@@ -323,12 +331,74 @@
    "problems": [
     "fórmula em LaTeX"
    ]
+  },
+  {
+   "position": 166,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 169,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 172,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 175,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 180,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
   }
  ],
  "ausentes_no_enem_api": [],
  "correcoes_automaticas": {
+  "9": [
+   "ATISTA → BATISTA (alinhado ao OCR; palavra de dicionário)"
+  ],
   "12": [
    "Ouanto → Quanto (OCR da questão; palavra de dicionário)"
+  ],
+  "20": [
+   "fale → falei (alinhado ao OCR; palavra de dicionário)"
   ],
   "25": [
    "contes → cortes (OCR da questão; palavra de dicionário)"

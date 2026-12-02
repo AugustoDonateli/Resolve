@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 159,
+ "prontas": 164,
  "retidas": [
   {
    "position": 2,
@@ -75,26 +75,10 @@
    ]
   },
   {
-   "position": 37,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: favorecem",
-    "palavra fora do PDF: nela"
-   ]
-  },
-  {
    "position": 38,
    "lang": null,
    "problems": [
-    "palavra fora do PDF: DANGELO",
-    "palavra fora do PDF: isuper"
-   ]
-  },
-  {
-   "position": 42,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: impressionais"
+    "palavra fora do PDF: DANGELO"
    ]
   },
   {
@@ -155,13 +139,6 @@
    ]
   },
   {
-   "position": 71,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: manifestac"
-   ]
-  },
-  {
    "position": 73,
    "lang": null,
    "problems": [
@@ -169,24 +146,10 @@
    ]
   },
   {
-   "position": 91,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: expresso"
-   ]
-  },
-  {
    "position": 106,
    "lang": null,
    "problems": [
     "palavra fora do PDF: matizado"
-   ]
-  },
-  {
-   "position": 147,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: lustrado"
    ]
   },
   {
@@ -241,14 +204,27 @@
    "principio → princípio",
    "lingua → língua"
   ],
+  "37": [
+   "favorecem → favorecerem (alinhado ao PDF)",
+   "nela → nelas (alinhado ao PDF)"
+  ],
+  "38": [
+   "isuper → super (alinhado ao PDF)"
+  ],
   "41": [
    "deixaresmos → deixaremos (PDF da questão)"
+  ],
+  "42": [
+   "impressionais → impressionantes (alinhado ao PDF)"
   ],
   "45": [
    "verbos → versos (PDF da questão)"
   ],
   "51": [
    "normais → normas (PDF da questão)"
+  ],
+  "91": [
+   "expresso → expressos (alinhado ao PDF)"
   ],
   "95": [
    "termoquí micas → termoquímicas"
@@ -269,7 +245,8 @@
    "cercado → cercada (PDF da questão)"
   ],
   "147": [
-   "patio → pátio"
+   "patio → pátio",
+   "lustrado → ilustrado (alinhado ao PDF)"
   ],
   "154": [
    "Disponivel → Disponível"

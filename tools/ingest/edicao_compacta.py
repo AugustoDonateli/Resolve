@@ -17,9 +17,10 @@ RIGHTS = "Publicação do Inep; reprodução permitida com citação da fonte. U
 def rules(year: int, d1: int, d2: int) -> dict:
     if year <= 2016:
         days = [{"day": 1, "duration_minutes": d1, "start_time_local": None, "essay": False,
-                 "items": [{"area": "CH", "from": 1, "to": 45}, {"area": "CN", "from": 46, "to": 90}]},
+                 "items": ([{"area": "CN", "from": 1, "to": 45}, {"area": "CH", "from": 46, "to": 90}] if year <= 2009
+                           else [{"area": "CH", "from": 1, "to": 45}, {"area": "CN", "from": 46, "to": 90}])},
                 {"day": 2, "duration_minutes": d2, "start_time_local": None, "essay": True,
-                 "items": [{"area": "LC", "from": 91, "to": 135, "foreign_language": {"from": 91, "to": 95, "options": ["ingles", "espanhol"]}},
+                 "items": [{"area": "LC", "from": 91, "to": 135, **({} if year <= 2009 else {"foreign_language": {"from": 91, "to": 95, "options": ["ingles", "espanhol"]}})},
                            {"area": "MT", "from": 136, "to": 180}]}]
     else:
         days = [{"day": 1, "duration_minutes": d1, "start_time_local": None, "essay": True,

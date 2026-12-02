@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 157,
+ "prontas": 126,
  "retidas": [
   {
    "position": 5,
@@ -51,6 +51,13 @@
    "lang": null,
    "problems": [
     "palavra fora do PDF: Impulsionou"
+   ]
+  },
+  {
+   "position": 27,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -92,14 +99,44 @@
    "position": 47,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: Eutrofização"
+   ]
+  },
+  {
+   "position": 52,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 53,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 55,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
    "position": 59,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "palavra fora do PDF: Éter"
+   ]
+  },
+  {
+   "position": 60,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -110,10 +147,59 @@
    ]
   },
   {
+   "position": 69,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 71,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 77,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 81,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 84,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 85,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 89,
    "lang": null,
    "problems": [
     "palavra fora do PDF: intermediários"
+   ]
+  },
+  {
+   "position": 90,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   },
   {
@@ -141,6 +227,7 @@
    "position": 95,
    "lang": null,
    "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)",
     "posição ausente nos microdados"
    ]
   },
@@ -180,13 +267,6 @@
    ]
   },
   {
-   "position": 125,
-   "lang": null,
-   "problems": [
-    "palavra fora do PDF: interent"
-   ]
-  },
-  {
    "position": 126,
    "lang": null,
    "problems": [
@@ -201,6 +281,41 @@
    ]
   },
   {
+   "position": 136,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 137,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 139,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 141,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 143,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 144,
    "lang": null,
    "problems": [
@@ -208,10 +323,115 @@
    ]
   },
   {
+   "position": 147,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 149,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
    "position": 150,
    "lang": null,
    "problems": [
     "fórmula em LaTeX"
+   ]
+  },
+  {
+   "position": 152,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 153,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 160,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 162,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 164,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 167,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 170,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 173,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 174,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 176,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 177,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 178,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
+   ]
+  },
+  {
+   "position": 179,
+   "lang": null,
+   "problems": [
+    "enunciado faltando no enem-api (o PDF tem o texto)"
    ]
   }
  ],
@@ -228,6 +448,9 @@
   ],
   "121": [
    "estudants → estudantes (OCR da questão; palavra de dicionário)"
+  ],
+  "125": [
+   "interent → internet (alinhado ao OCR; palavra de dicionário)"
   ],
   "135": [
    "eletro magnéticas → eletromagnéticas"

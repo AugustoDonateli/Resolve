@@ -1,0 +1,109 @@
+{
+ "edition": "microdados-enem-2011",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2011.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "64a9eb88b0f98fb0039eb7cb378feb42a5c0b34c210bfe83483b853c8ca279f0",
+ "bytes": 633768009,
+ "retrieved_at": "2026-12-01T22:20:00+00:00",
+ "files": [
+  {
+   "name": "DADOS/ITENS_PROVA_2011.csv",
+   "bytes": 51824
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2011.csv",
+   "bytes": 3185974933
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2011.ods",
+   "bytes": 24713
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_Enem_2011.xlsx",
+   "bytes": 39876
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2011.R",
+   "bytes": 2740
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2011.R",
+   "bytes": 19139
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2011.sas",
+   "bytes": 3535
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2011.sas",
+   "bytes": 34485
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2011.sps",
+   "bytes": 3539
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2011.sps",
+   "bytes": 22967
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_Enem_2011.pdf",
+   "bytes": 642509
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Leia_Me_Enem_2011.pdf",
+   "bytes": 177112
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/manual_de_redacao_do_enem_2020.pdf",
+   "bytes": 2695244
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/~$ia_Me_Enem_2011.docx",
+   "bytes": 162
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P1_CAD_03_DIA_1_BRANCO_LEDOR.pdf",
+   "bytes": 1122137
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P1_CAD_06_DIA_2_CINZA_LEDOR.pdf",
+   "bytes": 1388503
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P1_GAB_03_DIA_1_BRANCO_LEDOR.pdf",
+   "bytes": 27371
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P1_GAB_06_DIA_2_CINZA_LEDOR.pdf",
+   "bytes": 27182
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P2_CAD_03_DIA_1_BRANCO.pdf",
+   "bytes": 4780895
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P2_CAD_06_DIA_2_CINZA.pdf",
+   "bytes": 9388844
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P2_GAB_03_DIA_1_BRANCO.pdf",
+   "bytes": 29278
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2011_P2_GAB_06_DIA_2_CINZA.pdf",
+   "bytes": 27963
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}

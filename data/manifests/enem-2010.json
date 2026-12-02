@@ -1,0 +1,46 @@
+{
+  "edition": "enem-2010",
+  "source_page": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2010",
+  "notes": [
+    "Caderno azul de cada dia da aplicação regular (servidor de download do Inep, endereços antigos). Texto das questões do repositório público yunger7/enem-api; gabarito oficial conferido nos microdados."
+  ],
+  "generated_at": "2026-12-01T22:16:53+00:00",
+  "files": [
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/AZUL_Sabado_GAB.pdf",
+      "kind": "prova",
+      "day_code": "D1",
+      "booklet": 1,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "AZUL_Sabado_GAB.pdf",
+      "status": "baixado",
+      "sha256": "6902130fa08a9947f86a510148479835bc0887b09082de9f330c24580cc3fc89",
+      "bytes": 742403,
+      "retrieved_at": "2026-12-01T22:16:51+00:00",
+      "pages": 32,
+      "first_page_excerpt": "PROVA DE CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS PROVA DE CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES 1 1º DIA CADERNO AZUL O tempo disponível para estas provas é de quatro horas e trinta minutos. Reserve os 30 minutos finais para marcar seu CARTÃO-RESPOSTA. Os rascunhos e as marcações assinaladas no CADERNO DE QUESTÕES não serão considerados na avaliação. Quando t",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    },
+    {
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/AZUL_Domingo_GAB.pdf",
+      "kind": "prova",
+      "day_code": "D2",
+      "booklet": 7,
+      "variant": "padrao",
+      "application": "regular",
+      "download": true,
+      "file": "AZUL_Domingo_GAB.pdf",
+      "status": "baixado",
+      "sha256": "38ca873c375165f7c755c3b678180cc51f350336b8022f77a4014a555906c8d7",
+      "bytes": 1892452,
+      "retrieved_at": "2026-12-01T22:16:53+00:00",
+      "pages": 32,
+      "first_page_excerpt": "PROVA DE REDAÇÃO E DE LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS PROVA DE MATEMÁTICA E SUAS TECNOLOGIAS LEIA ATENTAMENTE AS INSTRUÇÕES SEGUINTES 18 2 9 3 10 4 11 5 12 6 7 EXAME NACIONAL DO ENSINO MÉDIO ESSA É A COR DO SEU CADERNO DE PROVAS! MARQUE-A EM SEU CARTÃO-RESPOSTA 7 2º DIA CADERNO AZUL Este CADERNO DE QUESTÕES contém a Proposta de Redação e 90 questões numeradas de 91 a 180, dispostas da segui",
+      "color": "Azul",
+      "color_source": "capa do caderno (conferida no texto da capa)"
+    }
+  ]
+}

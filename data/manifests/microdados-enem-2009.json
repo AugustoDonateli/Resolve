@@ -1,0 +1,129 @@
+{
+ "edition": "microdados-enem-2009",
+ "url": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip",
+ "source_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+ "sha256": "4c96ffbffb4516f8ece2086c310fa148fcc32b8103f1d173551372b0b9c5190d",
+ "bytes": 553913277,
+ "retrieved_at": "2026-12-01T22:20:00+00:00",
+ "files": [
+  {
+   "name": "DADOS/ITENS_PROVA_2009.csv",
+   "bytes": 75478
+  },
+  {
+   "name": "DADOS/MICRODADOS_ENEM_2009.csv",
+   "bytes": 3330559170
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_ENEM_2009.ods",
+   "bytes": 41744
+  },
+  {
+   "name": "DICIONÁRIO/Dicionário_Microdados_ENEM_2009.xlsx",
+   "bytes": 68342
+  },
+  {
+   "name": "DICIONÁRIO/~$Dicionário_Microdados_ENEM_2009.xlsx",
+   "bytes": 165
+  },
+  {
+   "name": "INPUTS/INPUT_R_ITENS_PROVA_2009.R",
+   "bytes": 2459
+  },
+  {
+   "name": "INPUTS/INPUT_R_MICRODADOS_ENEM_2009.R",
+   "bytes": 73686
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_ITENS_PROVA_2009.sas",
+   "bytes": 3345
+  },
+  {
+   "name": "INPUTS/INPUT_SAS_MICRODADOS_ENEM_2009.sas",
+   "bytes": 84875
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_ITENS_PROVA_2009.sps",
+   "bytes": 3423
+  },
+  {
+   "name": "INPUTS/INPUT_SPSS_MICRODADOS_ENEM_2009.sps",
+   "bytes": 62510
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Edital_Enem_2009.pdf",
+   "bytes": 85522
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/enem_procedimentos_de_analise.pdf",
+   "bytes": 752641
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/entenda_a_sua_nota_no_enem_guia_do_participante.pdf",
+   "bytes": 12507111
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/LEIA_ME_ENEM_2009.pdf",
+   "bytes": 298036
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Manual_do_inscrito_enem2009.pdf",
+   "bytes": 171520
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/QUESTIONÁRIO SOCIOECONÔMICO ENEM 2009.pdf",
+   "bytes": 241042
+  },
+  {
+   "name": "LEIA-ME E DOCUMENTOS TÉCNICOS/Relatorio_pedagogico_enem_2009.pdf",
+   "bytes": 12429744
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_GAB_DIA_1.pdf",
+   "bytes": 66461
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_GAB_DIA_2.pdf",
+   "bytes": 66643
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_1_AMARELO_2.pdf",
+   "bytes": 629956
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_1_AZUL_1.pdf",
+   "bytes": 3465271
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_1_BRANCO_3.pdf",
+   "bytes": 3179583
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_1_ROSA_4.pdf",
+   "bytes": 3174565
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_2_AMARELO_5.pdf",
+   "bytes": 3573828
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_2_AZUL_7.pdf",
+   "bytes": 3795305
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_2_CINZA_6.pdf",
+   "bytes": 3580963
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_2_CINZA_LEDOR_6.pdf",
+   "bytes": 1099233
+  },
+  {
+   "name": "PROVAS E GABARITOS/ENEM_2009_PROVA_DIA_2_ROSA_8.pdf",
+   "bytes": 3585342
+  }
+ ],
+ "notes": [
+  "Baixado com a verificação TLS ligada (intermediário em tools/ingest/certs). O zip fica fora do repositório."
+ ]
+}
