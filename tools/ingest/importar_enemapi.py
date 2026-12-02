@@ -369,9 +369,27 @@ def fix_text(text: str, vocab: set[str], log: list[str], problems: list[str], re
                 seg = seg[:x.start()] + a + b + seg[y.end():]
         return seg
 
+    # números: o mesmo par de palavras em volta, no PDF da questão, com outro número no meio ("a cada 10 km" × "a cada 20 km")
+    def fix_numbers(seg: str) -> str:
+        rt = re.findall(r"[a-zà-öø-ÿ]+|\d+(?:[.,]\d+)*", REGION_RAW_CUR)
+        toks = list(re.finditer(r"[A-Za-zÀ-ÖØ-öø-ÿ]+|\d+(?:[.,]\d+)*", seg))
+        for k in range(len(toks) - 2, 0, -1):
+            t, a, b = toks[k].group(0), norm(toks[k - 1].group(0)), norm(toks[k + 1].group(0))
+            if not t[0].isdigit() or a[0].isdigit() or b[0].isdigit() or len(a) < 3 or len(b) < 2:
+                continue
+            found = {rt[j + 1] for j in range(len(rt) - 2) if rt[j] == a and rt[j + 2] == b and rt[j + 1][0].isdigit()}
+            if len(found) == 1 and t not in found:
+                x = found.pop()
+                if OCR_MODE:
+                    problems.append(f"número difere do PDF (OCR): {a} {t} {b} × {x}")
+                else:
+                    log.append(f"{a} {t} {b} → {x} (número do PDF)")
+                    seg = seg[:toks[k].start()] + x + seg[toks[k].end():]
+        return seg
+
     # endereços (figuras e "Disponível em") ficam como estão
     parts = re.split(r"(!\[[^\]]*\]\([^)]+\)|https?://\S+|www\.\S+|\S+@\S+)", text)
-    return "".join(pt if k % 2 else WORD.sub(repl, join(pt)) for k, pt in enumerate(parts))
+    return "".join(pt if k % 2 else fix_numbers(WORD.sub(repl, join(pt))) for k, pt in enumerate(parts))
 
 
 # ---------------------------------------------------------------- markdown → blocos do Resolve

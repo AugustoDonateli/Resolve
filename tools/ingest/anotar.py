@@ -15,6 +15,7 @@ As propostas não chegam ao aluno: a aprovação é do editor (approve_item_anno
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -46,15 +47,21 @@ KEYS = REPO / "data" / "tri"  # gabarito oficial por caderno e posição (CHAVES
 def load_items(api: Api, keys_dir: Path = KEYS) -> list[dict]:
     """Questões publicadas com o gabarito oficial por posição (chaves-<ano>.json, exportado com CHAVES_SQL de
     tri_inep.py). A letra estável é a letra impressa nos cadernos azul e amarelo (conferido no banco)."""
-    rows = api.rest("GET", "study_items", query="?select=item_version_id,item_id,area,foreign_language,stimulus_blocks,command_blocks,alternatives,appearances,annotation_status,stimulus_version_id&annulled=eq.false")
-    keys = {y: json.loads((keys_dir / f"chaves-{y}.json").read_text()) for y in (2024, 2025)}
+    sel = "?select=item_version_id,item_id,area,foreign_language,stimulus_blocks,command_blocks,alternatives,appearances,annotation_status,stimulus_version_id&annulled=eq.false&order=item_version_id"
+    rows, page = [], 1000
+    while True:  # a API devolve no máximo 1000 linhas por pedido
+        part = api.rest("GET", "study_items", query=f"{sel}&limit={page}&offset={len(rows)}")
+        rows += part
+        if len(part) < page:
+            break
+    keys = {int(f.stem.split("-")[1]): json.loads(f.read_text()) for f in keys_dir.glob("chaves-*.json")}
     for r in rows:
         ap = next(a for a in r["appearances"] if a["color"] == "Azul")
         lang = r.get("foreign_language")
         suffix = {"ingles": "i", "espanhol": "e"}.get(lang or "", "")
         r["q"] = f"{ap['year']}-{ap['position']}{suffix}"
         bn = "1" if ap["position"] <= 90 else "7"
-        r["key"] = keys[ap["year"]][f"{bn}|{lang or '-'}"][str(ap["position"])]
+        r["key"] = keys.get(ap["year"], {}).get(f"{bn}|{lang or '-'}", {}).get(str(ap["position"]))
     rows.sort(key=lambda r: (r["area"], r["q"].split("-")[0], int("".join(c for c in r["q"].split("-")[1] if c.isdigit())), r["q"]))
     return rows
 
@@ -112,6 +119,9 @@ def cmd_carregar(files: list[str]) -> None:
             if not r:
                 problems.append(f"{where}: questão não encontrada")
                 continue
+            if not r["key"]:
+                problems.append(f"{where}: sem gabarito oficial em data/tri/chaves-<ano>.json")
+                continue
             if r["annotation_status"] != "pendentes" or r["item_version_id"] in open_props:
                 continue
             sub = subjects.get(a["s"])
@@ -122,11 +132,13 @@ def cmd_carregar(files: list[str]) -> None:
             ev = []
             for bid, quote, why in a.get("ev", []):
                 t = blocks.get(bid)
-                i = t.find(quote) if t else -1
-                if i < 0:
+                # espaço comum, quebra de linha e espaço inseparável contam como o mesmo espaço; o trecho gravado é o do bloco
+                hit = re.search(r"\s+".join(map(re.escape, quote.split())), t) if t else None
+                if not hit:
                     problems.append(f"{where}: trecho não encontrado em <{bid}>: {quote[:60]}")
                     continue
-                ev.append({"block_id": bid, "start_utf16": utf16_index(t, i), "end_utf16": utf16_index(t, i + len(quote)), "quote": quote, "rationale": why})
+                i, j = hit.span()
+                ev.append({"block_id": bid, "start_utf16": utf16_index(t, i), "end_utf16": utf16_index(t, j), "quote": t[i:j], "rationale": why})
             wrong = {x["key"] for x in r["alternatives"]} - {r["key"]}
             dis = []
             for k, (typ, sec, why) in a.get("dis", {}).items():

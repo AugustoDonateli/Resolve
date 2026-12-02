@@ -1,4 +1,5 @@
 import "server-only";
+import { selectAll } from "@/lib/supabase/all";
 import { authEnabled } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
 import type { ModelConfig } from "./engine";
@@ -43,9 +44,9 @@ export async function loadDiagnostic(): Promise<AreaDiagnostic[] | null> {
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return null;
-  const [byArea, { data: items }] = await Promise.all([
+  const [byArea, items] = await Promise.all([
     loadAreaModels(supabase),
-    supabase.from("study_items").select("area").eq("annulled", false),
+    selectAll(() => supabase.from("study_items").select("area").eq("annulled", false).order("item_version_id")),
   ]);
   return Promise.all(
     AREAS.map(async (area) => {
@@ -64,7 +65,7 @@ export async function loadDiagnostic(): Promise<AreaDiagnostic[] | null> {
         responses: r.length,
         correct: r.filter((x) => x.is_correct).length,
         withParameters: data.length,
-        publishedItems: (items ?? []).filter((i) => i.area === area.code).length,
+        publishedItems: items.filter((i) => i.area === area.code).length,
         model: m
           ? { id: m.id, status: m.status, parameterSet: m.parameterSet, transformSource: m.transformSource, validationNote: m.validationNote, config: m.config }
           : null,

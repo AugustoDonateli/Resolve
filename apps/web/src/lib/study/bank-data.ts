@@ -1,4 +1,5 @@
 import "server-only";
+import { selectAll } from "@/lib/supabase/all";
 import { authEnabled } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
 import type { BankItem } from "./bank";
@@ -9,26 +10,33 @@ export async function loadBank(): Promise<BankItem[] | null> {
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return null;
-  const { data: items } = await supabase
-    .from("study_items")
-    .select("item_version_id, area, command_blocks, appearances")
-    .eq("annulled", false);
-  const ids = (items ?? []).map((i) => i.item_version_id as string);
-  if (!ids.length) return [];
-  const [{ data: sk }, { data: su }] = await Promise.all([
+  const items = await selectAll(() =>
     supabase
-      .from("item_skill_tags")
-      .select("item_version_id, skills(code)")
-      .eq("review_status", "aprovada")
-      .in("item_version_id", ids),
-    supabase
-      .from("item_subject_tags")
-      .select("item_version_id, subjects(id, label)")
-      .eq("review_status", "aprovada")
-      .in("item_version_id", ids),
+      .from("study_items")
+      .select("item_version_id, area, command_blocks, appearances")
+      .eq("annulled", false)
+      .order("item_version_id"),
+  );
+  if (!items.length) return [];
+  // Etiquetas aprovadas de todo o banco: filtrar por lista de ids estouraria o tamanho do endereço.
+  const [sk, su] = await Promise.all([
+    selectAll(() =>
+      supabase
+        .from("item_skill_tags")
+        .select("item_version_id, skills(code)")
+        .eq("review_status", "aprovada")
+        .order("item_version_id"),
+    ),
+    selectAll(() =>
+      supabase
+        .from("item_subject_tags")
+        .select("item_version_id, subjects(id, label)")
+        .eq("review_status", "aprovada")
+        .order("item_version_id"),
+    ),
   ]);
   const skills = new Map<string, string[]>();
-  for (const r of sk ?? []) {
+  for (const r of sk) {
     const code = (r.skills as unknown as { code: string } | null)?.code;
     if (code)
       skills.set(r.item_version_id, [
@@ -37,7 +45,7 @@ export async function loadBank(): Promise<BankItem[] | null> {
       ]);
   }
   const subjects = new Map<string, { id: string; name: string }[]>();
-  for (const r of su ?? []) {
+  for (const r of su) {
     const s = r.subjects as unknown as { id: string; label: string } | null;
     if (s)
       subjects.set(r.item_version_id, [
@@ -45,7 +53,7 @@ export async function loadBank(): Promise<BankItem[] | null> {
         { id: s.id, name: s.label },
       ]);
   }
-  return (items ?? []).map((i) => {
+  return items.map((i) => {
     const cmd =
       (i.command_blocks as { text?: string }[] | null)?.find((b) => b.text)
         ?.text ?? "";

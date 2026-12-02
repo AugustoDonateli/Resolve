@@ -23,7 +23,7 @@
    "itens": 45
   }
  },
- "prontas": 100,
+ "prontas": 99,
  "retidas": [
   {
    "position": 1,
@@ -495,6 +495,7 @@
    "position": 121,
    "lang": null,
    "problems": [
+    "número difere do PDF (OCR): até 10 dias × 21",
     "palavra fora do PDF: subtropical"
    ]
   },
@@ -606,6 +607,13 @@
    ]
   },
   {
+   "position": 165,
+   "lang": null,
+   "problems": [
+    "número difere do PDF (OCR): cada 10 km × 20"
+   ]
+  },
+  {
    "position": 167,
    "lang": null,
    "problems": [
@@ -616,6 +624,7 @@
    "position": 170,
    "lang": null,
    "problems": [
+    "número difere do PDF (OCR): medindo 8 cm × 10",
     "palavra fora do PDF: circunferências"
    ]
   },

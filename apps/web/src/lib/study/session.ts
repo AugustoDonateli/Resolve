@@ -1,4 +1,5 @@
 import "server-only";
+import { selectAll } from "@/lib/supabase/all";
 import { notFound } from "next/navigation";
 import { authEnabled } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
@@ -53,12 +54,11 @@ export async function publishedByArea(): Promise<Record<
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return null;
-  const { data } = await supabase
-    .from("study_items")
-    .select("area")
-    .eq("annulled", false);
+  const data = await selectAll(() =>
+    supabase.from("study_items").select("area").eq("annulled", false).order("item_version_id"),
+  );
   const out: Record<string, number> = {};
-  for (const r of data ?? []) out[r.area] = (out[r.area] ?? 0) + 1;
+  for (const r of data) out[r.area] = (out[r.area] ?? 0) + 1;
   return out;
 }
 

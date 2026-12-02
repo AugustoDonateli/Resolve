@@ -11,6 +11,12 @@ import { loadAreaModels, loadItemParameters } from "@/lib/tri/models";
 import { pickFitted } from "./fit";
 import { packSharedTexts } from "./shared-text";
 import type { Explanation } from "./raiox";
+import { selectAll } from "@/lib/supabase/all";
+
+type Client = Awaited<ReturnType<typeof createClient>>;
+/** Tentativas da própria conta (as políticas só mostram as dela), em todas as páginas. */
+const myAttempts = <K extends "item_version_id" | "item_id">(supabase: Client, col: K) =>
+  selectAll(() => supabase.from("attempts").select(col).order("id")) as Promise<Record<K, string>[]>;
 
 /**
  * Ações do ciclo de estudo (F3-T01, F3-T06, F3-T12). A identidade vem da sessão de login; o acerto,
@@ -204,9 +210,14 @@ export async function startTraining(input: unknown): Promise<Outcome<string>> {
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return { ok: false, error: "resolve_not_signed_in", final: true };
-  let q = supabase.from("study_items").select("item_version_id, stimulus_version_id").eq("annulled", false);
-  if (p.data.area !== "todas") q = q.eq("area", p.data.area);
-  const [{ data: pool }, { data: done }] = await Promise.all([q, supabase.from("attempts").select("item_version_id")]);
+  const [pool, done] = await Promise.all([
+    selectAll(() => {
+      let q = supabase.from("study_items").select("item_version_id, stimulus_version_id").eq("annulled", false);
+      if (p.data.area !== "todas") q = q.eq("area", p.data.area);
+      return q.order("item_version_id");
+    }),
+    myAttempts(supabase, "item_version_id"),
+  ]);
   const answered = new Set((done ?? []).map((a) => a.item_version_id));
   const shuffle = <T,>(xs: T[]) => xs.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
   const ids = (pool ?? []).map((r) => r.item_version_id as string);
@@ -242,9 +253,9 @@ export async function startFittedTraining(input: unknown): Promise<Outcome<strin
     new Map<string, ItemParameters>(d.data.map((x) => [x.itemId, { a: x.a, b: x.b, c: x.c }])),
     d.model.config,
   );
-  const [{ data: pool }, { data: done }, models] = await Promise.all([
-    supabase.from("study_items").select("item_version_id, item_id").eq("annulled", false).eq("area", p.data.area),
-    supabase.from("attempts").select("item_id"),
+  const [pool, done, models] = await Promise.all([
+    selectAll(() => supabase.from("study_items").select("item_version_id, item_id").eq("annulled", false).eq("area", p.data.area).order("item_version_id")),
+    myAttempts(supabase, "item_id"),
     loadAreaModels(supabase),
   ]);
   const model = models.get(p.data.area);
@@ -283,10 +294,10 @@ export async function startDiagnostic(input: unknown): Promise<Outcome<string>> 
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return { ok: false, error: "resolve_not_signed_in", final: true };
-  const [{ data: pool }, { data: done }, { data: withParams }] = await Promise.all([
-    supabase.from("study_items").select("item_version_id, item_id").eq("annulled", false).eq("area", p.data.area),
-    supabase.from("attempts").select("item_id"),
-    supabase.from("item_parameters").select("item_id").eq("valid", true),
+  const [pool, done, withParams] = await Promise.all([
+    selectAll(() => supabase.from("study_items").select("item_version_id, item_id").eq("annulled", false).eq("area", p.data.area).order("item_version_id")),
+    myAttempts(supabase, "item_id"),
+    selectAll(() => supabase.from("item_parameters").select("item_id").eq("valid", true).order("item_id")),
   ]);
   const answered = new Set((done ?? []).map((a) => a.item_id));
   const param = new Set((withParams ?? []).map((x) => x.item_id));
@@ -368,7 +379,10 @@ export async function startRhythm(input: unknown): Promise<Outcome<string>> {
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return { ok: false, error: "resolve_not_signed_in", final: true };
-  const [{ data: pool }, { data: done }] = await Promise.all([supabase.from("study_items").select("item_version_id").eq("annulled", false), supabase.from("attempts").select("item_version_id")]);
+  const [pool, done] = await Promise.all([
+    selectAll(() => supabase.from("study_items").select("item_version_id").eq("annulled", false).order("item_version_id")),
+    myAttempts(supabase, "item_version_id"),
+  ]);
   const answered = new Set((done ?? []).map((a) => a.item_version_id));
   const shuffle = <T,>(xs: T[]) => xs.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
   const ids = (pool ?? []).map((r) => r.item_version_id as string);
@@ -389,9 +403,14 @@ export async function startSkill(input: unknown): Promise<Outcome<string>> {
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return { ok: false, error: "resolve_not_signed_in", final: true };
-  let q = supabase.from("study_items").select("item_version_id, stimulus_blocks").eq("annulled", false);
-  if (p.data.area !== "todas") q = q.eq("area", p.data.area);
-  const [{ data: pool }, { data: done }] = await Promise.all([q, supabase.from("attempts").select("item_version_id")]);
+  const [pool, done] = await Promise.all([
+    selectAll(() => {
+      let q = supabase.from("study_items").select("item_version_id, stimulus_blocks").eq("annulled", false);
+      if (p.data.area !== "todas") q = q.eq("area", p.data.area);
+      return q.order("item_version_id");
+    }),
+    myAttempts(supabase, "item_version_id"),
+  ]);
   const answered = new Set((done ?? []).map((a) => a.item_version_id));
   const hasText = (r: { stimulus_blocks: unknown }) =>
     Array.isArray(r.stimulus_blocks) && (r.stimulus_blocks as { type: string; text?: string }[]).some((b) => b.type === "paragraph" && (b.text ?? "").length > 80);
