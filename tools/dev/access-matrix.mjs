@@ -793,6 +793,11 @@ let batchId, proposalId;
   check("visitante", "não republica questão", Boolean(vr.error), vr.error?.message ?? "republicou!");
   const ar = await A.c.rpc("republish_with_stimulus", { p_item_version: "00000000-0000-0000-0000-000000000000", p_text_blocks: blocks, p_note: "teste da matriz de acesso" });
   check("A", "não republica questão", /resolve_not_editor|permission/.test(ar.error?.message ?? ""), ar.error?.message ?? "republicou!");
+  const rs = { p_item_version: "00000000-0000-0000-0000-000000000000", p_command_blocks: blocks, p_stimulus_blocks: null, p_evidence: [], p_note: "teste da matriz de acesso" };
+  const vs = await V.c.rpc("restructure_published_item", rs);
+  check("visitante", "não reorganiza questão", Boolean(vs.error), vs.error?.message ?? "reorganizou!");
+  const as = await A.c.rpc("restructure_published_item", rs);
+  check("A", "não reorganiza questão", /resolve_not_editor|permission/.test(as.error?.message ?? ""), as.error?.message ?? "reorganizou!");
 }
 
 // ── Arquivos ──
